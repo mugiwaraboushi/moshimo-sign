@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T08:59:11.449Z",
+ "updatedAt": "2026-11-29T17:25:50.866Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83177",
-     "pubDate": "Sun, 29 Nov 2026 11:30:00 +0900"
+     "title": "東京 三軒茶屋駅通路で男性殴り死亡させた疑い 32歳会社員逮捕",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83320",
+     "pubDate": "Sun, 29 Nov 2026 19:01:00 +0900"
     },
     {
-     "title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83222",
-     "pubDate": "Sun, 29 Nov 2026 16:13:46 +0900"
+     "title": "今永昇太がレンジャーズと3年契約で合意 複数のメディアが報道",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83395",
+     "pubDate": "Mon, 30 Nov 2026 01:39:12 +0900"
     },
     {
-     "title": "宮城 山中に2人遺体 高校生誘拐逮捕の容疑者は現場に土地勘か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83185",
-     "pubDate": "Sun, 29 Nov 2026 17:29:31 +0900"
+     "title": "秋篠宮さま 61歳の誕生日",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83334",
+     "pubDate": "Mon, 30 Nov 2026 00:01:29 +0900"
     },
     {
-     "title": "岡山 倉敷 事務所兼住宅で火事 焼け跡から1人の遺体",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83196",
-     "pubDate": "Sun, 29 Nov 2026 16:47:09 +0900"
+     "title": "ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83295",
+     "pubDate": "Sun, 29 Nov 2026 18:30:00 +0900"
     },
     {
-     "title": "神奈川 鎌倉 七里ヶ浜海岸でサーフィン中の50代男性が死亡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83219",
-     "pubDate": "Sun, 29 Nov 2026 14:23:00 +0900"
+     "title": "スペイン総選挙投票始まる 8年ぶりに政権交代の可能性",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83345",
+     "pubDate": "Sun, 29 Nov 2026 22:28:43 +0900"
     },
     {
-     "title": "ソフトバンク FA権行使の広島 森下暢仁を獲得へ 通算60勝右腕",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83247",
-     "pubDate": "Sun, 29 Nov 2026 15:52:00 +0900"
+     "title": "「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83301",
+     "pubDate": "Sun, 29 Nov 2026 19:24:02 +0900"
     },
     {
-     "title": "フィギュア 千葉百音がGPファイナルへ「自分らしい演技を」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83244",
-     "pubDate": "Sun, 29 Nov 2026 16:24:57 +0900"
+     "title": "宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83312",
+     "pubDate": "Sun, 29 Nov 2026 21:39:24 +0900"
     }
    ]
   },
@@ -50,9 +50,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "秋篠宮さま 61歳の誕生日",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83334",
+     "pubDate": "Mon, 30 Nov 2026 00:01:29 +0900"
+    },
+    {
+     "title": "NHK文化センターで個人情報漏えい 121万人分か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
+     "pubDate": "Sun, 29 Nov 2026 22:05:04 +0900"
+    },
+    {
+     "title": "千葉 被災地で国の制度活用されず 孤立する被災者の支援に課題",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83197",
+     "pubDate": "Sun, 29 Nov 2026 23:35:16 +0900"
+    },
+    {
+     "title": "東日本大震災や能登半島地震など被災地の特産品の物産展",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83298",
+     "pubDate": "Sun, 29 Nov 2026 19:21:56 +0900"
+    },
+    {
+     "title": "宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83312",
+     "pubDate": "Sun, 29 Nov 2026 21:39:24 +0900"
+    },
+    {
+     "title": "東京 三軒茶屋駅通路で男性殴り死亡させた疑い 32歳会社員逮捕",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83320",
+     "pubDate": "Sun, 29 Nov 2026 19:01:00 +0900"
+    },
+    {
      "title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83222",
-     "pubDate": "Sun, 29 Nov 2026 16:13:46 +0900"
+     "pubDate": "Sun, 29 Nov 2026 16:13:00 +0900"
     },
     {
      "title": "栃木 さくら 店舗兼住宅など2棟が焼ける火事 男性1人死亡",
@@ -92,37 +122,7 @@
     {
      "title": "宮城 山中に2人遺体 高校生誘拐逮捕の容疑者は現場に土地勘か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83185",
-     "pubDate": "Sun, 29 Nov 2026 17:29:31 +0900"
-    },
-    {
-     "title": "札幌 住宅が全焼する火事 1人遺体で見つかり1人意識不明の重体",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83179",
-     "pubDate": "Sun, 29 Nov 2026 11:39:00 +0900"
-    },
-    {
-     "title": "東京 三軒茶屋駅通路で男性殴られ死亡 肩ぶつかるトラブルか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83177",
-     "pubDate": "Sun, 29 Nov 2026 11:30:00 +0900"
-    },
-    {
-     "title": "【動画】Pickup NEWS（11月29日）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de83060",
-     "pubDate": "Sun, 29 Nov 2026 14:04:34 +0900"
-    },
-    {
-     "title": "宮城 山中に2人の遺体 女子高校生と容疑者 SNSで知り合ったか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de83087",
-     "pubDate": "Sun, 29 Nov 2026 04:53:00 +0900"
-    },
-    {
-     "title": "辺野古沖転覆事故 同志社国際高で乗船生徒の保護者に説明会",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83113",
-     "pubDate": "Sun, 29 Nov 2026 04:38:00 +0900"
-    },
-    {
-     "title": "千葉 観光シーズン迎えるも災害イメージ影響で観光客減少続く",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de83088",
-     "pubDate": "Sun, 29 Nov 2026 04:35:00 +0900"
+     "pubDate": "Sun, 29 Nov 2026 17:29:00 +0900"
     }
    ]
   },
@@ -131,6 +131,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "NHK文化センターで個人情報漏えい 121万人分か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
+     "pubDate": "Sun, 29 Nov 2026 22:05:04 +0900"
+    },
     {
      "title": "通販「フェリシモ」アドレスなど最大166万件余 漏えいのおそれ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261128de82980",
@@ -200,11 +205,6 @@
      "title": "「いのちのスープ」料理研究家の辰巳芳子さん死去 101歳",
      "link": "https://news.web.nhk/newsweb/na/nd-20261126de81547",
      "pubDate": "Thu, 26 Nov 2026 08:12:41 +0900"
-    },
-    {
-     "title": "ミスターマックス 約180万件の個人情報 流出した可能性",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261125de81519",
-     "pubDate": "Wed, 25 Nov 2026 22:30:27 +0900"
     }
    ]
   },
@@ -214,9 +214,24 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "スペイン総選挙投票始まる 8年ぶりに政権交代の可能性",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83345",
+     "pubDate": "Sun, 29 Nov 2026 22:28:43 +0900"
+    },
+    {
+     "title": "「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83301",
+     "pubDate": "Sun, 29 Nov 2026 19:24:02 +0900"
+    },
+    {
+     "title": "ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83295",
+     "pubDate": "Sun, 29 Nov 2026 18:30:00 +0900"
+    },
+    {
      "title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83222",
-     "pubDate": "Sun, 29 Nov 2026 16:13:46 +0900"
+     "pubDate": "Sun, 29 Nov 2026 16:13:00 +0900"
     },
     {
      "title": "“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙",
@@ -272,21 +287,6 @@
      "title": "ガザ平和評議会の上級代表「今こそハマスの武装解除を」",
      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83021",
      "pubDate": "Sat, 28 Nov 2026 19:01:29 +0900"
-    },
-    {
-     "title": "“エヌビディア半導体 輸出規制先の中国で確認”米メディア",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de82966",
-     "pubDate": "Sat, 28 Nov 2026 19:15:43 +0900"
-    },
-    {
-     "title": "北朝鮮 12月下旬に党の重要会議開催 外交や核開発など方針注目",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de82908",
-     "pubDate": "Sat, 28 Nov 2026 18:01:00 +0900"
-    },
-    {
-     "title": "オープンAIがアップルを提訴 開発競争を背景に対立深まる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de82903",
-     "pubDate": "Sat, 28 Nov 2026 13:55:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "与野党 消費減税法案巡り攻防激化",
-     "link": "https://news.yahoo.co.jp/pickup/6604426?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 07:51:14 GMT"
+     "title": "内閣不支持率が支持率を逆転 毎日",
+     "link": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 11:36:02 GMT"
     },
     {
-     "title": "辺野古転覆 説明会に理事長初出席",
-     "link": "https://news.yahoo.co.jp/pickup/6604420?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 07:13:48 GMT"
+     "title": "「米頼み」の安全保障 各国で変化",
+     "link": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 11:38:25 GMT"
     },
     {
-     "title": "男性が殴られ死亡した事件 男逮捕",
-     "link": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 08:41:53 GMT"
+     "title": "政府 国内間通信監視へ検討本格化",
+     "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 13:52:09 GMT"
     },
     {
-     "title": "鈴木宗男氏側 スナックに政治資金",
-     "link": "https://news.yahoo.co.jp/pickup/6604428?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 08:03:19 GMT"
+     "title": "サーフィン中に流される 男性死亡",
+     "link": "https://news.yahoo.co.jp/pickup/6604477?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 14:20:14 GMT"
     },
     {
-     "title": "通報後に路上の女性ひかれる 死亡",
-     "link": "https://news.yahoo.co.jp/pickup/6604423?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 07:25:48 GMT"
+     "title": "ヒョウ死ぬ 同居したオスが首かみ",
+     "link": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 13:19:26 GMT"
     },
     {
-     "title": "「ドパ親」自覚 スマホ離れられず",
-     "link": "https://news.yahoo.co.jp/pickup/6604419?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 07:23:05 GMT"
+     "title": "卵巣がん判明 結婚式はキャンセル",
+     "link": "https://news.yahoo.co.jp/pickup/6604469?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 13:22:59 GMT"
     },
     {
-     "title": "なでしこJ 痛恨のオウンゴール2発",
-     "link": "https://news.yahoo.co.jp/pickup/6604424?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 07:39:00 GMT"
+     "title": "バスケ男子逆転勝ち W杯出場決定",
+     "link": "https://news.yahoo.co.jp/pickup/6604478?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 15:03:38 GMT"
     },
     {
-     "title": "アニポケ本編 なぜ長期の充電期間",
-     "link": "https://news.yahoo.co.jp/pickup/6604433?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 08:31:23 GMT"
+     "title": "バンプ 広島公演途中で中止と発表",
+     "link": "https://news.yahoo.co.jp/pickup/6604468?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 13:30:12 GMT"
     }
    ]
   }
