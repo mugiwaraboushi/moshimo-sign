@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T20:26:44.007Z",
+ "updatedAt": "2026-11-29T01:27:15.485Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,14 +8,14 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "千葉 自動車専用道路で複数台絡む事故 女性2人死亡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83116",
-     "pubDate": "Sun, 29 Nov 2026 04:30:00 +0900"
-    },
-    {
      "title": "宮城 山中に2人の遺体 女子高校生と容疑者 SNSで知り合ったか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83087",
-     "pubDate": "Sun, 29 Nov 2026 04:53:20 +0900"
+     "pubDate": "Sun, 29 Nov 2026 04:53:00 +0900"
+    },
+    {
+     "title": "北～西日本の日本海側 大気非常に不安定 交通への影響など注意",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83132",
+     "pubDate": "Sun, 29 Nov 2026 06:07:00 +0900"
     },
     {
      "title": "台湾統一地方選挙 与党がポスト倍増も野党は激戦の台北で勝利",
@@ -23,9 +23,14 @@
      "pubDate": "Sun, 29 Nov 2026 03:41:47 +0900"
     },
     {
-     "title": "静岡 繁華街のカラオケ店で異臭 8人がのどの痛み訴える",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83117",
-     "pubDate": "Sun, 29 Nov 2026 04:33:47 +0900"
+     "title": "千葉 自動車専用道路で複数台絡む事故 20代の女性2人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83116",
+     "pubDate": "Sun, 29 Nov 2026 09:45:29 +0900"
+    },
+    {
+     "title": "ダイヤモンドバックスが西武 高橋光成との1年契約合意を発表",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83161",
+     "pubDate": "Sun, 29 Nov 2026 10:08:40 +0900"
     },
     {
      "title": "辺野古沖転覆事故 同志社国際高で乗船生徒の保護者に説明会",
@@ -33,14 +38,9 @@
      "pubDate": "Sun, 29 Nov 2026 04:38:50 +0900"
     },
     {
-     "title": "フィギュアNHK杯 男子シングル マリニンが優勝【全種目 結果】",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de82900",
-     "pubDate": "Sat, 28 Nov 2026 23:37:00 +0900"
-    },
-    {
-     "title": "タイ邦人殺害事件から19年 来年の時効迫るなか遺族が訴え",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de83070",
-     "pubDate": "Sun, 29 Nov 2026 04:41:51 +0900"
+     "title": "ネパール土石流 行方不明者のうち3900人超の死亡認定を勧告",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83123",
+     "pubDate": "Sun, 29 Nov 2026 08:29:27 +0900"
     }
    ]
   },
@@ -50,9 +50,14 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "【動画】Pickup NEWS（11月29日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261128de83060",
+     "pubDate": "Sun, 29 Nov 2026 07:04:47 +0900"
+    },
+    {
      "title": "宮城 山中に2人の遺体 女子高校生と容疑者 SNSで知り合ったか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83087",
-     "pubDate": "Sun, 29 Nov 2026 04:53:20 +0900"
+     "pubDate": "Sun, 29 Nov 2026 04:53:00 +0900"
     },
     {
      "title": "辺野古沖転覆事故 同志社国際高で乗船生徒の保護者に説明会",
@@ -70,9 +75,9 @@
      "pubDate": "Sun, 29 Nov 2026 04:33:47 +0900"
     },
     {
-     "title": "千葉 自動車専用道路で複数台絡む事故 女性2人死亡",
+     "title": "千葉 自動車専用道路で複数台絡む事故 20代の女性2人死亡",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83116",
-     "pubDate": "Sun, 29 Nov 2026 04:30:00 +0900"
+     "pubDate": "Sun, 29 Nov 2026 09:45:29 +0900"
     },
     {
      "title": "中学生不明 父親が新たな写真公開し情報提供求める 福島 郡山",
@@ -118,11 +123,6 @@
      "title": "三菱造船所じん肺集団訴訟 第3陣 賠償命令が確定 最高裁",
      "link": "https://news.web.nhk/newsweb/na/nd-20261128de82821",
      "pubDate": "Sat, 28 Nov 2026 05:19:04 +0900"
-    },
-    {
-     "title": "熊本地震4か月 避難生活が長期化 安心して過ごせる環境確保を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261127de82756",
-     "pubDate": "Sat, 28 Nov 2026 10:42:48 +0900"
     }
    ]
   },
@@ -214,14 +214,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83127",
+     "pubDate": "Sun, 29 Nov 2026 08:33:49 +0900"
+    },
+    {
+     "title": "スペイン 高速列車の事故から1か月 現場近くで花をたむけ追悼",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83122",
+     "pubDate": "Sun, 29 Nov 2026 08:31:37 +0900"
+    },
+    {
+     "title": "ネパール土石流 行方不明者のうち3900人超の死亡認定を勧告",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83123",
+     "pubDate": "Sun, 29 Nov 2026 08:29:27 +0900"
+    },
+    {
      "title": "スペイン総選挙 きょう投開票 住宅価格高騰への対応など争点",
      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83071",
-     "pubDate": "Sun, 29 Nov 2026 04:56:59 +0900"
+     "pubDate": "Sun, 29 Nov 2026 04:56:00 +0900"
     },
     {
      "title": "タイ邦人殺害事件から19年 来年の時効迫るなか遺族が訴え",
      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83070",
-     "pubDate": "Sun, 29 Nov 2026 04:41:51 +0900"
+     "pubDate": "Sun, 29 Nov 2026 04:41:00 +0900"
     },
     {
      "title": "アフガン東部の鉱山開発会社で爆発 子ども7人死亡 90人超けが",
@@ -272,21 +287,6 @@
      "title": "ドイツ 冬の風物詩「クリスマスマーケット」が始まる",
      "link": "https://news.web.nhk/newsweb/na/nd-20261128de82848",
      "pubDate": "Sat, 28 Nov 2026 08:45:32 +0900"
-    },
-    {
-     "title": "NY株式市場 ナスダック 2％超の上昇 AI関連など買い戻しの動き",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de82828",
-     "pubDate": "Sat, 28 Nov 2026 05:41:36 +0900"
-    },
-    {
-     "title": "北海道新聞記者の妻の手記 ロシア国営メディアも報じる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de82827",
-     "pubDate": "Sat, 28 Nov 2026 05:25:00 +0900"
-    },
-    {
-     "title": "ウクライナ情報局幹部「ロシアに停戦応じる兆候全くみられず」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261128de82824",
-     "pubDate": "Sat, 28 Nov 2026 05:23:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "高市氏側 昨年企業Gから分散献金",
-     "link": "https://news.yahoo.co.jp/pickup/6604330?source=rss",
-     "pubDate": "Sat, 28 Nov 2026 12:15:29 GMT"
+     "title": "冷たい風 日本海側は広く雪や雨に",
+     "link": "https://news.yahoo.co.jp/pickup/6604378?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 01:18:13 GMT"
     },
     {
-     "title": "政党収入 グッズ販売で数千万円も",
-     "link": "https://news.yahoo.co.jp/pickup/6604340?source=rss",
-     "pubDate": "Sat, 28 Nov 2026 13:49:15 GMT"
+     "title": "自治体ネット安全強化 実証実験へ",
+     "link": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
+     "pubDate": "Sat, 28 Nov 2026 23:15:19 GMT"
     },
     {
-     "title": "車5台が絡む事故 女性2人死亡",
-     "link": "https://news.yahoo.co.jp/pickup/6604351?source=rss",
-     "pubDate": "Sat, 28 Nov 2026 16:12:48 GMT"
+     "title": "女性死亡事故 無免許疑い20歳逮捕",
+     "link": "https://news.yahoo.co.jp/pickup/6604360?source=rss",
+     "pubDate": "Sat, 28 Nov 2026 23:03:49 GMT"
     },
     {
-     "title": "第3子から1千万円給付案 街の声は",
-     "link": "https://news.yahoo.co.jp/pickup/6604350?source=rss",
-     "pubDate": "Sat, 28 Nov 2026 14:58:36 GMT"
+     "title": "三軒茶屋で殴られ意識不明 男逃走",
+     "link": "https://news.yahoo.co.jp/pickup/6604353?source=rss",
+     "pubDate": "Sat, 28 Nov 2026 22:14:41 GMT"
     },
     {
-     "title": "亡き夫の愛車復活も白煙 妻の思い",
-     "link": "https://news.yahoo.co.jp/pickup/6604336?source=rss",
-     "pubDate": "Sat, 28 Nov 2026 13:16:43 GMT"
+     "title": "鎌田選手起訴 英の運転事情を解説",
+     "link": "https://news.yahoo.co.jp/pickup/6604365?source=rss",
+     "pubDate": "Sat, 28 Nov 2026 23:35:34 GMT"
     },
     {
-     "title": "マリニン 演技直前めまいや吐き気",
-     "link": "https://news.yahoo.co.jp/pickup/6604342?source=rss",
-     "pubDate": "Sat, 28 Nov 2026 14:03:24 GMT"
+     "title": "外出に部屋着やパジャマ 潮流に",
+     "link": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 01:17:09 GMT"
     },
     {
-     "title": "大竹しのぶら出演舞台 直前に中止",
-     "link": "https://news.yahoo.co.jp/pickup/6604343?source=rss",
-     "pubDate": "Sat, 28 Nov 2026 13:59:32 GMT"
+     "title": "女性大浴場で心肺停止 命のリレー",
+     "link": "https://news.yahoo.co.jp/pickup/6604364?source=rss",
+     "pubDate": "Sat, 28 Nov 2026 23:36:08 GMT"
     },
     {
-     "title": "LiSAが離婚 今後も協力し子育て",
-     "link": "https://news.yahoo.co.jp/pickup/6604335?source=rss",
-     "pubDate": "Sat, 28 Nov 2026 12:49:22 GMT"
+     "title": "阪神 FAの小島和哉獲得も濃厚",
+     "link": "https://news.yahoo.co.jp/pickup/6604371?source=rss",
+     "pubDate": "Sun, 29 Nov 2026 00:22:09 GMT"
     }
    ]
   }
