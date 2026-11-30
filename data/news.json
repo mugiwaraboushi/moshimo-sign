@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T23:13:09.317Z",
+ "updatedAt": "2026-11-30T04:20:38.577Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "マレーシアの国際空港で22歳の日本人女性が転落死",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83400",
-     "pubDate": "Mon, 30 Nov 2026 07:33:18 +0900"
+     "title": "アリューシャン列島M7.5地震 日本 多少潮位変化も被害心配なし",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83571",
+     "pubDate": "Mon, 30 Nov 2026 12:46:00 +0900"
     },
     {
-     "title": "宮城 山中の2人遺体は一部埋められた状態 異なる時期に死亡か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83364",
-     "pubDate": "Mon, 30 Nov 2026 06:09:36 +0900"
+     "title": "宮城 山中2人遺体事件 容疑者から横浜の女子高校生SNSに接触か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83495",
+     "pubDate": "Mon, 30 Nov 2026 11:56:35 +0900"
     },
     {
-     "title": "書籍年間ベストセラー 7月に亡くなった東野圭吾さんの最新作も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83348",
-     "pubDate": "Mon, 30 Nov 2026 06:10:33 +0900"
+     "title": "北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83446",
+     "pubDate": "Mon, 30 Nov 2026 11:48:00 +0900"
     },
     {
-     "title": "今永昇太がレンジャーズと3年契約で合意 複数のメディアが報道",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83395",
-     "pubDate": "Mon, 30 Nov 2026 01:39:12 +0900"
+     "title": "関文科相 政治資金パーティー 去年は計13回開催",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83512",
+     "pubDate": "Mon, 30 Nov 2026 11:59:04 +0900"
     },
     {
-     "title": "スペイン総選挙 野党がリード 8年ぶり政権交代か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83345",
-     "pubDate": "Mon, 30 Nov 2026 07:39:18 +0900"
+     "title": "PL学園 運営する全学校で2028年度の募集休止",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83450",
+     "pubDate": "Mon, 30 Nov 2026 12:50:58 +0900"
     },
     {
-     "title": "秋篠宮さま 61歳の誕生日",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83334",
-     "pubDate": "Mon, 30 Nov 2026 06:32:17 +0900"
+     "title": "鈴木誠也がパドレスと5年175億円で契約合意 米メディア",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83507",
+     "pubDate": "Mon, 30 Nov 2026 12:57:21 +0900"
     },
     {
-     "title": "東京都の無痛分べん助成 1年間の申請件数が想定の1.5倍に",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83413",
-     "pubDate": "Mon, 30 Nov 2026 07:31:35 +0900"
+     "title": "12月の値上げ167品目 来年は消費税減税前に値上げラッシュも",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83487",
+     "pubDate": "Mon, 30 Nov 2026 11:43:00 +0900"
     }
    ]
   },
@@ -50,6 +50,31 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "秋篠宮さま 61歳の誕生日で天皇陛下にあいさつ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83562",
+     "pubDate": "Mon, 30 Nov 2026 12:31:00 +0900"
+    },
+    {
+     "title": "埼玉 八潮の住宅で火事 2人が遺体で見つかる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83555",
+     "pubDate": "Mon, 30 Nov 2026 12:19:00 +0900"
+    },
+    {
+     "title": "宮城 山中2人遺体事件 容疑者から横浜の女子高校生SNSに接触か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83495",
+     "pubDate": "Mon, 30 Nov 2026 11:56:35 +0900"
+    },
+    {
+     "title": "マレーシアの国際空港で22歳の日本人女性が転落死",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83400",
+     "pubDate": "Mon, 30 Nov 2026 07:33:00 +0900"
+    },
+    {
+     "title": "朝日新聞社が総理会見関連の記事を公開停止しおわび",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83442",
+     "pubDate": "Mon, 30 Nov 2026 10:00:00 +0900"
+    },
+    {
      "title": "東京都の無痛分べん助成 1年間の申請件数が想定の1.5倍に",
      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83413",
      "pubDate": "Mon, 30 Nov 2026 07:31:35 +0900"
@@ -57,7 +82,7 @@
     {
      "title": "【動画】Pickup NEWS（11月30日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83210",
-     "pubDate": "Mon, 30 Nov 2026 06:45:36 +0900"
+     "pubDate": "Mon, 30 Nov 2026 09:43:49 +0900"
     },
     {
      "title": "書籍年間ベストセラー 7月に亡くなった東野圭吾さんの最新作も",
@@ -72,7 +97,7 @@
     {
      "title": "秋篠宮さま 61歳の誕生日",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83334",
-     "pubDate": "Mon, 30 Nov 2026 06:32:17 +0900"
+     "pubDate": "Mon, 30 Nov 2026 06:32:00 +0900"
     },
     {
      "title": "NHK文化センターで個人情報漏えい 121万人分か",
@@ -98,31 +123,6 @@
      "title": "東京 三軒茶屋駅通路で男性殴り死亡させた疑い 32歳会社員逮捕",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83320",
      "pubDate": "Sun, 29 Nov 2026 19:01:00 +0900"
-    },
-    {
-     "title": "核兵器禁止条約 30日から初の再検討会議 国連本部で開催",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83222",
-     "pubDate": "Sun, 29 Nov 2026 16:13:00 +0900"
-    },
-    {
-     "title": "栃木 さくら 店舗兼住宅など2棟が焼ける火事 男性1人死亡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83235",
-     "pubDate": "Sun, 29 Nov 2026 15:06:16 +0900"
-    },
-    {
-     "title": "神奈川 鎌倉 七里ヶ浜海岸でサーフィン中の50代男性が死亡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83219",
-     "pubDate": "Sun, 29 Nov 2026 14:23:00 +0900"
-    },
-    {
-     "title": "「軍犬報国」 戦地に送られた飼い犬たち",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261016de60175",
-     "pubDate": "Sun, 29 Nov 2026 14:14:17 +0900"
-    },
-    {
-     "title": "岡山 倉敷 事務所兼住宅で火事 焼け跡から1人の遺体",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83196",
-     "pubDate": "Sun, 29 Nov 2026 16:47:09 +0900"
     }
    ]
   },
@@ -131,6 +131,16 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "【きょうのおはBiz 11月30日(月)】AIで進む会議改革",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83444",
+     "pubDate": "Mon, 30 Nov 2026 12:05:57 +0900"
+    },
+    {
+     "title": "独AI企業が翻訳新モデル発表 スピード速く話者のトーンも再現",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83424",
+     "pubDate": "Mon, 30 Nov 2026 08:39:17 +0900"
+    },
     {
      "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83362",
@@ -195,16 +205,6 @@
      "title": "ニューバランス 会員のメールアドレス約12万件漏えいか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261126de81815",
      "pubDate": "Thu, 26 Nov 2026 16:31:26 +0900"
-    },
-    {
-     "title": "AI法改正案の概要 “事業者に安全確保義務 罰則適用も”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261126de81752",
-     "pubDate": "Thu, 26 Nov 2026 13:51:00 +0900"
-    },
-    {
-     "title": "アディーレ法律事務所 不正アクセスで個人情報漏えい",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261126de81692",
-     "pubDate": "Thu, 26 Nov 2026 12:20:00 +0900"
     }
    ]
   },
@@ -213,6 +213,21 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
+    {
+     "title": "スペイン総選挙 中道右派が第1党“極右政党と協力し政権交代”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83431",
+     "pubDate": "Mon, 30 Nov 2026 12:03:00 +0900"
+    },
+    {
+     "title": "北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83446",
+     "pubDate": "Mon, 30 Nov 2026 11:48:00 +0900"
+    },
+    {
+     "title": "独AI企業が翻訳新モデル発表 スピード速く話者のトーンも再現",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261130de83424",
+     "pubDate": "Mon, 30 Nov 2026 08:39:17 +0900"
+    },
     {
      "title": "スペースX “イランが攻撃に「スターリンク」利用”報道を否定",
      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83421",
@@ -226,7 +241,7 @@
     {
      "title": "OPECプラス閣僚会合 来年の原油生産目標の決定見送り",
      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83404",
-     "pubDate": "Mon, 30 Nov 2026 05:28:34 +0900"
+     "pubDate": "Mon, 30 Nov 2026 05:28:00 +0900"
     },
     {
      "title": "パキスタン サウジアラビアに陸軍部隊派遣へ",
@@ -241,7 +256,7 @@
     {
      "title": "マレーシアの国際空港で22歳の日本人女性が転落死",
      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83400",
-     "pubDate": "Mon, 30 Nov 2026 07:33:18 +0900"
+     "pubDate": "Mon, 30 Nov 2026 07:33:00 +0900"
     },
     {
      "title": "イスラエル 次期政権樹立へ与野党会談 “決裂した模様”",
@@ -272,21 +287,6 @@
      "title": "“イランが「スターリンク」を米軍基地攻撃に利用”米有力紙",
      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83175",
      "pubDate": "Sun, 29 Nov 2026 11:34:00 +0900"
-    },
-    {
-     "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83127",
-     "pubDate": "Sun, 29 Nov 2026 08:33:49 +0900"
-    },
-    {
-     "title": "スペイン 高速列車の事故から1か月 現場近くで花をたむけ追悼",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83122",
-     "pubDate": "Sun, 29 Nov 2026 08:31:00 +0900"
-    },
-    {
-     "title": "ネパール土石流 行方不明者のうち3900人超の死亡認定を勧告",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261129de83123",
-     "pubDate": "Sun, 29 Nov 2026 08:29:27 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "秋篠宮さま 皇族の定年制に言及",
-     "link": "https://news.yahoo.co.jp/pickup/6604485?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 22:10:29 GMT"
+     "title": "2遺体 男が生徒の投稿を見て接触",
+     "link": "https://news.yahoo.co.jp/pickup/6604536?source=rss",
+     "pubDate": "Mon, 30 Nov 2026 03:33:59 GMT"
     },
     {
-     "title": "文科相「辞任すべきだ」63% 毎日",
-     "link": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 21:56:46 GMT"
+     "title": "アリューシャン列島でM7.5の地震",
+     "link": "https://news.yahoo.co.jp/pickup/6604539?source=rss",
+     "pubDate": "Mon, 30 Nov 2026 04:09:45 GMT"
     },
     {
-     "title": "空港で邦人転落死 マレーシア報道",
-     "link": "https://news.yahoo.co.jp/pickup/6604482?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 21:40:13 GMT"
+     "title": "米大統領 スペイン政権敗北を歓迎",
+     "link": "https://news.yahoo.co.jp/pickup/6604511?source=rss",
+     "pubDate": "Mon, 30 Nov 2026 01:10:35 GMT"
     },
     {
-     "title": "2遺体 信じられないと男の勤務先",
-     "link": "https://news.yahoo.co.jp/pickup/6604489?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 22:35:59 GMT"
+     "title": "ベビーカー押す女性 事故で重体か",
+     "link": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
+     "pubDate": "Mon, 30 Nov 2026 03:45:44 GMT"
     },
     {
-     "title": "修学旅行で男子がのぞき 生徒怒り",
-     "link": "https://news.yahoo.co.jp/pickup/6604491?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 22:43:07 GMT"
+     "title": "異例 子どもの自転車側に過失100%",
+     "link": "https://news.yahoo.co.jp/pickup/6604524?source=rss",
+     "pubDate": "Mon, 30 Nov 2026 02:25:09 GMT"
     },
     {
-     "title": "床田 カープ史上初の宣言残留へ",
-     "link": "https://news.yahoo.co.jp/pickup/6604479?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 21:21:57 GMT"
+     "title": "鈴木誠也がパドレスと合意 米報道",
+     "link": "https://news.yahoo.co.jp/pickup/6604531?source=rss",
+     "pubDate": "Mon, 30 Nov 2026 02:55:43 GMT"
     },
     {
-     "title": "広島FAの坂倉将吾 ロッテ移籍へ",
-     "link": "https://news.yahoo.co.jp/pickup/6604487?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 22:20:48 GMT"
+     "title": "俳優・小説家の高橋洋子さん死去",
+     "link": "https://news.yahoo.co.jp/pickup/6604535?source=rss",
+     "pubDate": "Mon, 30 Nov 2026 03:13:02 GMT"
     },
     {
-     "title": "山P公演 30分前に生田斗真に打診",
-     "link": "https://news.yahoo.co.jp/pickup/6604484?source=rss",
-     "pubDate": "Sun, 29 Nov 2026 21:53:27 GMT"
+     "title": "あべこうじ自粛 妻の高橋愛が謝罪",
+     "link": "https://news.yahoo.co.jp/pickup/6604520?source=rss",
+     "pubDate": "Mon, 30 Nov 2026 01:59:45 GMT"
     }
    ]
   }
