@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T21:42:31.781Z",
+ "updatedAt": "2026-12-05T03:10:48.950Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
-     "pubDate": "Sat, 05 Dec 2026 05:01:00 +0900"
+     "title": "政府 社会支える「エッセンシャルサービス」にAI導入加速へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+     "pubDate": "Sat, 05 Dec 2026 11:52:23 +0900"
     },
     {
-     "title": "福岡県議会 海外活動経費の水増し 少なくとも4年前から",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86639",
-     "pubDate": "Sat, 05 Dec 2026 05:02:00 +0900"
-    },
-    {
-     "title": "LINEヤフー 利用者に無断で個人情報を外部企業へ送信",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86662",
-     "pubDate": "Sat, 05 Dec 2026 01:26:03 +0900"
-    },
-    {
-     "title": "トランプ大統領 “フアンCEO 会社を去る理由は見当たらず”",
+     "title": "米エヌビディア「内部統制に重大不備」四半期報告書提出できず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
-     "pubDate": "Sat, 05 Dec 2026 05:11:06 +0900"
+     "pubDate": "Sat, 05 Dec 2026 12:03:05 +0900"
     },
     {
-     "title": "核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86658",
-     "pubDate": "Sat, 05 Dec 2026 05:26:00 +0900"
+     "title": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
+     "pubDate": "Sat, 05 Dec 2026 11:15:53 +0900"
     },
     {
-     "title": "アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86667",
-     "pubDate": "Sat, 05 Dec 2026 05:22:00 +0900"
+     "title": "トランプ大統領の“政敵”ボルトン元補佐官に禁錮6か月の実刑",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86686",
+     "pubDate": "Sat, 05 Dec 2026 09:57:19 +0900"
     },
     {
-     "title": "トランプ大統領 “G20にプーチン大統領は出席しないだろう”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86672",
-     "pubDate": "Sat, 05 Dec 2026 05:16:59 +0900"
+     "title": "神奈川 横須賀の住宅で火事 1人暮らしの70歳の男性死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86714",
+     "pubDate": "Sat, 05 Dec 2026 12:02:27 +0900"
+    },
+    {
+     "title": "群馬 館林 2階建て住宅で火事 1人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86715",
+     "pubDate": "Sat, 05 Dec 2026 11:45:57 +0900"
+    },
+    {
+     "title": "【気象解説動画】季節外れの大雨に注意",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86680",
+     "pubDate": "Sat, 05 Dec 2026 08:12:00 +0900"
     }
    ]
   },
@@ -50,9 +50,24 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "群馬 館林 2階建て住宅で火事 1人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86715",
+     "pubDate": "Sat, 05 Dec 2026 11:45:57 +0900"
+    },
+    {
+     "title": "神奈川 横須賀の住宅で火事 1人暮らしの70歳の男性死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86714",
+     "pubDate": "Sat, 05 Dec 2026 12:02:27 +0900"
+    },
+    {
+     "title": "【動画】Pickup NEWS（12月5日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86577",
+     "pubDate": "Sat, 05 Dec 2026 06:56:40 +0900"
+    },
+    {
      "title": "核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86658",
-     "pubDate": "Sat, 05 Dec 2026 05:26:00 +0900"
+     "pubDate": "Sat, 05 Dec 2026 07:13:00 +0900"
     },
     {
      "title": "アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を",
@@ -62,7 +77,7 @@
     {
      "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86661",
-     "pubDate": "Sat, 05 Dec 2026 05:04:09 +0900"
+     "pubDate": "Sat, 05 Dec 2026 05:04:00 +0900"
     },
     {
      "title": "福岡県議会 海外活動経費の水増し 少なくとも4年前から",
@@ -108,21 +123,6 @@
      "title": "ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認",
      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86539",
      "pubDate": "Sat, 05 Dec 2026 00:05:00 +0900"
-    },
-    {
-     "title": "NHK障害福祉賞の贈呈式",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86467",
-     "pubDate": "Fri, 04 Dec 2026 18:15:00 +0900"
-    },
-    {
-     "title": "不祥事相次ぐ中 在日米軍が飲酒などの制限を強化",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86380",
-     "pubDate": "Fri, 04 Dec 2026 18:13:00 +0900"
-    },
-    {
-     "title": "福岡空港の新しい管制塔などの建設現場にJIS不適合生コン使用",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86386",
-     "pubDate": "Fri, 04 Dec 2026 17:45:00 +0900"
     }
    ]
   },
@@ -131,6 +131,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "政府 社会支える「エッセンシャルサービス」にAI導入加速へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+     "pubDate": "Sat, 05 Dec 2026 11:52:23 +0900"
+    },
     {
      "title": "「ノーベルウィーク」前に晩さん会のシェフとパティシエを発表",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86659",
@@ -200,11 +205,6 @@
      "title": "109シネマズ オンラインでのチケット販売停止 不正アクセスか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84952",
      "pubDate": "Wed, 02 Dec 2026 13:43:00 +0900"
-    },
-    {
-     "title": "小林製薬 委託先で削除されなかった顧客情報が漏えい",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261201de84710",
-     "pubDate": "Tue, 01 Dec 2026 22:44:00 +0900"
     }
    ]
   },
@@ -214,14 +214,49 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月5日の動き）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261111de73966",
+     "pubDate": "Sat, 05 Dec 2026 11:18:53 +0900"
+    },
+    {
+     "title": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
+     "pubDate": "Sat, 05 Dec 2026 11:15:53 +0900"
+    },
+    {
+     "title": "トランプ大統領の“政敵”ボルトン元補佐官に禁錮6か月の実刑",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86686",
+     "pubDate": "Sat, 05 Dec 2026 09:57:19 +0900"
+    },
+    {
+     "title": "IMO 船舶の排出削減ルール合意見送り 発効時期遅れる見通し",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86685",
+     "pubDate": "Sat, 05 Dec 2026 09:52:52 +0900"
+    },
+    {
+     "title": "ヨーロッパ各国などがロシアの「影の船団」制裁対象拡大で一致",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86677",
+     "pubDate": "Sat, 05 Dec 2026 06:46:51 +0900"
+    },
+    {
+     "title": "キューバで小型機が反政府ビラを散布 政府「明らかな挑発」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86678",
+     "pubDate": "Sat, 05 Dec 2026 06:45:30 +0900"
+    },
+    {
+     "title": "ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86664",
+     "pubDate": "Sat, 05 Dec 2026 06:42:00 +0900"
+    },
+    {
      "title": "武藤駐ロシア大使 離任を前に会見 “対話続けることが重要”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86657",
-     "pubDate": "Sat, 05 Dec 2026 05:39:26 +0900"
+     "pubDate": "Sat, 05 Dec 2026 05:39:00 +0900"
     },
     {
      "title": "核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86658",
-     "pubDate": "Sat, 05 Dec 2026 05:26:00 +0900"
+     "pubDate": "Sat, 05 Dec 2026 07:13:00 +0900"
     },
     {
      "title": "アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を",
@@ -234,9 +269,9 @@
      "pubDate": "Sat, 05 Dec 2026 05:16:59 +0900"
     },
     {
-     "title": "トランプ大統領 “フアンCEO 会社を去る理由は見当たらず”",
+     "title": "米エヌビディア「内部統制に重大不備」四半期報告書提出できず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
-     "pubDate": "Sat, 05 Dec 2026 05:11:06 +0900"
+     "pubDate": "Sat, 05 Dec 2026 12:03:05 +0900"
     },
     {
      "title": "「ノーベルウィーク」前に晩さん会のシェフとパティシエを発表",
@@ -252,41 +287,6 @@
      "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
      "pubDate": "Sat, 05 Dec 2026 00:41:00 +0900"
-    },
-    {
-     "title": "ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86539",
-     "pubDate": "Sat, 05 Dec 2026 00:05:00 +0900"
-    },
-    {
-     "title": "インドネシアのパプア地方で62人死亡 偽情報の拡散が背景か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86637",
-     "pubDate": "Sat, 05 Dec 2026 00:01:55 +0900"
-    },
-    {
-     "title": "イスラエル“アイゼンコット氏の連立協議で進展”現地メディア",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86632",
-     "pubDate": "Fri, 04 Dec 2026 22:46:58 +0900"
-    },
-    {
-     "title": "フアンCEO公聴会 疑惑追及相次ぐ“う回輸出拠点”マレーシアは",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86423",
-     "pubDate": "Fri, 04 Dec 2026 20:40:43 +0900"
-    },
-    {
-     "title": "ゼレンスキー大統領“ロシアの軍産複合体施設を長距離攻撃”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86564",
-     "pubDate": "Fri, 04 Dec 2026 21:08:35 +0900"
-    },
-    {
-     "title": "シリア軍幹部4人がサウジアラビアで死亡 フーシ派の攻撃か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86465",
-     "pubDate": "Fri, 04 Dec 2026 18:32:20 +0900"
-    },
-    {
-     "title": "ロシア核関連施設で火災 5人死亡 “住民などへの影響なし”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86536",
-     "pubDate": "Sat, 05 Dec 2026 02:14:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "米11月雇用6000人減 予想下回る",
-     "link": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
-     "pubDate": "Fri, 04 Dec 2026 14:08:22 GMT"
+     "title": "核禁条約の再検討会議 宣言採択",
+     "link": "https://news.yahoo.co.jp/pickup/6605102?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 01:37:28 GMT"
     },
     {
-     "title": "防衛費総額 首相来週にも表明へ",
-     "link": "https://news.yahoo.co.jp/pickup/6605073?source=rss",
-     "pubDate": "Fri, 04 Dec 2026 14:07:22 GMT"
+     "title": "出産基本単価 50万円台半ばで検討",
+     "link": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
+     "pubDate": "Fri, 04 Dec 2026 23:42:26 GMT"
     },
     {
-     "title": "備蓄米の保管 3年に短縮する方針",
-     "link": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
-     "pubDate": "Fri, 04 Dec 2026 13:29:28 GMT"
+     "title": "プーチン氏 米開催G20出席見送り",
+     "link": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 02:15:39 GMT"
     },
     {
-     "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
-     "link": "https://news.yahoo.co.jp/pickup/6605065?source=rss",
-     "pubDate": "Fri, 04 Dec 2026 13:05:20 GMT"
+     "title": "香港政府 日本歌手の出演巡り圧力",
+     "link": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 00:51:08 GMT"
     },
     {
-     "title": "共同通信記者が市職員に暴力行為",
-     "link": "https://news.yahoo.co.jp/pickup/6605069?source=rss",
-     "pubDate": "Fri, 04 Dec 2026 13:36:52 GMT"
+     "title": "6歳で旅立った娘 親に遺したもの",
+     "link": "https://news.yahoo.co.jp/pickup/6605100?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 00:56:51 GMT"
     },
     {
-     "title": "タイで娘殺され19年 時効撤廃訴え",
-     "link": "https://news.yahoo.co.jp/pickup/6605050?source=rss",
-     "pubDate": "Fri, 04 Dec 2026 09:29:31 GMT"
+     "title": "競技用シューズの復刻版 人気の訳",
+     "link": "https://news.yahoo.co.jp/pickup/6605098?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 00:44:07 GMT"
     },
     {
-     "title": "国宝 劇場版未公開シーンも放送へ",
-     "link": "https://news.yahoo.co.jp/pickup/6605076?source=rss",
-     "pubDate": "Fri, 04 Dec 2026 14:28:33 GMT"
+     "title": "武豊がJRA2万6000回騎乗 史上初",
+     "link": "https://news.yahoo.co.jp/pickup/6605106?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 02:27:55 GMT"
     },
     {
-     "title": "ウイカ 妊娠したのは双子と明かす",
-     "link": "https://news.yahoo.co.jp/pickup/6605067?source=rss",
-     "pubDate": "Fri, 04 Dec 2026 13:05:49 GMT"
+     "title": "VIVANTネタバレ回避 広がる理由",
+     "link": "https://news.yahoo.co.jp/pickup/6605101?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 01:11:59 GMT"
     }
    ]
   }
