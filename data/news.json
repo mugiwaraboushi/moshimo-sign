@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T20:43:45.190Z",
+ "updatedAt": "2026-12-06T01:56:54.192Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
+     "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86942",
+     "pubDate": "Sun, 06 Dec 2026 08:58:00 +0900"
+    },
+    {
+     "title": "【配信中】広い範囲で大気不安定 各地の様子は",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86994",
+     "pubDate": "Sun, 06 Dec 2026 10:27:45 +0900"
+    },
+    {
+     "title": "福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86934",
+     "pubDate": "Sun, 06 Dec 2026 08:15:00 +0900"
+    },
+    {
+     "title": "福岡 大分 佐賀に「線状降水帯直前予測」土砂災害など厳重警戒",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86923",
+     "pubDate": "Sun, 06 Dec 2026 08:41:00 +0900"
+    },
+    {
      "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86910",
-     "pubDate": "Sun, 06 Dec 2026 05:03:24 +0900"
+     "pubDate": "Sun, 06 Dec 2026 05:03:00 +0900"
     },
     {
-     "title": "季節外れの大雨に十分注意を 都心の年間降水量は記録更新か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86794",
-     "pubDate": "Sat, 05 Dec 2026 19:55:54 +0900"
+     "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86900",
+     "pubDate": "Sun, 06 Dec 2026 06:29:00 +0900"
     },
     {
-     "title": "中国 高速道路トンネルで車両火災 煙充満 後続バスの26人死亡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86888",
-     "pubDate": "Sat, 05 Dec 2026 22:26:00 +0900"
-    },
-    {
-     "title": "109シネマズ 新たに約170万件漏えいか 8日と9日は全館休館",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86881",
-     "pubDate": "Sat, 05 Dec 2026 21:12:00 +0900"
-    },
-    {
-     "title": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86890",
-     "pubDate": "Sat, 05 Dec 2026 21:51:58 +0900"
-    },
-    {
-     "title": "ホッキョクグマ「ピース」27歳に 人工哺育で国内最高齢 愛媛",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86806",
-     "pubDate": "Sat, 05 Dec 2026 18:04:47 +0900"
-    },
-    {
-     "title": "スノーボード平野歩夢 練習中に骨折 今季全大会への出場見送り",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86876",
-     "pubDate": "Sat, 05 Dec 2026 20:42:25 +0900"
+     "title": "福岡 朝倉 市内全域に避難指示 危険な場所から全員避難を",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86976",
+     "pubDate": "Sun, 06 Dec 2026 09:26:45 +0900"
     }
    ]
   },
@@ -49,6 +49,26 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86942",
+     "pubDate": "Sun, 06 Dec 2026 08:58:00 +0900"
+    },
+    {
+     "title": "【動画】Pickup NEWS（12月6日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86885",
+     "pubDate": "Sun, 06 Dec 2026 07:04:09 +0900"
+    },
+    {
+     "title": "子どもの救急現場 居合わせた人が人工呼吸行う割合 大幅に減少",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86898",
+     "pubDate": "Sun, 06 Dec 2026 06:58:04 +0900"
+    },
+    {
+     "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86900",
+     "pubDate": "Sun, 06 Dec 2026 06:29:00 +0900"
+    },
     {
      "title": "中国海警局の船2隻 尖閣諸島沖で日本の領海に侵入",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86901",
@@ -103,26 +123,6 @@
      "title": "菊池寛賞 北大路欣也さんや山岸凉子さんなど5人に贈られる",
      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86635",
      "pubDate": "Fri, 04 Dec 2026 23:36:29 +0900"
-    },
-    {
-     "title": "アレフ調査めぐり公安調査官が刑事裁判に 名古屋地裁",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86618",
-     "pubDate": "Fri, 04 Dec 2026 21:42:00 +0900"
-    },
-    {
-     "title": "「SENDAI光のページェント」始まる 仙台",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86599",
-     "pubDate": "Fri, 04 Dec 2026 20:56:25 +0900"
-    },
-    {
-     "title": "福岡県議会事務局 海外活動で議員ら負担すべき飲食費 公費支出",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86587",
-     "pubDate": "Fri, 04 Dec 2026 20:30:15 +0900"
-    },
-    {
-     "title": "「線状降水帯直前予測」“的中率”29％ 開始前の想定下回る",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86257",
-     "pubDate": "Fri, 04 Dec 2026 19:24:00 +0900"
     }
    ]
   },
@@ -131,6 +131,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "アンソロピックとオープンAI 暗号技術にぜい弱性発見 対策強化",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86929",
+     "pubDate": "Sun, 06 Dec 2026 06:51:05 +0900"
+    },
     {
      "title": "ノーベル賞 授賞式に向けそ※合さんがえんび服を試着",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86915",
@@ -200,11 +205,6 @@
      "title": "医療機関予約のメディカルノート 予約者などの情報漏えい",
      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85164",
      "pubDate": "Wed, 02 Dec 2026 18:28:00 +0900"
-    },
-    {
-     "title": "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261202de85168",
-     "pubDate": "Wed, 02 Dec 2026 18:20:00 +0900"
     }
    ]
   },
@@ -214,9 +214,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "パキスタン 武装勢力の鉱山施設襲撃 外国人3人含む8人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86945",
+     "pubDate": "Sun, 06 Dec 2026 09:16:55 +0900"
+    },
+    {
+     "title": "イスラエル最大野党党首 6日にも「政権樹立可能」と報告か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86943",
+     "pubDate": "Sun, 06 Dec 2026 08:29:39 +0900"
+    },
+    {
+     "title": "ウクライナ各地に攻撃 12人死亡 幼児含む5人けが",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86918",
+     "pubDate": "Sun, 06 Dec 2026 07:59:21 +0900"
+    },
+    {
+     "title": "アンソロピックとオープンAI 暗号技術にぜい弱性発見 対策強化",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86929",
+     "pubDate": "Sun, 06 Dec 2026 06:51:05 +0900"
+    },
+    {
+     "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86919",
+     "pubDate": "Sun, 06 Dec 2026 06:45:06 +0900"
+    },
+    {
+     "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86900",
+     "pubDate": "Sun, 06 Dec 2026 06:29:00 +0900"
+    },
+    {
      "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86910",
-     "pubDate": "Sun, 06 Dec 2026 05:03:24 +0900"
+     "pubDate": "Sun, 06 Dec 2026 05:03:00 +0900"
     },
     {
      "title": "ノーベル賞 授賞式に向けそ※合さんがえんび服を試着",
@@ -236,7 +266,7 @@
     {
      "title": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86890",
-     "pubDate": "Sat, 05 Dec 2026 21:51:58 +0900"
+     "pubDate": "Sat, 05 Dec 2026 21:51:00 +0900"
     },
     {
      "title": "エヌビディア半導体 “遠隔アクセス規制”が焦点に",
@@ -257,36 +287,6 @@
      "title": "米ホワイトハウス新報道官に国連大使のウォルツ氏",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86854",
      "pubDate": "Sat, 05 Dec 2026 19:00:11 +0900"
-    },
-    {
-     "title": "ウクライナの公共放送にも被害 ロシアによるキーウ攻撃続く",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86793",
-     "pubDate": "Sat, 05 Dec 2026 16:28:58 +0900"
-    },
-    {
-     "title": "ドイツ軍トップ ポーランドへのミサイル落下は\"攻撃\"",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86752",
-     "pubDate": "Sat, 05 Dec 2026 14:33:51 +0900"
-    },
-    {
-     "title": "「ホルムズ海峡付近でアメリカのF16戦闘機 墜落」複数メディア",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86746",
-     "pubDate": "Sat, 05 Dec 2026 18:52:00 +0900"
-    },
-    {
-     "title": "全米日系人博物館 再開館前に新しい常設展を報道公開",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86732",
-     "pubDate": "Sat, 05 Dec 2026 12:46:58 +0900"
-    },
-    {
-     "title": "パキスタンの鉱山施設襲撃で5人死亡 外国人含む20人ほど人質",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86734",
-     "pubDate": "Sat, 05 Dec 2026 19:46:29 +0900"
-    },
-    {
-     "title": "CIAやFBIへのサイバー攻撃 中国系ハッカー集団関与か 米紙報道",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86721",
-     "pubDate": "Sat, 05 Dec 2026 12:30:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "大型クロマグロ漁獲枠 25%増決定",
-     "link": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 12:39:32 GMT"
+     "title": "福岡県などに線状降水帯直前予測",
+     "link": "https://news.yahoo.co.jp/pickup/6605211?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 01:01:55 GMT"
     },
     {
-     "title": "裏金議員 パーティー再開が相次ぐ",
-     "link": "https://news.yahoo.co.jp/pickup/6605175?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 12:40:55 GMT"
+     "title": "建設や医療にAI重点導入 政府案",
+     "link": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 00:17:04 GMT"
     },
     {
-     "title": "ドクさん 胎児性水俣病患者と対談",
-     "link": "https://news.yahoo.co.jp/pickup/6605182?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 13:43:04 GMT"
+     "title": "釣り禁止の橋から海転落 67歳死亡",
+     "link": "https://news.yahoo.co.jp/pickup/6605208?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 00:43:18 GMT"
     },
     {
-     "title": "ウ侵攻で露兵60万人超死亡 英推計",
-     "link": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 14:09:34 GMT"
+     "title": "気球から落下し死亡 スタッフか",
+     "link": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 22:43:57 GMT"
     },
     {
-     "title": "へたれガンダム度々受難 守る人々",
-     "link": "https://news.yahoo.co.jp/pickup/6605181?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 13:37:40 GMT"
+     "title": "前橋のクマ 排水路出て人襲ったか",
+     "link": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
+     "pubDate": "Sat, 05 Dec 2026 23:52:12 GMT"
     },
     {
-     "title": "15歳の渡辺大睦 スノボW杯初優勝",
-     "link": "https://news.yahoo.co.jp/pickup/6605189?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 14:54:20 GMT"
+     "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
+     "link": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 00:23:04 GMT"
     },
     {
-     "title": "阿部詩ぼう然 まさかの反則負け",
-     "link": "https://news.yahoo.co.jp/pickup/6605159?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 10:18:36 GMT"
+     "title": "走り込み増 工藤氏指揮の注目点は",
+     "link": "https://news.yahoo.co.jp/pickup/6605206?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 00:25:10 GMT"
     },
     {
-     "title": "ファンモンの公演にDJケミカル氏",
-     "link": "https://news.yahoo.co.jp/pickup/6605183?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 14:00:24 GMT"
+     "title": "元広陵中井氏 一時家から出られず",
+     "link": "https://news.yahoo.co.jp/pickup/6605209?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 00:38:05 GMT"
     }
    ]
   }
