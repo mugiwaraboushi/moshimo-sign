@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T01:56:54.192Z",
+ "updatedAt": "2026-12-06T09:41:38.459Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,29 +8,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが",
+     "title": "前橋 地下水路逃げ出したクマ 緊急銃猟で駆除 水路での映像も",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86942",
-     "pubDate": "Sun, 06 Dec 2026 08:58:00 +0900"
+     "pubDate": "Sun, 06 Dec 2026 18:00:02 +0900"
     },
     {
-     "title": "【配信中】広い範囲で大気不安定 各地の様子は",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86994",
-     "pubDate": "Sun, 06 Dec 2026 10:27:45 +0900"
+     "title": "熊本 阿蘇地方と大分県西部に線状降水帯直前予測を発表 気象庁",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87224",
+     "pubDate": "Sun, 06 Dec 2026 17:44:00 +0900"
     },
     {
-     "title": "福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86934",
-     "pubDate": "Sun, 06 Dec 2026 08:15:00 +0900"
-    },
-    {
-     "title": "福岡 大分 佐賀に「線状降水帯直前予測」土砂災害など厳重警戒",
+     "title": "前線影響で九州北部は大雨 熊本と大分に線状降水帯直前予測も",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86923",
-     "pubDate": "Sun, 06 Dec 2026 08:41:00 +0900"
+     "pubDate": "Sun, 06 Dec 2026 18:27:51 +0900"
     },
     {
-     "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86910",
-     "pubDate": "Sun, 06 Dec 2026 05:03:00 +0900"
+     "title": "滝川クリステルさん運転の車が駐車場で事故 警備員と息子けが",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87188",
+     "pubDate": "Sun, 06 Dec 2026 18:07:00 +0900"
+    },
+    {
+     "title": "千葉 路線バスと乗用車が正面衝突 5人搬送 いずれも軽いけが",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87190",
+     "pubDate": "Sun, 06 Dec 2026 17:48:08 +0900"
     },
     {
      "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
@@ -38,9 +38,9 @@
      "pubDate": "Sun, 06 Dec 2026 06:29:00 +0900"
     },
     {
-     "title": "福岡 朝倉 市内全域に避難指示 危険な場所から全員避難を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261206de86976",
-     "pubDate": "Sun, 06 Dec 2026 09:26:45 +0900"
+     "title": "【映像】雨による被害や影響まとめ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87184",
+     "pubDate": "Sun, 06 Dec 2026 18:15:11 +0900"
     }
    ]
   },
@@ -50,14 +50,34 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
-     "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが",
+     "title": "滝川クリステルさん運転の車が駐車場で事故 警備員と息子けが",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87188",
+     "pubDate": "Sun, 06 Dec 2026 18:07:00 +0900"
+    },
+    {
+     "title": "千葉 路線バスと乗用車が正面衝突 5人搬送 いずれも軽いけが",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87190",
+     "pubDate": "Sun, 06 Dec 2026 17:48:08 +0900"
+    },
+    {
+     "title": "京王線 運転再開 桜上水駅とつつじヶ丘駅間の上下線",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87118",
+     "pubDate": "Sun, 06 Dec 2026 15:23:00 +0900"
+    },
+    {
+     "title": "非正規公務員の全国電話相談 物価高背景に生活困窮の声",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87053",
+     "pubDate": "Sun, 06 Dec 2026 12:55:00 +0900"
+    },
+    {
+     "title": "前橋 地下水路逃げ出したクマ 緊急銃猟で駆除 水路での映像も",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86942",
-     "pubDate": "Sun, 06 Dec 2026 08:58:00 +0900"
+     "pubDate": "Sun, 06 Dec 2026 18:00:02 +0900"
     },
     {
      "title": "【動画】Pickup NEWS（12月6日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86885",
-     "pubDate": "Sun, 06 Dec 2026 07:04:09 +0900"
+     "pubDate": "Sun, 06 Dec 2026 13:46:45 +0900"
     },
     {
      "title": "子どもの救急現場 居合わせた人が人工呼吸行う割合 大幅に減少",
@@ -103,26 +123,6 @@
      "title": "アメリカ 特殊詐欺の年間被害額3兆円に 日本などと連携強化を",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86667",
      "pubDate": "Sat, 05 Dec 2026 05:22:00 +0900"
-    },
-    {
-     "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86661",
-     "pubDate": "Sat, 05 Dec 2026 05:04:00 +0900"
-    },
-    {
-     "title": "福岡県議会 海外活動経費の水増し 少なくとも4年前から",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86639",
-     "pubDate": "Sat, 05 Dec 2026 05:02:00 +0900"
-    },
-    {
-     "title": "インドネシアのパプア地方で62人死亡 偽情報の拡散が背景か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86637",
-     "pubDate": "Sat, 05 Dec 2026 00:01:55 +0900"
-    },
-    {
-     "title": "菊池寛賞 北大路欣也さんや山岸凉子さんなど5人に贈られる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261204de86635",
-     "pubDate": "Fri, 04 Dec 2026 23:36:29 +0900"
     }
    ]
   },
@@ -131,6 +131,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "YouTube 完全にAIでつくられた楽曲を収益分配の対象外に",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87062",
+     "pubDate": "Sun, 06 Dec 2026 13:20:00 +0900"
+    },
     {
      "title": "アンソロピックとオープンAI 暗号技術にぜい弱性発見 対策強化",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86929",
@@ -200,11 +205,6 @@
      "title": "ツムラ 医療関係者向けサイトの利用者IDなど漏えいのおそれ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85180",
      "pubDate": "Wed, 02 Dec 2026 20:21:00 +0900"
-    },
-    {
-     "title": "医療機関予約のメディカルノート 予約者などの情報漏えい",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261202de85164",
-     "pubDate": "Wed, 02 Dec 2026 18:28:00 +0900"
     }
    ]
   },
@@ -213,6 +213,26 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
+    {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月6日の動き）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261111de73967",
+     "pubDate": "Sun, 06 Dec 2026 15:26:55 +0900"
+    },
+    {
+     "title": "米軍が13人殺害の元軍医に銃殺刑執行 死刑制度議論にも影響",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87060",
+     "pubDate": "Sun, 06 Dec 2026 14:01:00 +0900"
+    },
+    {
+     "title": "YouTube 完全にAIでつくられた楽曲を収益分配の対象外に",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87062",
+     "pubDate": "Sun, 06 Dec 2026 13:20:00 +0900"
+    },
+    {
+     "title": "米ヘグセス国防長官“日本は当事国として防衛費増額を”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261206de87071",
+     "pubDate": "Sun, 06 Dec 2026 13:18:00 +0900"
+    },
     {
      "title": "パキスタン 武装勢力の鉱山施設襲撃 外国人3人含む8人死亡",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86945",
@@ -236,7 +256,7 @@
     {
      "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86919",
-     "pubDate": "Sun, 06 Dec 2026 06:45:06 +0900"
+     "pubDate": "Sun, 06 Dec 2026 06:45:00 +0900"
     },
     {
      "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
@@ -267,26 +287,6 @@
      "title": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86890",
      "pubDate": "Sat, 05 Dec 2026 21:51:00 +0900"
-    },
-    {
-     "title": "エヌビディア半導体 “遠隔アクセス規制”が焦点に",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86785",
-     "pubDate": "Sat, 05 Dec 2026 20:00:00 +0900"
-    },
-    {
-     "title": "日中交流事業20年 都内で記念式典",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86860",
-     "pubDate": "Sat, 05 Dec 2026 19:16:00 +0900"
-    },
-    {
-     "title": "北京日本人学校の創立50年式典 在校生は減少傾向",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86805",
-     "pubDate": "Sat, 05 Dec 2026 19:01:00 +0900"
-    },
-    {
-     "title": "米ホワイトハウス新報道官に国連大使のウォルツ氏",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261205de86854",
-     "pubDate": "Sat, 05 Dec 2026 19:00:11 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "福岡県などに線状降水帯直前予測",
-     "link": "https://news.yahoo.co.jp/pickup/6605211?source=rss",
-     "pubDate": "Sun, 06 Dec 2026 01:01:55 GMT"
+     "title": "熊本・大分 線状降水帯発生の恐れ",
+     "link": "https://news.yahoo.co.jp/pickup/6605266?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 09:18:30 GMT"
     },
     {
-     "title": "建設や医療にAI重点導入 政府案",
-     "link": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
-     "pubDate": "Sun, 06 Dec 2026 00:17:04 GMT"
+     "title": "消費税減税 野党は効果を疑問視",
+     "link": "https://news.yahoo.co.jp/pickup/6605245?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 06:05:36 GMT"
     },
     {
-     "title": "釣り禁止の橋から海転落 67歳死亡",
-     "link": "https://news.yahoo.co.jp/pickup/6605208?source=rss",
-     "pubDate": "Sun, 06 Dec 2026 00:43:18 GMT"
+     "title": "14年に不明 マレーシア機捜索再開",
+     "link": "https://news.yahoo.co.jp/pickup/6605262?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 08:47:05 GMT"
     },
     {
-     "title": "気球から落下し死亡 スタッフか",
-     "link": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 22:43:57 GMT"
+     "title": "クマ被害 前橋市長「深くおわび」",
+     "link": "https://news.yahoo.co.jp/pickup/6605261?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 08:43:43 GMT"
     },
     {
-     "title": "前橋のクマ 排水路出て人襲ったか",
-     "link": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
-     "pubDate": "Sat, 05 Dec 2026 23:52:12 GMT"
+     "title": "クリステルさん運転 2人負傷事故",
+     "link": "https://news.yahoo.co.jp/pickup/6605260?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 08:26:00 GMT"
     },
     {
-     "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
-     "link": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
-     "pubDate": "Sun, 06 Dec 2026 00:23:04 GMT"
+     "title": "競馬 ミッキーファイトG1初制覇",
+     "link": "https://news.yahoo.co.jp/pickup/6605263?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 09:03:37 GMT"
     },
     {
-     "title": "走り込み増 工藤氏指揮の注目点は",
-     "link": "https://news.yahoo.co.jp/pickup/6605206?source=rss",
-     "pubDate": "Sun, 06 Dec 2026 00:25:10 GMT"
+     "title": "前田健太 米挑戦表明の織田に言及",
+     "link": "https://news.yahoo.co.jp/pickup/6605256?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 07:37:39 GMT"
     },
     {
-     "title": "元広陵中井氏 一時家から出られず",
-     "link": "https://news.yahoo.co.jp/pickup/6605209?source=rss",
-     "pubDate": "Sun, 06 Dec 2026 00:38:05 GMT"
+     "title": "福岡国際マラソン中止 相沢晃動揺",
+     "link": "https://news.yahoo.co.jp/pickup/6605246?source=rss",
+     "pubDate": "Sun, 06 Dec 2026 06:17:54 GMT"
     }
    ]
   }
