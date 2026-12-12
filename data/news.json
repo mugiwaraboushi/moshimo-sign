@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T15:53:35.852Z",
+ "updatedAt": "2026-12-12T07:54:32.897Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -42,7 +42,8 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
      "pubDate": "Sat, 12 Dec 2026 00:07:22 +0900"
     }
-   ]
+   ],
+   "stale": true
   },
   "nhk1": {
    "label": "NHK 社会",
@@ -124,7 +125,8 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90236",
      "pubDate": "Fri, 11 Dec 2026 19:10:41 +0900"
     }
-   ]
+   ],
+   "stale": true
   },
   "nhk3": {
    "label": "NHK 科学・文化",
@@ -206,7 +208,8 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261209de89249",
      "pubDate": "Wed, 09 Dec 2026 21:02:10 +0900"
     }
-   ]
+   ],
+   "stale": true
   },
   "nhk6": {
    "label": "NHK 国際",
@@ -288,7 +291,8 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89925",
      "pubDate": "Fri, 11 Dec 2026 07:21:42 +0900"
     }
-   ]
+   ],
+   "stale": true
   },
   "yahoo": {
    "label": "Yahoo!トピックス",
@@ -296,44 +300,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "国会会期23日まで延長 衆院が議決",
-     "link": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
-     "pubDate": "Fri, 11 Dec 2026 14:07:34 GMT"
+     "title": "福岡の蔵内前議長 証人尋問出頭へ",
+     "link": "https://news.yahoo.co.jp/pickup/6605957?source=rss",
+     "pubDate": "Sat, 12 Dec 2026 05:55:04 GMT"
     },
     {
-     "title": "5年間の防衛費66兆3000億円 首相",
-     "link": "https://news.yahoo.co.jp/pickup/6605897?source=rss",
-     "pubDate": "Fri, 11 Dec 2026 13:10:31 GMT"
+     "title": "13日～14日 太平洋側で大雨の恐れ",
+     "link": "https://news.yahoo.co.jp/pickup/6605974?source=rss",
+     "pubDate": "Sat, 12 Dec 2026 07:41:19 GMT"
     },
     {
-     "title": "陸尉死亡 指導役「あくまで訓練」",
-     "link": "https://news.yahoo.co.jp/pickup/6605900?source=rss",
-     "pubDate": "Fri, 11 Dec 2026 13:09:42 GMT"
+     "title": "2遺体 大学生のスマホ見つからず",
+     "link": "https://news.yahoo.co.jp/pickup/6605959?source=rss",
+     "pubDate": "Sat, 12 Dec 2026 05:52:37 GMT"
     },
     {
-     "title": "新宿アルタ跡地 複合ビル建設へ",
-     "link": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
-     "pubDate": "Fri, 11 Dec 2026 13:22:45 GMT"
+     "title": "飲食店ドタキャン 少人数でも打撃",
+     "link": "https://news.yahoo.co.jp/pickup/6605970?source=rss",
+     "pubDate": "Sat, 12 Dec 2026 07:31:22 GMT"
     },
     {
-     "title": "パンチくん死ぬ 世界各国で速報",
-     "link": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
-     "pubDate": "Fri, 11 Dec 2026 13:48:25 GMT"
+     "title": "がん発信 寛解後に中傷され罪悪感",
+     "link": "https://news.yahoo.co.jp/pickup/6605966?source=rss",
+     "pubDate": "Sat, 12 Dec 2026 06:52:08 GMT"
     },
     {
-     "title": "マリニン4連覇 異次元のジャンプ",
-     "link": "https://news.yahoo.co.jp/pickup/6605906?source=rss",
-     "pubDate": "Fri, 11 Dec 2026 14:30:22 GMT"
+     "title": "花子さん 最後の舞台は場内喝采",
+     "link": "https://news.yahoo.co.jp/pickup/6605967?source=rss",
+     "pubDate": "Sat, 12 Dec 2026 06:58:14 GMT"
     },
     {
-     "title": "井上尚弥戦の交渉決裂 バムが声明",
-     "link": "https://news.yahoo.co.jp/pickup/6605902?source=rss",
-     "pubDate": "Fri, 11 Dec 2026 13:28:16 GMT"
+     "title": "桑田氏 母校に言及「最悪の事態」",
+     "link": "https://news.yahoo.co.jp/pickup/6605968?source=rss",
+     "pubDate": "Sat, 12 Dec 2026 06:59:38 GMT"
     },
     {
-     "title": "俳優は受け身 賀来賢人の危機感",
-     "link": "https://news.yahoo.co.jp/pickup/6605896?source=rss",
-     "pubDate": "Fri, 11 Dec 2026 13:24:06 GMT"
+     "title": "日本ハム 清宮虎多朗と育成再契約",
+     "link": "https://news.yahoo.co.jp/pickup/6605952?source=rss",
+     "pubDate": "Sat, 12 Dec 2026 05:03:45 GMT"
     }
    ]
   }
