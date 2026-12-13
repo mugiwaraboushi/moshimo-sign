@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T23:26:09.221Z",
+ "updatedAt": "2026-12-13T10:05:51.388Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
-     "pubDate": "Sun, 13 Dec 2026 05:42:00 +0900"
+     "title": "佐田岬沖 小型機墜落 水中カメラ調査「機内に人影らしきもの」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90901",
+     "pubDate": "Sun, 13 Dec 2026 18:05:00 +0900"
     },
     {
-     "title": "“米大統領 ゼレンスキー大統領にロシア訪問促す”英メディア",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
-     "pubDate": "Sun, 13 Dec 2026 07:44:40 +0900"
+     "title": "相続人なき国庫帰属の財産1285億円 2年連続で1200億円超に",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90787",
+     "pubDate": "Sun, 13 Dec 2026 17:49:47 +0900"
     },
     {
-     "title": "フィギュアGPファイナル 島田麻央が優勝 日本勢表彰台独占",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
-     "pubDate": "Sat, 12 Dec 2026 22:55:00 +0900"
+     "title": "ANA系の航空貨物が受付停止 不正アクセスの影響で",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90915",
+     "pubDate": "Sun, 13 Dec 2026 18:33:52 +0900"
     },
     {
-     "title": "旅客船 飛鳥2 相模湾沖で一時航行できず 電気系統不具合か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90727",
-     "pubDate": "Sun, 13 Dec 2026 06:51:59 +0900"
+     "title": "アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90845",
+     "pubDate": "Sun, 13 Dec 2026 16:14:00 +0900"
     },
     {
-     "title": "硫黄島の噴火で溶岩流を確認 気象庁は船舶に警戒呼びかけ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90689",
-     "pubDate": "Sun, 13 Dec 2026 05:35:23 +0900"
+     "title": "イスラエルで新政権への抗議集会 一部で混乱も",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90909",
+     "pubDate": "Sun, 13 Dec 2026 18:46:16 +0900"
     },
     {
-     "title": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
-     "pubDate": "Sun, 13 Dec 2026 05:07:47 +0900"
+     "title": "高市首相 G20出席でアメリカに出発 “日本の取り組みを発信\"",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90781",
+     "pubDate": "Sun, 13 Dec 2026 18:32:00 +0900"
     },
     {
-     "title": "愛媛 佐田岬沖 小型機墜落事故 13日も搭乗3人の捜索続く",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90714",
-     "pubDate": "Sun, 13 Dec 2026 04:47:00 +0900"
+     "title": "自民 鈴木幹事長 消費税と定数削減 延長国会で成立図る",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90870",
+     "pubDate": "Sun, 13 Dec 2026 17:53:34 +0900"
     }
    ]
   },
@@ -50,19 +50,59 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "ANA系の航空貨物が受付停止 不正アクセスの影響で",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90915",
+     "pubDate": "Sun, 13 Dec 2026 18:33:52 +0900"
+    },
+    {
+     "title": "佐田岬沖 小型機墜落 水中カメラ調査「機内に人影らしきもの」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90901",
+     "pubDate": "Sun, 13 Dec 2026 18:05:00 +0900"
+    },
+    {
+     "title": "相続人なき国庫帰属の財産1285億円 2年連続で1200億円超に",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90787",
+     "pubDate": "Sun, 13 Dec 2026 17:49:47 +0900"
+    },
+    {
+     "title": "一時自力航行不能の旅客船「飛鳥2」横浜港到着 けが人などなし",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90835",
+     "pubDate": "Sun, 13 Dec 2026 16:22:40 +0900"
+    },
+    {
+     "title": "足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90786",
+     "pubDate": "Sun, 13 Dec 2026 11:43:49 +0900"
+    },
+    {
+     "title": "愛媛 佐田岬沖 小型機墜落で3人の捜索続く 機体引き揚げ検討も",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90783",
+     "pubDate": "Sun, 13 Dec 2026 11:41:00 +0900"
+    },
+    {
+     "title": "富山 砺波 車に3人はねられ2人意識不明",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90766",
+     "pubDate": "Sun, 13 Dec 2026 11:05:14 +0900"
+    },
+    {
+     "title": "兵庫 佐用町 養鶏場で火事 ひな約2万羽焼ける",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90761",
+     "pubDate": "Sun, 13 Dec 2026 10:15:00 +0900"
+    },
+    {
      "title": "脳腫瘍のマウス生存延ばす実験成功 鍵は“がん幹細胞” 山形大",
      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90741",
-     "pubDate": "Sun, 13 Dec 2026 07:01:53 +0900"
+     "pubDate": "Sun, 13 Dec 2026 07:01:00 +0900"
     },
     {
      "title": "【動画】Pickup NEWS（12月13日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90690",
-     "pubDate": "Sun, 13 Dec 2026 07:01:20 +0900"
+     "pubDate": "Sun, 13 Dec 2026 14:19:04 +0900"
     },
     {
      "title": "旅客船 飛鳥2 相模湾沖で一時航行できず 電気系統不具合か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90727",
-     "pubDate": "Sun, 13 Dec 2026 06:51:59 +0900"
+     "pubDate": "Sun, 13 Dec 2026 09:14:00 +0900"
     },
     {
      "title": "硫黄島の噴火で溶岩流を確認 気象庁は船舶に警戒呼びかけ",
@@ -83,46 +123,6 @@
      "title": "紀子さま 佳子さま 悠仁さま 沖縄の伝統芸能を鑑賞",
      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90668",
      "pubDate": "Sat, 12 Dec 2026 19:09:00 +0900"
-    },
-    {
-     "title": "熊本 過去の地震の痕跡発見か 海と陸の断層が連動の可能性も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90654",
-     "pubDate": "Sat, 12 Dec 2026 18:42:47 +0900"
-    },
-    {
-     "title": "“異常な状態 怒りの気持ちを持って”拉致被害者の家族が訴え",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90646",
-     "pubDate": "Sat, 12 Dec 2026 18:25:05 +0900"
-    },
-    {
-     "title": "東京 足立区 アパートで女性が刺され死亡 殺人事件として捜査",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90642",
-     "pubDate": "Sat, 12 Dec 2026 20:42:04 +0900"
-    },
-    {
-     "title": "愛媛 佐田岬沖で行方不明の小型機とみられる機体見つかる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90639",
-     "pubDate": "Sat, 12 Dec 2026 18:40:00 +0900"
-    },
-    {
-     "title": "世田谷一家殺害事件からまもなく26年 情報提供呼びかけ 警視庁",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90551",
-     "pubDate": "Sat, 12 Dec 2026 14:42:00 +0900"
-    },
-    {
-     "title": "子ザル「パンチ」 突然の死に別れ惜しむ 海外でも相次ぎ報道",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90532",
-     "pubDate": "Sat, 12 Dec 2026 17:19:00 +0900"
-    },
-    {
-     "title": "宮城 山中に2人の遺体 静岡の大学生のスマホ見つからず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90543",
-     "pubDate": "Sat, 12 Dec 2026 11:57:00 +0900"
-    },
-    {
-     "title": "【動画】Pickup NEWS（12月12日）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261211de90221",
-     "pubDate": "Sat, 12 Dec 2026 19:53:56 +0900"
     }
    ]
   },
@@ -132,9 +132,14 @@
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
     {
+     "title": "放し飼い卵は「うまみ」が特徴 同じ餌でも飼育環境で味に違い",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90751",
+     "pubDate": "Sun, 13 Dec 2026 09:24:00 +0900"
+    },
+    {
      "title": "脳腫瘍のマウス生存延ばす実験成功 鍵は“がん幹細胞” 山形大",
      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90741",
-     "pubDate": "Sun, 13 Dec 2026 07:01:53 +0900"
+     "pubDate": "Sun, 13 Dec 2026 07:01:00 +0900"
     },
     {
      "title": "めおと漫才コンビ「宮川大助・花子」の宮川花子さん死去 72歳",
@@ -200,11 +205,6 @@
      "title": "日本の探査機「みお」ヨーロッパの探査機から分離 水星観測へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89362",
      "pubDate": "Thu, 10 Dec 2026 09:27:00 +0900"
-    },
-    {
-     "title": "ノーベル賞授賞式 化学賞のそ※合さん出席へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261209de89314",
-     "pubDate": "Thu, 10 Dec 2026 07:13:00 +0900"
     }
    ]
   },
@@ -214,6 +214,36 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ロシアで拘束された北海道新聞記者を励ます手紙書く催し 都内",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90923",
+     "pubDate": "Sun, 13 Dec 2026 18:50:38 +0900"
+    },
+    {
+     "title": "イスラエルで新政権への抗議集会 一部で混乱も",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90909",
+     "pubDate": "Sun, 13 Dec 2026 18:46:16 +0900"
+    },
+    {
+     "title": "アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90845",
+     "pubDate": "Sun, 13 Dec 2026 16:14:00 +0900"
+    },
+    {
+     "title": "南京事件追悼式典で中国副首相「軍国主義再燃決して許さない」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90815",
+     "pubDate": "Sun, 13 Dec 2026 15:01:00 +0900"
+    },
+    {
+     "title": "中国「一帯一路」の一環 マレーシアの鉄道が一部区間で開通",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90813",
+     "pubDate": "Sun, 13 Dec 2026 14:53:00 +0900"
+    },
+    {
+     "title": "陸自の長射程ミサイル北海道配備に北朝鮮が反発「標的に指定」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261213de90802",
+     "pubDate": "Sun, 13 Dec 2026 13:33:02 +0900"
+    },
+    {
      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月13日の動き）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261111de74041",
      "pubDate": "Sun, 13 Dec 2026 08:02:51 +0900"
@@ -221,7 +251,7 @@
     {
      "title": "“米大統領 ゼレンスキー大統領にロシア訪問促す”英メディア",
      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
-     "pubDate": "Sun, 13 Dec 2026 07:44:40 +0900"
+     "pubDate": "Sun, 13 Dec 2026 07:44:00 +0900"
     },
     {
      "title": "ウクライナ エネルギー施設攻撃で「最も命が脅かされる冬に」",
@@ -236,7 +266,7 @@
     {
      "title": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
-     "pubDate": "Sun, 13 Dec 2026 05:07:47 +0900"
+     "pubDate": "Sun, 13 Dec 2026 05:07:00 +0900"
     },
     {
      "title": "高市首相 EU委員長と会談へ“EV優遇措置念頭に協議開始調整”",
@@ -257,36 +287,6 @@
      "title": "国連事務総長の後任が決まらない いったいなぜ？",
      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90526",
      "pubDate": "Sat, 12 Dec 2026 19:24:00 +0900"
-    },
-    {
-     "title": "米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90612",
-     "pubDate": "Sat, 12 Dec 2026 16:46:00 +0900"
-    },
-    {
-     "title": "米国防総省当局者“日本が安全保障環境を現実的に”防衛費巡り",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
-     "pubDate": "Sat, 12 Dec 2026 15:14:00 +0900"
-    },
-    {
-     "title": "米イスラム施設銃撃で1人死亡 ヘイトクライムの可能性も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90560",
-     "pubDate": "Sat, 12 Dec 2026 14:02:17 +0900"
-    },
-    {
-     "title": "WTI原油先物1バレル75ドル台 約4か月ぶり水準に下落",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90513",
-     "pubDate": "Sat, 12 Dec 2026 08:21:00 +0900"
-    },
-    {
-     "title": "韓国美容医療アプリ 日本の利用者約42万人分の個人情報流出",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90512",
-     "pubDate": "Sat, 12 Dec 2026 07:52:00 +0900"
-    },
-    {
-     "title": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
-     "pubDate": "Sat, 12 Dec 2026 07:14:13 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "トランプ氏と習氏 夕食会を開催へ",
-     "link": "https://news.yahoo.co.jp/pickup/6606040?source=rss",
-     "pubDate": "Sat, 12 Dec 2026 22:45:59 GMT"
+     "title": "NYで中国系移民死亡 全米で抗議",
+     "link": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
+     "pubDate": "Sun, 13 Dec 2026 08:08:59 GMT"
     },
     {
-     "title": "北朝鮮 日本のミサイル配備に警告",
-     "link": "https://news.yahoo.co.jp/pickup/6606039?source=rss",
-     "pubDate": "Sat, 12 Dec 2026 22:48:18 GMT"
+     "title": "米副大統領 グローバリズムは終焉",
+     "link": "https://news.yahoo.co.jp/pickup/6606092?source=rss",
+     "pubDate": "Sun, 13 Dec 2026 07:37:19 GMT"
     },
     {
-     "title": "セルビアの工場で爆発 11人死亡",
-     "link": "https://news.yahoo.co.jp/pickup/6606032?source=rss",
-     "pubDate": "Sat, 12 Dec 2026 22:12:49 GMT"
+     "title": "香港ファンド 永守重信氏らを提訴",
+     "link": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
+     "pubDate": "Sun, 13 Dec 2026 08:48:15 GMT"
     },
     {
-     "title": "「私的訓練」指導役が口止め指示",
-     "link": "https://news.yahoo.co.jp/pickup/6606036?source=rss",
-     "pubDate": "Sat, 12 Dec 2026 22:30:49 GMT"
+     "title": "事故で6人けが ひき逃げ疑い逮捕",
+     "link": "https://news.yahoo.co.jp/pickup/6606107?source=rss",
+     "pubDate": "Sun, 13 Dec 2026 09:33:39 GMT"
     },
     {
-     "title": "6人けが事故 複数人が逃走後出頭",
-     "link": "https://news.yahoo.co.jp/pickup/6606031?source=rss",
-     "pubDate": "Sat, 12 Dec 2026 22:13:41 GMT"
+     "title": "ボート転覆し救助 1人心肺停止",
+     "link": "https://news.yahoo.co.jp/pickup/6606100?source=rss",
+     "pubDate": "Sun, 13 Dec 2026 08:47:24 GMT"
     },
     {
-     "title": "登山道で50m滑落 62歳女性死亡",
-     "link": "https://news.yahoo.co.jp/pickup/6606033?source=rss",
-     "pubDate": "Sat, 12 Dec 2026 22:16:00 GMT"
+     "title": "SB栗原 契約交渉に「ドキドキ」",
+     "link": "https://news.yahoo.co.jp/pickup/6606106?source=rss",
+     "pubDate": "Sun, 13 Dec 2026 09:32:18 GMT"
     },
     {
-     "title": "織田への55番提示 桑田真澄氏驚き",
-     "link": "https://news.yahoo.co.jp/pickup/6606035?source=rss",
-     "pubDate": "Sat, 12 Dec 2026 22:29:26 GMT"
+     "title": "女性調教師初JRA・G1制覇 阪神JF",
+     "link": "https://news.yahoo.co.jp/pickup/6606096?source=rss",
+     "pubDate": "Sun, 13 Dec 2026 08:17:05 GMT"
     },
     {
-     "title": "銅の千葉 演技前にぬいぐるみ直撃",
-     "link": "https://news.yahoo.co.jp/pickup/6606026?source=rss",
-     "pubDate": "Sat, 12 Dec 2026 14:23:50 GMT"
+     "title": "クリステル ラジオ出演を見合わせ",
+     "link": "https://news.yahoo.co.jp/pickup/6606108?source=rss",
+     "pubDate": "Sun, 13 Dec 2026 09:55:29 GMT"
     }
    ]
   }
