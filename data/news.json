@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:23:28.710Z",
+ "updatedAt": "2026-12-18T20:39:23.116Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -42,7 +42,8 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94034",
      "pubDate": "Fri, 18 Dec 2026 22:32:00 +0900"
     }
-   ]
+   ],
+   "stale": true
   },
   "nhk1": {
    "label": "NHK 社会",
@@ -124,7 +125,8 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93683",
      "pubDate": "Fri, 18 Dec 2026 19:52:00 +0900"
     }
-   ]
+   ],
+   "stale": true
   },
   "nhk3": {
    "label": "NHK 科学・文化",
@@ -206,7 +208,8 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91493",
      "pubDate": "Mon, 14 Dec 2026 20:23:29 +0900"
     }
-   ]
+   ],
+   "stale": true
   },
   "nhk6": {
    "label": "NHK 国際",
@@ -288,7 +291,8 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93445",
      "pubDate": "Fri, 18 Dec 2026 06:58:05 +0900"
     }
-   ]
+   ],
+   "stale": true
   },
   "yahoo": {
    "label": "Yahoo!トピックス",
