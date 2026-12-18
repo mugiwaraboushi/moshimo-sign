@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T03:45:30.289Z",
+ "updatedAt": "2026-12-18T10:07:14.270Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "日銀 利上げ決定 政策金利1.5％に 年3回利上げはバブル期以来",
+     "title": "【速報中】安全保障関連3文書を閣議決定",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93683",
+     "pubDate": "Fri, 18 Dec 2026 18:58:00 +0900"
+    },
+    {
+     "title": "【詳しく】日銀が利上げ 政策金利1.5％に 年3回はバブル期以来",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
-     "pubDate": "Fri, 18 Dec 2026 12:19:27 +0900"
+     "pubDate": "Fri, 18 Dec 2026 18:54:24 +0900"
+    },
+    {
+     "title": "安全保障関連の3文書 3つの焦点 検討の経緯は",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93694",
+     "pubDate": "Fri, 18 Dec 2026 17:43:24 +0900"
+    },
+    {
+     "title": "自民 維新 税制改正大綱決定 私たちの暮らしは？ 地域は？",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+     "pubDate": "Fri, 18 Dec 2026 18:40:26 +0900"
     },
     {
      "title": "陸自隊員死亡 逮捕の現役隊員と過去に同じ駐屯地所属で接点か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93481",
-     "pubDate": "Fri, 18 Dec 2026 11:56:00 +0900"
+     "pubDate": "Fri, 18 Dec 2026 18:23:25 +0900"
     },
     {
-     "title": "横浜高校 織田翔希投手が巨人入団を表明 『松井監督のもとで』",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93475",
-     "pubDate": "Fri, 18 Dec 2026 12:30:35 +0900"
+     "title": "【動画】気象予報士が解説 東京23区でも日曜夜から雪か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93742",
+     "pubDate": "Fri, 18 Dec 2026 16:19:00 +0900"
     },
     {
-     "title": "千葉 東関東道でワゴン車が大型バスに追突 4人搬送され2人重体",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93462",
-     "pubDate": "Fri, 18 Dec 2026 12:18:03 +0900"
-    },
-    {
-     "title": "政府 安全保障関連3文書 きょう夕方にも閣議決定へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93517",
-     "pubDate": "Fri, 18 Dec 2026 11:52:00 +0900"
-    },
-    {
-     "title": "自民 維新 税制改正大綱了承 東京と地方の税収格差是正へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
-     "pubDate": "Fri, 18 Dec 2026 11:13:00 +0900"
-    },
-    {
-     "title": "エヌビディア問題 米 商務長官「ベッセント財務長官らに責任」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93504",
-     "pubDate": "Fri, 18 Dec 2026 11:22:00 +0900"
+     "title": "NHK紅白歌合戦 出場歌手の曲目決まる【曲目一覧】",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93588",
+     "pubDate": "Fri, 18 Dec 2026 17:04:00 +0900"
     }
    ]
   },
@@ -50,9 +50,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "安保3文書めぐり 被団協「非核三原則 法制化を」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93759",
+     "pubDate": "Fri, 18 Dec 2026 18:49:31 +0900"
+    },
+    {
+     "title": "【速報中】安全保障関連3文書を閣議決定",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93683",
+     "pubDate": "Fri, 18 Dec 2026 18:58:00 +0900"
+    },
+    {
+     "title": "宮内庁 天皇陛下撮影の新たな保護犬 「海鈴」の写真を公開",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93685",
+     "pubDate": "Fri, 18 Dec 2026 15:01:33 +0900"
+    },
+    {
+     "title": "民間で働く障害者72万人 過去最多も雇用率達成企業は半数未満",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93505",
+     "pubDate": "Fri, 18 Dec 2026 14:15:00 +0900"
+    },
+    {
+     "title": "ソニー生命 顧客から不正な金銭受け取り 新たに5000万円超判明",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93633",
+     "pubDate": "Fri, 18 Dec 2026 13:17:00 +0900"
+    },
+    {
+     "title": "秋篠宮ご夫妻 国連加盟70周年の記念式典に出席",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93638",
+     "pubDate": "Fri, 18 Dec 2026 13:10:00 +0900"
+    },
+    {
      "title": "陸自隊員死亡 逮捕の現役隊員と過去に同じ駐屯地所属で接点か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93481",
-     "pubDate": "Fri, 18 Dec 2026 11:56:00 +0900"
+     "pubDate": "Fri, 18 Dec 2026 18:23:25 +0900"
     },
     {
      "title": "政府 安全保障関連3文書 きょう夕方にも閣議決定へ",
@@ -62,22 +92,22 @@
     {
      "title": "小泉防衛相 陸自の「私的な訓練」来週特別防衛監察の状況確認",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93535",
-     "pubDate": "Fri, 18 Dec 2026 12:41:51 +0900"
+     "pubDate": "Fri, 18 Dec 2026 17:02:00 +0900"
     },
     {
      "title": "子どものSNS 年齢制限見送り事業者に年齢確認など対策義務づけ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93515",
-     "pubDate": "Fri, 18 Dec 2026 11:32:45 +0900"
+     "pubDate": "Fri, 18 Dec 2026 18:34:08 +0900"
     },
     {
-     "title": "スマホデータ提供命令拒否した罪での起訴 一律取り消しの方針",
+     "title": "スマホデータの提供命令拒否で起訴の6件 取り消し 最高検察庁",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93487",
-     "pubDate": "Fri, 18 Dec 2026 10:51:19 +0900"
+     "pubDate": "Fri, 18 Dec 2026 18:57:04 +0900"
     },
     {
-     "title": "千葉 東関東道でワゴン車が大型バスに追突 4人搬送され2人重体",
+     "title": "千葉 東関東道でワゴン車が大型バスに追突 1人死亡 1人重体",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93462",
-     "pubDate": "Fri, 18 Dec 2026 12:18:03 +0900"
+     "pubDate": "Fri, 18 Dec 2026 18:06:23 +0900"
     },
     {
      "title": "「おせち」「おでん」にも影響？ 練り物に“緊急事態”",
@@ -87,42 +117,12 @@
     {
      "title": "【動画】Pickup NEWS（12月18日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93313",
-     "pubDate": "Fri, 18 Dec 2026 09:59:41 +0900"
+     "pubDate": "Fri, 18 Dec 2026 13:48:08 +0900"
     },
     {
      "title": "薬価改定 革新的新薬を高く設定できるよう見直しへ詰めの調整",
      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93401",
      "pubDate": "Fri, 18 Dec 2026 05:20:00 +0900"
-    },
-    {
-     "title": "陸自隊員死亡事件「暴行の認識なく訓練のつもりだった」説明",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93435",
-     "pubDate": "Fri, 18 Dec 2026 05:01:00 +0900"
-    },
-    {
-     "title": "JR山手線 運転再開",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93390",
-     "pubDate": "Thu, 17 Dec 2026 23:48:28 +0900"
-    },
-    {
-     "title": "福岡県議会“ハワイでゴルフ3回”証言 第三者委に訪問報告なし",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93357",
-     "pubDate": "Thu, 17 Dec 2026 21:41:00 +0900"
-    },
-    {
-     "title": "東京 上野 金2キロ「持ち逃げされた」通報 窃盗事件として捜査",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93353",
-     "pubDate": "Thu, 17 Dec 2026 22:50:34 +0900"
-    },
-    {
-     "title": "中国で反スパイ法違反として韓国人技術者に懲役8年判決",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93330",
-     "pubDate": "Thu, 17 Dec 2026 20:17:00 +0900"
-    },
-    {
-     "title": "教員グループの児童盗撮事件 岡山の元小学校教諭に実刑判決",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93310",
-     "pubDate": "Thu, 17 Dec 2026 19:25:50 +0900"
     }
    ]
   },
@@ -131,6 +131,16 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "NHK紅白歌合戦 出場歌手の曲目決まる【曲目一覧】",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93588",
+     "pubDate": "Fri, 18 Dec 2026 17:04:00 +0900"
+    },
+    {
+     "title": "インフルエンザ前週から横ばい 6県で1医療機関あたり30人超",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93753",
+     "pubDate": "Fri, 18 Dec 2026 16:53:00 +0900"
+    },
     {
      "title": "二酸化炭素を使ってプラスチックをつくる新技術 理研など",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93410",
@@ -195,16 +205,6 @@
      "title": "ラコステ 不正アクセスで2万6000人余の顧客情報漏えい",
      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91485",
      "pubDate": "Mon, 14 Dec 2026 20:10:00 +0900"
-    },
-    {
-     "title": "旅行予約サイト「じゃらん」不審なアクセス検知もサービス再開",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261214de91356",
-     "pubDate": "Mon, 14 Dec 2026 20:37:54 +0900"
-    },
-    {
-     "title": "ウォンテッドリー 利用者の勤務先や氏名など流出",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261214de91352",
-     "pubDate": "Mon, 14 Dec 2026 17:33:00 +0900"
     }
    ]
   },
@@ -214,14 +214,44 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "アメリカの人口 約70年ぶりに流出超過に 背景に移民制限",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93768",
+     "pubDate": "Fri, 18 Dec 2026 16:46:44 +0900"
+    },
+    {
+     "title": "台湾でエヌビディア半導体盗まれ中国に転売か 台湾メディア",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93686",
+     "pubDate": "Fri, 18 Dec 2026 15:16:02 +0900"
+    },
+    {
+     "title": "国連加盟70年 高市首相 “分断危機の今こそ責任果たす”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93707",
+     "pubDate": "Fri, 18 Dec 2026 15:10:06 +0900"
+    },
+    {
+     "title": "韓国 イ・ジェミョン大統領の支持率 2週続けて過去最低に",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93658",
+     "pubDate": "Fri, 18 Dec 2026 14:52:39 +0900"
+    },
+    {
+     "title": "北朝鮮 キム・ジョンイル氏の死去15年で忠誠呼びかけ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93635",
+     "pubDate": "Fri, 18 Dec 2026 13:20:00 +0900"
+    },
+    {
+     "title": "アメリカ「中国が発表したトランプ大統領の台湾発言は不正確」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93625",
+     "pubDate": "Fri, 18 Dec 2026 13:03:00 +0900"
+    },
+    {
      "title": "エヌビディア問題 米 商務長官「ベッセント財務長官らに責任」",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93504",
      "pubDate": "Fri, 18 Dec 2026 11:22:00 +0900"
     },
     {
-     "title": "日米の研究機関が共同で情報セキュリティー対策の強化を検証",
+     "title": "日米の研究機関がAIを悪用したサイバー攻撃の対策強化を検証",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93458",
-     "pubDate": "Fri, 18 Dec 2026 10:36:37 +0900"
+     "pubDate": "Fri, 18 Dec 2026 10:36:00 +0900"
     },
     {
      "title": "エプスタイン文書めぐる法案 議会が再可決し大統領拒否権覆す",
@@ -257,36 +287,6 @@
      "title": "米商務長官 公聴会出席 エヌビディア先端半導体う回輸出疑惑で",
      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93386",
      "pubDate": "Fri, 18 Dec 2026 07:55:46 +0900"
-    },
-    {
-     "title": "中国 米中貿易摩擦「休戦」延長の方針示す",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93377",
-     "pubDate": "Thu, 17 Dec 2026 23:53:00 +0900"
-    },
-    {
-     "title": "日本と台湾の“経済分野の包括協力取り決め”に中国が抗議",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93382",
-     "pubDate": "Thu, 17 Dec 2026 22:54:15 +0900"
-    },
-    {
-     "title": "“エプスタイン文書”追加公開法案 トランプ大統領が拒否権",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93384",
-     "pubDate": "Thu, 17 Dec 2026 22:48:18 +0900"
-    },
-    {
-     "title": "フランス 大統領選直前にルペン氏の上告審判断 選挙戦に影響か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93379",
-     "pubDate": "Thu, 17 Dec 2026 22:39:23 +0900"
-    },
-    {
-     "title": "フィリピン サラ・ドゥテルテ副大統領罷免 大統領選の資格失う",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93378",
-     "pubDate": "Thu, 17 Dec 2026 22:35:25 +0900"
-    },
-    {
-     "title": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
-     "pubDate": "Fri, 18 Dec 2026 04:40:22 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "日銀 政策金利1.5%に引き上げへ",
-     "link": "https://news.yahoo.co.jp/pickup/6606671?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 02:59:33 GMT"
+     "title": "原潜導入 総合的に検討と官房長官",
+     "link": "https://news.yahoo.co.jp/pickup/6606724?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 09:49:29 GMT"
     },
     {
-     "title": "20日から関東で雪予報 寒暖差注意",
-     "link": "https://news.yahoo.co.jp/pickup/6606665?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 02:53:38 GMT"
+     "title": "48歳の婚活 アプリでなく対面の訳",
+     "link": "https://news.yahoo.co.jp/pickup/6606719?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 08:51:03 GMT"
     },
     {
-     "title": "小泉防衛相「3回の報告はメール」",
-     "link": "https://news.yahoo.co.jp/pickup/6606663?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 02:32:33 GMT"
+     "title": "関東に雪予報 都心で積雪の可能性",
+     "link": "https://news.yahoo.co.jp/pickup/6606708?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 08:00:14 GMT"
     },
     {
-     "title": "メタ「Muse」企業版投入へ 報道",
-     "link": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 02:37:17 GMT"
+     "title": "学生酸欠死 徳島大が助教を停職",
+     "link": "https://news.yahoo.co.jp/pickup/6606718?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 09:27:21 GMT"
     },
     {
-     "title": "ジャングリア「年パス」発売 狙い",
-     "link": "https://news.yahoo.co.jp/pickup/6606666?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 03:04:16 GMT"
+     "title": "池から骨 別事件の遺体とDNA一致",
+     "link": "https://news.yahoo.co.jp/pickup/6606720?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 08:59:45 GMT"
     },
     {
-     "title": "織田翔希 巨人決断巡る葛藤明かす",
-     "link": "https://news.yahoo.co.jp/pickup/6606661?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 02:08:52 GMT"
+     "title": "阪神 オープン戦の3試合は無観客",
+     "link": "https://news.yahoo.co.jp/pickup/6606712?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 08:34:56 GMT"
     },
     {
-     "title": "堀田茜 第1子の出産を発表",
-     "link": "https://news.yahoo.co.jp/pickup/6606673?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 03:14:24 GMT"
+     "title": "俳優・飯野おさみさん死去 80歳",
+     "link": "https://news.yahoo.co.jp/pickup/6606725?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 09:58:38 GMT"
     },
     {
-     "title": "紅白 石川さゆりの天城越え多い訳",
-     "link": "https://news.yahoo.co.jp/pickup/6606670?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 03:11:05 GMT"
+     "title": "紅白の曲目発表 あなたの期待は",
+     "link": "https://news.yahoo.co.jp/pickup/6606717?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 08:56:39 GMT"
     }
    ]
   }
