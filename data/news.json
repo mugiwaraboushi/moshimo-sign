@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T20:39:23.116Z",
+ "updatedAt": "2026-12-18T23:57:44.823Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,14 +8,14 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "【ライブ】気象庁と防災庁が会見 後発地震注意情報",
+     "title": "後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94102",
-     "pubDate": "Sat, 19 Dec 2026 00:51:00 +0900"
+     "pubDate": "Sat, 19 Dec 2026 07:23:45 +0900"
     },
     {
      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
-     "pubDate": "Sat, 19 Dec 2026 01:04:00 +0900"
+     "pubDate": "Sat, 19 Dec 2026 02:23:00 +0900"
     },
     {
      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
@@ -23,33 +23,57 @@
      "pubDate": "Sat, 19 Dec 2026 00:48:00 +0900"
     },
     {
-     "title": "【地震速報】北海道で震度5強 若干の海面変動も被害の心配なし",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
-     "pubDate": "Sat, 19 Dec 2026 00:42:47 +0900"
+     "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146",
+     "pubDate": "Sat, 19 Dec 2026 07:00:48 +0900"
     },
     {
-     "title": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94031",
-     "pubDate": "Fri, 18 Dec 2026 22:41:10 +0900"
+     "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94142",
+     "pubDate": "Sat, 19 Dec 2026 06:45:00 +0900"
     },
     {
-     "title": "【各地の状況】震度5弱の揺れを観測した北海道根室市は",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94026",
-     "pubDate": "Fri, 18 Dec 2026 22:14:12 +0900"
+     "title": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94093",
+     "pubDate": "Sat, 19 Dec 2026 05:06:34 +0900"
     },
     {
-     "title": "震度5強を観測の北海道別海町 被害の通報なし",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94034",
-     "pubDate": "Fri, 18 Dec 2026 22:32:00 +0900"
+     "title": "トランプ大統領“来年キム総書記との会談予定されるだろう”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94165",
+     "pubDate": "Sat, 19 Dec 2026 08:33:38 +0900"
     }
-   ],
-   "stale": true
+   ]
   },
   "nhk1": {
    "label": "NHK 社会",
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "【動画】Pickup NEWS（12月19日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93974",
+     "pubDate": "Sat, 19 Dec 2026 06:49:35 +0900"
+    },
+    {
+     "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94142",
+     "pubDate": "Sat, 19 Dec 2026 06:45:00 +0900"
+    },
+    {
+     "title": "政府 陸自「私的訓練」事件受け課題検証し対応策検討",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94105",
+     "pubDate": "Sat, 19 Dec 2026 06:38:50 +0900"
+    },
+    {
+     "title": "警視庁が67年ぶりに警察署再編へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93831",
+     "pubDate": "Sat, 19 Dec 2026 05:01:24 +0900"
+    },
+    {
+     "title": "【交通影響】JR花咲線・釧網線 一部区間始発から運転見合わせ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94141",
+     "pubDate": "Sat, 19 Dec 2026 03:38:07 +0900"
+    },
     {
      "title": "磐越道バス事故 国交省「白バス」にあたるか調査進める",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94090",
@@ -99,34 +123,8 @@
      "title": "隊員に暴行や傷害 陸上自衛隊員の懲戒処分相次ぐ 北海道",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93971",
      "pubDate": "Fri, 18 Dec 2026 20:27:24 +0900"
-    },
-    {
-     "title": "介護サービス自己負担2割の対象拡大で最終調整 厚労省",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93984",
-     "pubDate": "Fri, 18 Dec 2026 20:06:00 +0900"
-    },
-    {
-     "title": "クリニックに車突っ込み7人搬送 意識あり 秋田",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93954",
-     "pubDate": "Fri, 18 Dec 2026 19:22:10 +0900"
-    },
-    {
-     "title": "陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93929",
-     "pubDate": "Fri, 18 Dec 2026 20:02:05 +0900"
-    },
-    {
-     "title": "安保3文書めぐり 被団協「非核三原則 法制化を」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93759",
-     "pubDate": "Fri, 18 Dec 2026 18:49:00 +0900"
-    },
-    {
-     "title": "高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93683",
-     "pubDate": "Fri, 18 Dec 2026 19:52:00 +0900"
     }
-   ],
-   "stale": true
+   ]
   },
   "nhk3": {
    "label": "NHK 科学・文化",
@@ -208,14 +206,33 @@
      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91493",
      "pubDate": "Mon, 14 Dec 2026 20:23:29 +0900"
     }
-   ],
-   "stale": true
+   ]
   },
   "nhk6": {
    "label": "NHK 国際",
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
+    {
+     "title": "トランプ大統領“来年キム総書記との会談予定されるだろう”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94165",
+     "pubDate": "Sat, 19 Dec 2026 08:33:38 +0900"
+    },
+    {
+     "title": "ウクライナ ゼレンスキー大統領 “3回の停戦は間をあけず”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94145",
+     "pubDate": "Sat, 19 Dec 2026 05:31:39 +0900"
+    },
+    {
+     "title": "プーチン大統領 ロシア軍兵士定員を増加 ことし5回目",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94144",
+     "pubDate": "Sat, 19 Dec 2026 05:18:26 +0900"
+    },
+    {
+     "title": "アメリカとの対話担うICCの新設グループに日本が参加へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94140",
+     "pubDate": "Sat, 19 Dec 2026 05:09:33 +0900"
+    },
     {
      "title": "クリミアの橋に再び攻撃 鉄道が一時運転見合わせ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94035",
@@ -270,29 +287,8 @@
      "title": "日米の研究機関がAIを悪用したサイバー攻撃の対策強化を検証",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93458",
      "pubDate": "Fri, 18 Dec 2026 10:36:00 +0900"
-    },
-    {
-     "title": "エプスタイン文書めぐる法案 議会が再可決し大統領拒否権覆す",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93464",
-     "pubDate": "Fri, 18 Dec 2026 10:28:11 +0900"
-    },
-    {
-     "title": "英首相が貴族らの上院廃止方針 上院は反発",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93459",
-     "pubDate": "Fri, 18 Dec 2026 10:25:00 +0900"
-    },
-    {
-     "title": "トランプ大統領 FRBは利下げすべき ウォーシュ議長に失望",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93457",
-     "pubDate": "Fri, 18 Dec 2026 10:22:51 +0900"
-    },
-    {
-     "title": "ダウ平均株価 1057ドル上昇 半導体などハイテク株に買い",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93445",
-     "pubDate": "Fri, 18 Dec 2026 06:58:05 +0900"
     }
-   ],
-   "stale": true
+   ]
   },
   "yahoo": {
    "label": "Yahoo!トピックス",
@@ -305,24 +301,19 @@
      "pubDate": "Fri, 18 Dec 2026 16:21:10 GMT"
     },
     {
-     "title": "1週間程度 地震への備え再確認を",
-     "link": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 16:01:24 GMT"
+     "title": "北海道で5強 建物の壁崩れる被害",
+     "link": "https://news.yahoo.co.jp/pickup/6606759?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 22:53:38 GMT"
     },
     {
-     "title": "北海道別海町で5強 津波心配なし",
-     "link": "https://news.yahoo.co.jp/pickup/6606743?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 13:08:08 GMT"
+     "title": "うめく声 常軌逸した「訓練」動画",
+     "link": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 22:59:01 GMT"
     },
     {
-     "title": "中国がけん制 新安保3文書巡り",
-     "link": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 12:43:40 GMT"
-    },
-    {
-     "title": "住宅ローン軽減策を強化へ 国交相",
-     "link": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 12:54:25 GMT"
+     "title": "冷蔵庫部品基準値超 最大2230万台",
+     "link": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 22:37:13 GMT"
     },
     {
      "title": "カバヤ食品 全商品の出荷停止",
@@ -330,14 +321,19 @@
      "pubDate": "Fri, 18 Dec 2026 14:13:27 GMT"
     },
     {
-     "title": "ドブネズミを根絶 小笠原・平島",
-     "link": "https://news.yahoo.co.jp/pickup/6606741?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 12:54:46 GMT"
+     "title": "ファミマ 印刷情報36万件漏えいか",
+     "link": "https://news.yahoo.co.jp/pickup/6606758?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 22:49:02 GMT"
     },
     {
-     "title": "我が家・杉山契約解除 相方が言及",
-     "link": "https://news.yahoo.co.jp/pickup/6606747?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 14:03:23 GMT"
+     "title": "藤原竜也がネタバレ 共演者が囲む",
+     "link": "https://news.yahoo.co.jp/pickup/6606766?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 23:43:50 GMT"
+    },
+    {
+     "title": "河合郁人出演のバス旅 放送見送り",
+     "link": "https://news.yahoo.co.jp/pickup/6606757?source=rss",
+     "pubDate": "Fri, 18 Dec 2026 22:36:39 GMT"
     }
    ]
   }
