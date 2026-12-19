@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:31:55.823Z",
+ "updatedAt": "2026-12-19T15:13:50.680Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94213",
-     "pubDate": "Sat, 19 Dec 2026 11:58:00 +0900"
+     "title": "北海道は暴風警戒 20日から東日本は雪 東京23区で積雪おそれも",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94369",
+     "pubDate": "Sat, 19 Dec 2026 19:16:00 +0900"
     },
     {
-     "title": "大阪 岸和田 公園で車の事故 子どもが穴のような中に落ちたか",
+     "title": "東京 杉並区 住宅街で火事 1人意識不明“建物複数焼けている”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94400",
+     "pubDate": "Sat, 19 Dec 2026 22:52:11 +0900"
+    },
+    {
+     "title": "大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
-     "pubDate": "Sat, 19 Dec 2026 18:28:16 +0900"
+     "pubDate": "Sat, 19 Dec 2026 20:53:00 +0900"
     },
     {
-     "title": "「ドン・キホーテ」など展開の会社 顧客74万件余の情報漏えい",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94293",
-     "pubDate": "Sat, 19 Dec 2026 16:17:00 +0900"
-    },
-    {
-     "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
-     "pubDate": "Sat, 19 Dec 2026 18:19:00 +0900"
+     "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94366",
+     "pubDate": "Sat, 19 Dec 2026 18:57:00 +0900"
     },
     {
      "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94188",
-     "pubDate": "Sat, 19 Dec 2026 17:29:13 +0900"
+     "pubDate": "Sat, 19 Dec 2026 19:03:00 +0900"
     },
     {
-     "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
-     "pubDate": "Sat, 19 Dec 2026 10:18:30 +0900"
+     "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94303",
+     "pubDate": "Sat, 19 Dec 2026 19:36:28 +0900"
     },
     {
-     "title": "北海道猛吹雪に警戒を あすから東日本は雪 23区で積雪おそれも",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146",
-     "pubDate": "Sat, 19 Dec 2026 12:17:00 +0900"
+     "title": "首都圏など 20日からの雪の見通しに伴う交通機関への影響は",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94353",
+     "pubDate": "Sat, 19 Dec 2026 19:19:09 +0900"
     }
    ]
   },
@@ -49,6 +49,26 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "東京 杉並区 住宅街で火事 1人意識不明“建物複数焼けている”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94400",
+     "pubDate": "Sat, 19 Dec 2026 22:52:11 +0900"
+    },
+    {
+     "title": "熊本地震 八代市のボランティアセンターが年内最後の活動",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94383",
+     "pubDate": "Sat, 19 Dec 2026 20:19:00 +0900"
+    },
+    {
+     "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94303",
+     "pubDate": "Sat, 19 Dec 2026 19:36:28 +0900"
+    },
+    {
+     "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94366",
+     "pubDate": "Sat, 19 Dec 2026 18:57:00 +0900"
+    },
     {
      "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
@@ -65,9 +85,9 @@
      "pubDate": "Sat, 19 Dec 2026 15:16:00 +0900"
     },
     {
-     "title": "大阪 岸和田 公園で車の事故 子どもが穴のような中に落ちたか",
+     "title": "大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
-     "pubDate": "Sat, 19 Dec 2026 18:28:16 +0900"
+     "pubDate": "Sat, 19 Dec 2026 20:53:00 +0900"
     },
     {
      "title": "愛媛県沖に墜落の小型機の機体 引き揚げられる",
@@ -87,7 +107,7 @@
     {
      "title": "【動画】Pickup NEWS（12月19日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93974",
-     "pubDate": "Sat, 19 Dec 2026 13:50:14 +0900"
+     "pubDate": "Sat, 19 Dec 2026 19:59:12 +0900"
     },
     {
      "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
@@ -103,26 +123,6 @@
      "title": "警視庁が67年ぶりに警察署再編へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93831",
      "pubDate": "Sat, 19 Dec 2026 05:01:24 +0900"
-    },
-    {
-     "title": "【交通影響】JR花咲線・釧網線 始発から運転見合わせ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94141",
-     "pubDate": "Sat, 19 Dec 2026 11:38:24 +0900"
-    },
-    {
-     "title": "磐越道バス事故 国交省「白バス」にあたるか調査進める",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94090",
-     "pubDate": "Sat, 19 Dec 2026 00:33:44 +0900"
-    },
-    {
-     "title": "天皇ご一家 NHK交響楽団 創立100周年公演を鑑賞",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94086",
-     "pubDate": "Sat, 19 Dec 2026 00:07:36 +0900"
-    },
-    {
-     "title": "陸自隊員死亡事件 逮捕された元隊員の動画には…",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94007",
-     "pubDate": "Fri, 18 Dec 2026 23:48:28 +0900"
     }
    ]
   },
@@ -214,6 +214,11 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94380",
+     "pubDate": "Sat, 19 Dec 2026 19:58:00 +0900"
+    },
+    {
      "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
      "pubDate": "Sat, 19 Dec 2026 18:19:00 +0900"
@@ -282,11 +287,6 @@
      "title": "台湾でエヌビディア半導体盗まれ中国に転売か 台湾メディア",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93686",
      "pubDate": "Fri, 18 Dec 2026 15:16:02 +0900"
-    },
-    {
-     "title": "国連加盟70年 高市首相 “分断危機の今こそ責任果たす”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93707",
-     "pubDate": "Fri, 18 Dec 2026 15:10:06 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "後発地震情報 対象地域の週間天気",
-     "link": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 09:11:47 GMT"
+     "title": "地震続発の恐れ 調査委「注意を」",
+     "link": "https://news.yahoo.co.jp/pickup/6606873?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 13:53:56 GMT"
     },
     {
-     "title": "安保3文書改定 米露など各国反応",
-     "link": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 06:37:15 GMT"
+     "title": "20日関東で積雪恐れ 路面凍結注意",
+     "link": "https://news.yahoo.co.jp/pickup/6606879?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 14:33:04 GMT"
     },
     {
-     "title": "私的訓練死亡 救護担当がけが確認",
-     "link": "https://news.yahoo.co.jp/pickup/6606839?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 09:10:57 GMT"
+     "title": "27年度の防衛省予算案 全容が判明",
+     "link": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 14:16:45 GMT"
     },
     {
-     "title": "車事故現場 マンホールで女児発見",
-     "link": "https://news.yahoo.co.jp/pickup/6606822?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 07:33:05 GMT"
+     "title": "私的訓練 陸自で死亡通知出されず",
+     "link": "https://news.yahoo.co.jp/pickup/6606868?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 13:25:01 GMT"
     },
     {
-     "title": "新作「デューン」中国で試写中止",
-     "link": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 09:04:08 GMT"
+     "title": "「家族じまい」相談 年末増加の訳",
+     "link": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 11:51:49 GMT"
     },
     {
-     "title": "「ランチ忘年会」開催の動き拡大",
-     "link": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 08:47:56 GMT"
+     "title": "織田の巨人入り ドラフト巡る疑問",
+     "link": "https://news.yahoo.co.jp/pickup/6606880?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 14:57:37 GMT"
     },
     {
-     "title": "関原翔さんお別れ会に朝倉未来ら",
-     "link": "https://news.yahoo.co.jp/pickup/6606826?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 08:43:02 GMT"
+     "title": "湯婆婆役の安達祐実 台湾の客称賛",
+     "link": "https://news.yahoo.co.jp/pickup/6606874?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 13:58:31 GMT"
     },
     {
-     "title": "NARUTOの新作 ジャンプで連載へ",
-     "link": "https://news.yahoo.co.jp/pickup/6606833?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 08:52:39 GMT"
+     "title": "モー娘。2年間で7人目の卒業発表",
+     "link": "https://news.yahoo.co.jp/pickup/6606878?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 14:14:24 GMT"
     }
    ]
   }
