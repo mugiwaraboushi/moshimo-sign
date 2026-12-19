@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T19:11:14.500Z",
+ "updatedAt": "2026-12-19T22:23:14.170Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "北海道は暴風警戒 20日から東日本は雪 東京23区で積雪おそれも",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94369",
-     "pubDate": "Sat, 19 Dec 2026 19:16:00 +0900"
+     "title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+     "pubDate": "Sun, 20 Dec 2026 06:23:09 +0900"
+    },
+    {
+     "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94391",
+     "pubDate": "Sun, 20 Dec 2026 05:41:00 +0900"
+    },
+    {
+     "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
+     "pubDate": "Sun, 20 Dec 2026 07:07:00 +0900"
+    },
+    {
+     "title": "中国主導で設立「世界AI協力機構」運営開始",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
+     "pubDate": "Sun, 20 Dec 2026 06:52:26 +0900"
+    },
+    {
+     "title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94390",
+     "pubDate": "Sun, 20 Dec 2026 05:38:00 +0900"
+    },
+    {
+     "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
+     "pubDate": "Sun, 20 Dec 2026 06:11:30 +0900"
     },
     {
      "title": "大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
      "pubDate": "Sun, 20 Dec 2026 00:17:11 +0900"
-    },
-    {
-     "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94366",
-     "pubDate": "Sat, 19 Dec 2026 18:57:00 +0900"
-    },
-    {
-     "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94188",
-     "pubDate": "Sat, 19 Dec 2026 19:03:00 +0900"
-    },
-    {
-     "title": "首都圏など 20日からの雪の見通しに伴う交通機関への影響は",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94353",
-     "pubDate": "Sat, 19 Dec 2026 19:19:09 +0900"
-    },
-    {
-     "title": "東京 杉並区 アパートで火事 男性1人死亡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94400",
-     "pubDate": "Sun, 20 Dec 2026 01:45:26 +0900"
-    },
-    {
-     "title": "川崎フロンターレひと筋17年 小林悠選手が現役最後の公式戦",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94409",
-     "pubDate": "Sun, 20 Dec 2026 01:39:59 +0900"
     }
    ]
   },
@@ -50,6 +50,11 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94391",
+     "pubDate": "Sun, 20 Dec 2026 05:41:00 +0900"
+    },
+    {
      "title": "東京 杉並区 アパートで火事 男性1人死亡",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94400",
      "pubDate": "Sun, 20 Dec 2026 01:45:26 +0900"
@@ -57,7 +62,7 @@
     {
      "title": "熊本地震 八代市のボランティアセンターが年内最後の活動",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94383",
-     "pubDate": "Sat, 19 Dec 2026 20:19:00 +0900"
+     "pubDate": "Sun, 20 Dec 2026 05:28:59 +0900"
     },
     {
      "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
@@ -118,11 +123,6 @@
      "title": "政府 陸自「私的訓練」事件受け課題検証し対応策検討",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94105",
      "pubDate": "Sat, 19 Dec 2026 06:38:00 +0900"
-    },
-    {
-     "title": "警視庁が67年ぶりに警察署再編へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93831",
-     "pubDate": "Sat, 19 Dec 2026 05:01:24 +0900"
     }
    ]
   },
@@ -214,6 +214,16 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "中国主導で設立「世界AI協力機構」運営開始",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
+     "pubDate": "Sun, 20 Dec 2026 06:52:26 +0900"
+    },
+    {
+     "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
+     "pubDate": "Sun, 20 Dec 2026 06:11:30 +0900"
+    },
+    {
      "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94380",
      "pubDate": "Sat, 19 Dec 2026 19:58:00 +0900"
@@ -277,16 +287,6 @@
      "title": "日韓 LNGの緊急融通などで覚書締結",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93936",
      "pubDate": "Fri, 18 Dec 2026 19:10:00 +0900"
-    },
-    {
-     "title": "アメリカの人口 約70年ぶりに流出超過に 背景に移民制限",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93768",
-     "pubDate": "Fri, 18 Dec 2026 16:46:44 +0900"
-    },
-    {
-     "title": "台湾でエヌビディア半導体盗まれ中国に転売か 台湾メディア",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93686",
-     "pubDate": "Fri, 18 Dec 2026 15:16:02 +0900"
     }
    ]
   },
