@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T03:29:57.916Z",
+ "updatedAt": "2026-12-19T09:31:55.823Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,19 +8,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94188",
-     "pubDate": "Sat, 19 Dec 2026 11:58:01 +0900"
-    },
-    {
-     "title": "北海道猛吹雪に警戒を あすから東日本は雪 23区で積雪おそれも",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146",
-     "pubDate": "Sat, 19 Dec 2026 12:17:58 +0900"
-    },
-    {
      "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94213",
      "pubDate": "Sat, 19 Dec 2026 11:58:00 +0900"
+    },
+    {
+     "title": "大阪 岸和田 公園で車の事故 子どもが穴のような中に落ちたか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
+     "pubDate": "Sat, 19 Dec 2026 18:28:16 +0900"
+    },
+    {
+     "title": "「ドン・キホーテ」など展開の会社 顧客74万件余の情報漏えい",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94293",
+     "pubDate": "Sat, 19 Dec 2026 16:17:00 +0900"
+    },
+    {
+     "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
+     "pubDate": "Sat, 19 Dec 2026 18:19:00 +0900"
+    },
+    {
+     "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94188",
+     "pubDate": "Sat, 19 Dec 2026 17:29:13 +0900"
     },
     {
      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
@@ -28,19 +38,9 @@
      "pubDate": "Sat, 19 Dec 2026 10:18:30 +0900"
     },
     {
-     "title": "トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94207",
-     "pubDate": "Sat, 19 Dec 2026 12:10:00 +0900"
-    },
-    {
-     "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94204",
-     "pubDate": "Sat, 19 Dec 2026 12:06:00 +0900"
-    },
-    {
-     "title": "中国「病気でひん死の豚を出荷」と報道 政府が徹底調査を指示",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94021",
-     "pubDate": "Fri, 18 Dec 2026 23:03:59 +0900"
+     "title": "北海道猛吹雪に警戒を あすから東日本は雪 23区で積雪おそれも",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146",
+     "pubDate": "Sat, 19 Dec 2026 12:17:00 +0900"
     }
    ]
   },
@@ -50,6 +50,36 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
+     "pubDate": "Sat, 19 Dec 2026 18:19:00 +0900"
+    },
+    {
+     "title": "情報との付き合い方のバランスを考えるコンテストの表彰式",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94291",
+     "pubDate": "Sat, 19 Dec 2026 16:16:00 +0900"
+    },
+    {
+     "title": "福島の除染土 秋田市の国の出先機関で再生利用の工事",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94281",
+     "pubDate": "Sat, 19 Dec 2026 15:16:00 +0900"
+    },
+    {
+     "title": "大阪 岸和田 公園で車の事故 子どもが穴のような中に落ちたか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
+     "pubDate": "Sat, 19 Dec 2026 18:28:16 +0900"
+    },
+    {
+     "title": "愛媛県沖に墜落の小型機の機体 引き揚げられる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94228",
+     "pubDate": "Sat, 19 Dec 2026 13:02:00 +0900"
+    },
+    {
+     "title": "年越し前に生活が苦しい人からの無料相談 弁護士などが支援",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94230",
+     "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900"
+    },
+    {
      "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94213",
      "pubDate": "Sat, 19 Dec 2026 11:58:00 +0900"
@@ -57,7 +87,7 @@
     {
      "title": "【動画】Pickup NEWS（12月19日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93974",
-     "pubDate": "Sat, 19 Dec 2026 10:07:12 +0900"
+     "pubDate": "Sat, 19 Dec 2026 13:50:14 +0900"
     },
     {
      "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
@@ -93,36 +123,6 @@
      "title": "陸自隊員死亡事件 逮捕された元隊員の動画には…",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94007",
      "pubDate": "Fri, 18 Dec 2026 23:48:28 +0900"
-    },
-    {
-     "title": "大阪 公園の池から人骨 去年発見の遺体とDNA型一致",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94016",
-     "pubDate": "Fri, 18 Dec 2026 22:24:00 +0900"
-    },
-    {
-     "title": "福岡県議会事務局 元幹部3人不適正処理認める「百条委員会」で",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93988",
-     "pubDate": "Fri, 18 Dec 2026 21:33:19 +0900"
-    },
-    {
-     "title": "日経広告冊子の広告料過大請求 約1億8000万円に 会長ら処分",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94000",
-     "pubDate": "Fri, 18 Dec 2026 21:16:14 +0900"
-    },
-    {
-     "title": "福島 郡山 男子中学生行方不明 父親が情報提供呼びかけ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93949",
-     "pubDate": "Fri, 18 Dec 2026 20:43:00 +0900"
-    },
-    {
-     "title": "磐越道部活バス事故 69歳ドライバーを過失運転致死傷罪で起訴",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93966",
-     "pubDate": "Fri, 18 Dec 2026 20:34:00 +0900"
-    },
-    {
-     "title": "愛媛沖の小型機墜落事故 機体引き揚げ作業 19日早朝から再開へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93970",
-     "pubDate": "Fri, 18 Dec 2026 20:32:00 +0900"
     }
    ]
   },
@@ -131,6 +131,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "福島の除染土 秋田市の国の出先機関で再生利用の工事",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94281",
+     "pubDate": "Sat, 19 Dec 2026 15:16:00 +0900"
+    },
     {
      "title": "「能動的サイバー防御」法改正を見据え有識者会議で議論開始へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94198",
@@ -200,11 +205,6 @@
      "title": "日本参加の国際団体 ブロックチェーンの次世代暗号移行加速へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91549",
      "pubDate": "Tue, 15 Dec 2026 01:28:26 +0900"
-    },
-    {
-     "title": "酒類販売「ひとまいる」129万余アカウントの個人情報漏えい",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261214de91511",
-     "pubDate": "Mon, 14 Dec 2026 21:33:00 +0900"
     }
    ]
   },
@@ -214,9 +214,19 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
+     "pubDate": "Sat, 19 Dec 2026 18:19:00 +0900"
+    },
+    {
+     "title": "日本と中央アジアの法相らが初会合 法の支配など維持で一致",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94294",
+     "pubDate": "Sat, 19 Dec 2026 16:18:00 +0900"
+    },
+    {
      "title": "トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94207",
-     "pubDate": "Sat, 19 Dec 2026 12:10:00 +0900"
+     "pubDate": "Sat, 19 Dec 2026 15:11:48 +0900"
     },
     {
      "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
@@ -246,7 +256,7 @@
     {
      "title": "アメリカとの対話担うICCの新設グループに日本が参加へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94140",
-     "pubDate": "Sat, 19 Dec 2026 05:09:33 +0900"
+     "pubDate": "Sat, 19 Dec 2026 05:09:00 +0900"
     },
     {
      "title": "クリミアの橋に再び攻撃 鉄道が一時運転見合わせ",
@@ -277,16 +287,6 @@
      "title": "国連加盟70年 高市首相 “分断危機の今こそ責任果たす”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93707",
      "pubDate": "Fri, 18 Dec 2026 15:10:06 +0900"
-    },
-    {
-     "title": "韓国 イ・ジェミョン大統領の支持率 2週続けて過去最低に",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93658",
-     "pubDate": "Fri, 18 Dec 2026 14:52:39 +0900"
-    },
-    {
-     "title": "北朝鮮 キム・ジョンイル氏の死去15年で忠誠呼びかけ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93635",
-     "pubDate": "Fri, 18 Dec 2026 13:20:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "後発地震情報 持ち出し品の携帯を",
-     "link": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 02:18:35 GMT"
+     "title": "後発地震情報 対象地域の週間天気",
+     "link": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 09:11:47 GMT"
     },
     {
-     "title": "米当局者 安保3文書巡り「支持」",
-     "link": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
-     "pubDate": "Fri, 18 Dec 2026 23:41:40 GMT"
+     "title": "安保3文書改定 米露など各国反応",
+     "link": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 06:37:15 GMT"
     },
     {
-     "title": "関東20-21日大雪恐れ 交通影響か",
-     "link": "https://news.yahoo.co.jp/pickup/6606791?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 03:25:05 GMT"
+     "title": "私的訓練死亡 救護担当がけが確認",
+     "link": "https://news.yahoo.co.jp/pickup/6606839?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 09:10:57 GMT"
     },
     {
-     "title": "墜落の小型機を引き揚げ 3人死亡",
-     "link": "https://news.yahoo.co.jp/pickup/6606787?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 02:34:38 GMT"
+     "title": "車事故現場 マンホールで女児発見",
+     "link": "https://news.yahoo.co.jp/pickup/6606822?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 07:33:05 GMT"
     },
     {
-     "title": "NYで道路大規模陥没 老朽化課題",
-     "link": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 00:21:57 GMT"
+     "title": "新作「デューン」中国で試写中止",
+     "link": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 09:04:08 GMT"
     },
     {
-     "title": "住宅ローン 識者「冷静な判断を」",
-     "link": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 01:15:25 GMT"
+     "title": "「ランチ忘年会」開催の動き拡大",
+     "link": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 08:47:56 GMT"
     },
     {
-     "title": "変わる駅ナカ なぜラーメン店増加",
-     "link": "https://news.yahoo.co.jp/pickup/6606788?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 02:42:19 GMT"
+     "title": "関原翔さんお別れ会に朝倉未来ら",
+     "link": "https://news.yahoo.co.jp/pickup/6606826?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 08:43:02 GMT"
     },
     {
-     "title": "フット岩尾 独身貴族リアルな日常",
-     "link": "https://news.yahoo.co.jp/pickup/6606789?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 02:55:05 GMT"
+     "title": "NARUTOの新作 ジャンプで連載へ",
+     "link": "https://news.yahoo.co.jp/pickup/6606833?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 08:52:39 GMT"
     }
    ]
   }
