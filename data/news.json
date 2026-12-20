@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T22:23:14.170Z",
+ "updatedAt": "2026-12-20T01:11:44.079Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -10,7 +10,12 @@
     {
      "title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
-     "pubDate": "Sun, 20 Dec 2026 06:23:09 +0900"
+     "pubDate": "Sun, 20 Dec 2026 06:23:00 +0900"
+    },
+    {
+     "title": "【動画】関東甲信で大雪予報 東京23区で積雪か 気象予報士解説",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94472",
+     "pubDate": "Sun, 20 Dec 2026 08:16:15 +0900"
     },
     {
      "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか",
@@ -18,14 +23,14 @@
      "pubDate": "Sun, 20 Dec 2026 05:41:00 +0900"
     },
     {
-     "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
-     "pubDate": "Sun, 20 Dec 2026 07:07:00 +0900"
-    },
-    {
      "title": "中国主導で設立「世界AI協力機構」運営開始",
      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
      "pubDate": "Sun, 20 Dec 2026 06:52:26 +0900"
+    },
+    {
+     "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
+     "pubDate": "Sun, 20 Dec 2026 08:20:24 +0900"
     },
     {
      "title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
@@ -33,14 +38,9 @@
      "pubDate": "Sun, 20 Dec 2026 05:38:00 +0900"
     },
     {
-     "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
-     "pubDate": "Sun, 20 Dec 2026 06:11:30 +0900"
-    },
-    {
-     "title": "大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
-     "pubDate": "Sun, 20 Dec 2026 00:17:11 +0900"
+     "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
+     "pubDate": "Sun, 20 Dec 2026 07:57:41 +0900"
     }
    ]
   },
@@ -49,6 +49,16 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "【動画】Pickup NEWS（12月20日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94336",
+     "pubDate": "Sun, 20 Dec 2026 07:41:08 +0900"
+    },
+    {
+     "title": "福島第一原発廃炉を地元経済発展に 政策パッケージ作成へ 政府",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94414",
+     "pubDate": "Sun, 20 Dec 2026 07:27:00 +0900"
+    },
     {
      "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94391",
@@ -113,16 +123,6 @@
      "title": "【動画】Pickup NEWS（12月19日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93974",
      "pubDate": "Sat, 19 Dec 2026 19:59:12 +0900"
-    },
-    {
-     "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94142",
-     "pubDate": "Sat, 19 Dec 2026 06:45:00 +0900"
-    },
-    {
-     "title": "政府 陸自「私的訓練」事件受け課題検証し対応策検討",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261219de94105",
-     "pubDate": "Sat, 19 Dec 2026 06:38:00 +0900"
     }
    ]
   },
@@ -214,6 +214,21 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "セルビア工場爆発「ロシアによるものと米情報機関が判断」報道",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94464",
+     "pubDate": "Sun, 20 Dec 2026 09:18:39 +0900"
+    },
+    {
+     "title": "トランプ政権\"ソマリア難民を国外退去対象に\" 支援団体は反発",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94473",
+     "pubDate": "Sun, 20 Dec 2026 08:31:52 +0900"
+    },
+    {
+     "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
+     "pubDate": "Sun, 20 Dec 2026 07:57:41 +0900"
+    },
+    {
      "title": "中国主導で設立「世界AI協力機構」運営開始",
      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
      "pubDate": "Sun, 20 Dec 2026 06:52:26 +0900"
@@ -272,21 +287,6 @@
      "title": "アメリカとの対話担うICCの新設グループに日本が参加へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94140",
      "pubDate": "Sat, 19 Dec 2026 05:09:00 +0900"
-    },
-    {
-     "title": "クリミアの橋に再び攻撃 鉄道が一時運転見合わせ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94035",
-     "pubDate": "Sat, 19 Dec 2026 00:30:35 +0900"
-    },
-    {
-     "title": "中国「病気でひん死の豚を出荷」と報道 政府が徹底調査を指示",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de94021",
-     "pubDate": "Fri, 18 Dec 2026 23:03:59 +0900"
-    },
-    {
-     "title": "日韓 LNGの緊急融通などで覚書締結",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93936",
-     "pubDate": "Fri, 18 Dec 2026 19:10:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "地震続発の恐れ 調査委「注意を」",
-     "link": "https://news.yahoo.co.jp/pickup/6606873?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 13:53:56 GMT"
+     "title": "関東 21日朝にかけて積雪の可能性",
+     "link": "https://news.yahoo.co.jp/pickup/6606888?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 23:33:38 GMT"
     },
     {
-     "title": "20日関東で積雪恐れ 路面凍結注意",
-     "link": "https://news.yahoo.co.jp/pickup/6606879?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 14:33:04 GMT"
+     "title": "復興団地6割災害リスク 能登地震",
+     "link": "https://news.yahoo.co.jp/pickup/6606891?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 23:23:37 GMT"
     },
     {
-     "title": "27年度の防衛省予算案 全容が判明",
-     "link": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 14:16:45 GMT"
+     "title": "米 セルビア爆発に露関与と分析か",
+     "link": "https://news.yahoo.co.jp/pickup/6606898?source=rss",
+     "pubDate": "Sun, 20 Dec 2026 00:26:47 GMT"
     },
     {
-     "title": "私的訓練 陸自で死亡通知出されず",
-     "link": "https://news.yahoo.co.jp/pickup/6606868?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 13:25:01 GMT"
+     "title": "住宅で女性死亡 車窃盗疑い孫逮捕",
+     "link": "https://news.yahoo.co.jp/pickup/6606889?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 23:08:14 GMT"
     },
     {
-     "title": "「家族じまい」相談 年末増加の訳",
-     "link": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 11:51:49 GMT"
+     "title": "突然破産で「寺じまい」墓の行方",
+     "link": "https://news.yahoo.co.jp/pickup/6606893?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 23:59:28 GMT"
     },
     {
-     "title": "織田の巨人入り ドラフト巡る疑問",
-     "link": "https://news.yahoo.co.jp/pickup/6606880?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 14:57:37 GMT"
+     "title": "ヤクルト戦力外 茂木栄五郎引退へ",
+     "link": "https://news.yahoo.co.jp/pickup/6606895?source=rss",
+     "pubDate": "Sun, 20 Dec 2026 00:07:15 GMT"
     },
     {
-     "title": "湯婆婆役の安達祐実 台湾の客称賛",
-     "link": "https://news.yahoo.co.jp/pickup/6606874?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 13:58:31 GMT"
+     "title": "趣里&杉野 救命病棟にカメオ出演",
+     "link": "https://news.yahoo.co.jp/pickup/6606897?source=rss",
+     "pubDate": "Sun, 20 Dec 2026 00:24:48 GMT"
     },
     {
-     "title": "モー娘。2年間で7人目の卒業発表",
-     "link": "https://news.yahoo.co.jp/pickup/6606878?source=rss",
-     "pubDate": "Sat, 19 Dec 2026 14:14:24 GMT"
+     "title": "「アナログナース」なぜ高視聴率",
+     "link": "https://news.yahoo.co.jp/pickup/6606894?source=rss",
+     "pubDate": "Sat, 19 Dec 2026 23:54:57 GMT"
     }
    ]
   }
