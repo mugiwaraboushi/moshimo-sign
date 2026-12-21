@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:19:24.108Z",
+ "updatedAt": "2026-12-21T20:21:20.045Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,24 +8,19 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
+     "title": "陸自事件で小泉防衛相対応に疑問の声 きょう国会で質疑",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95434",
+     "pubDate": "Tue, 22 Dec 2026 04:54:13 +0900"
+    },
+    {
+     "title": "国会あす会期末 定数削減法案などで最終盤の論戦へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95435",
+     "pubDate": "Tue, 22 Dec 2026 05:05:27 +0900"
+    },
+    {
      "title": "関東甲信は積雪の残る地域も 引き続き交通影響などに注意",
      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94758",
-     "pubDate": "Mon, 21 Dec 2026 20:11:00 +0900"
-    },
-    {
-     "title": "【詳しく】福岡県議会 百条委員会 藏内前議長の証人尋問",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94722",
-     "pubDate": "Mon, 21 Dec 2026 20:05:03 +0900"
-    },
-    {
-     "title": "福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de94898",
-     "pubDate": "Mon, 21 Dec 2026 19:34:15 +0900"
-    },
-    {
-     "title": "定数削減法案あす審議入り合意 国会閉会後に集中審議も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de94967",
-     "pubDate": "Mon, 21 Dec 2026 16:18:00 +0900"
+     "pubDate": "Mon, 21 Dec 2026 20:58:36 +0900"
     },
     {
      "title": "陸自隊員死亡事件 “参加7人以外の隊員も訓練目撃”陸上幕僚長",
@@ -33,14 +28,19 @@
      "pubDate": "Mon, 21 Dec 2026 20:00:26 +0900"
     },
     {
-     "title": "防衛省から小泉防衛相側への“メール報告文面”明らかに",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95332",
-     "pubDate": "Mon, 21 Dec 2026 19:35:23 +0900"
+     "title": "【詳しく】福岡県議会 百条委員会 藏内前議長の証人尋問",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94722",
+     "pubDate": "Mon, 21 Dec 2026 20:38:13 +0900"
     },
     {
-     "title": "三井住友銀 古いスマホOSの場合はサービス停止 銀行アプリで",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95322",
-     "pubDate": "Mon, 21 Dec 2026 19:42:20 +0900"
+     "title": "福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de94898",
+     "pubDate": "Mon, 21 Dec 2026 19:34:15 +0900"
+    },
+    {
+     "title": "外国の代理人届け出制度創設へ 有識者会議が提言骨子まとめる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95052",
+     "pubDate": "Mon, 21 Dec 2026 21:34:17 +0900"
     }
    ]
   },
@@ -50,9 +50,34 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "「起訴か不起訴か」福岡地検がホームページで公表 全国初",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95392",
+     "pubDate": "Mon, 21 Dec 2026 23:10:21 +0900"
+    },
+    {
+     "title": "犬に手をかまれ男性けが ピットブルか その後捕獲 青森",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95385",
+     "pubDate": "Mon, 21 Dec 2026 22:25:10 +0900"
+    },
+    {
+     "title": "“県議会のドン”藏内前議長 福岡県議会 百条委員会で証人尋問",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95362",
+     "pubDate": "Mon, 21 Dec 2026 22:11:44 +0900"
+    },
+    {
+     "title": "羽田事故受けた再発防止策 管制官の警報システムで遅れ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95379",
+     "pubDate": "Mon, 21 Dec 2026 22:01:00 +0900"
+    },
+    {
+     "title": "「勤務間インターバル」義務化の案示す 厚生労働省",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95373",
+     "pubDate": "Mon, 21 Dec 2026 21:06:02 +0900"
+    },
+    {
      "title": "防衛省から小泉防衛相側への“メール報告文面”明らかに",
      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95332",
-     "pubDate": "Mon, 21 Dec 2026 19:35:23 +0900"
+     "pubDate": "Mon, 21 Dec 2026 19:35:00 +0900"
     },
     {
      "title": "渋谷暴動事件 大坂正明被告に2審も懲役20年 東京高裁",
@@ -98,31 +123,6 @@
      "title": "仮釈放中に選挙人名簿登録求めた訴え 最高裁が退ける判決",
      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95088",
      "pubDate": "Mon, 21 Dec 2026 15:35:00 +0900"
-    },
-    {
-     "title": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95050",
-     "pubDate": "Mon, 21 Dec 2026 14:59:00 +0900"
-    },
-    {
-     "title": "人間国宝の九谷焼陶芸家 吉田美統さん死去 石川 小松",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95009",
-     "pubDate": "Mon, 21 Dec 2026 13:55:00 +0900"
-    },
-    {
-     "title": "福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de94898",
-     "pubDate": "Mon, 21 Dec 2026 19:34:15 +0900"
-    },
-    {
-     "title": "各地で住宅火災相次ぐ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de94860",
-     "pubDate": "Mon, 21 Dec 2026 18:31:25 +0900"
-    },
-    {
-     "title": "横浜 港南区で住宅火災 1人が遺体で見つかる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261221de94813",
-     "pubDate": "Mon, 21 Dec 2026 07:10:45 +0900"
     }
    ]
   },
@@ -214,9 +214,24 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ヒズボラ「武装解除を拒否」 レバノンで大規模な反政府デモ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95389",
+     "pubDate": "Mon, 21 Dec 2026 22:35:19 +0900"
+    },
+    {
+     "title": "ゼレンスキー大統領“ドイツから防空システム追加供与”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95381",
+     "pubDate": "Mon, 21 Dec 2026 21:55:29 +0900"
+    },
+    {
+     "title": "中国軍空母が遠方海域の実戦想定訓練を終了 2か月余りは最長",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261221de95374",
+     "pubDate": "Mon, 21 Dec 2026 21:13:36 +0900"
+    },
+    {
      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月21日の動き）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261111de74082",
-     "pubDate": "Mon, 21 Dec 2026 13:52:00 +0900"
+     "pubDate": "Mon, 21 Dec 2026 20:53:08 +0900"
     },
     {
      "title": "アメリカ議会上院 半導体輸出規制強化の法案可決",
@@ -272,21 +287,6 @@
      "title": "トランプ政権\"ソマリア難民を国外退去対象に\" 支援団体は反発",
      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94473",
      "pubDate": "Sun, 20 Dec 2026 08:31:52 +0900"
-    },
-    {
-     "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
-     "pubDate": "Sun, 20 Dec 2026 07:57:41 +0900"
-    },
-    {
-     "title": "中国主導で設立「世界AI協力機構」運営開始",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
-     "pubDate": "Sun, 20 Dec 2026 06:52:26 +0900"
-    },
-    {
-     "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
-     "pubDate": "Sun, 20 Dec 2026 06:11:30 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "三井住友信託銀377万人分漏えいか",
-     "link": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:56:25 GMT"
+     "title": "27年度予算案 150兆円超で調整",
+     "link": "https://news.yahoo.co.jp/pickup/6607118?source=rss",
+     "pubDate": "Mon, 21 Dec 2026 14:17:05 GMT"
     },
     {
-     "title": "高い性能 原潜導入の検討急ぐ政府",
-     "link": "https://news.yahoo.co.jp/pickup/6607075?source=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:03:14 GMT"
+     "title": "22日朝 関東内陸部は路面凍結注意",
+     "link": "https://news.yahoo.co.jp/pickup/6607110?source=rss",
+     "pubDate": "Mon, 21 Dec 2026 13:17:30 GMT"
     },
     {
-     "title": "三井住友銀 古いiOSのアプリ停止",
-     "link": "https://news.yahoo.co.jp/pickup/6607091?source=rss",
-     "pubDate": "Mon, 21 Dec 2026 10:15:20 GMT"
+     "title": "内廷費と皇族費 30年ぶり増額へ",
+     "link": "https://news.yahoo.co.jp/pickup/6607114?source=rss",
+     "pubDate": "Mon, 21 Dec 2026 14:06:16 GMT"
     },
     {
-     "title": "駅で男性を切りつけたか 少女逮捕",
-     "link": "https://news.yahoo.co.jp/pickup/6607086?source=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:35:24 GMT"
+     "title": "蔵内氏「私が提案」視察中ゴルフ",
+     "link": "https://news.yahoo.co.jp/pickup/6607107?source=rss",
+     "pubDate": "Mon, 21 Dec 2026 13:10:54 GMT"
     },
     {
-     "title": "発達特性の子らポンコツ 市議発言",
-     "link": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
-     "pubDate": "Mon, 21 Dec 2026 11:03:25 GMT"
+     "title": "トンネル火災で39人搬送 叫び声も",
+     "link": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
+     "pubDate": "Mon, 21 Dec 2026 13:04:37 GMT"
     },
     {
-     "title": "ハダカメヘビの逃走行動解明 研究",
-     "link": "https://news.yahoo.co.jp/pickup/6607081?source=rss",
-     "pubDate": "Mon, 21 Dec 2026 09:05:21 GMT"
+     "title": "宿泊予約サイト使い到着「閉館」",
+     "link": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
+     "pubDate": "Mon, 21 Dec 2026 12:04:39 GMT"
     },
     {
-     "title": "楽天・村林 1億4500万円で更改",
-     "link": "https://news.yahoo.co.jp/pickup/6607092?source=rss",
-     "pubDate": "Mon, 21 Dec 2026 10:17:12 GMT"
+     "title": "J1町田 阿部伸行コーチと契約解除",
+     "link": "https://news.yahoo.co.jp/pickup/6607111?source=rss",
+     "pubDate": "Mon, 21 Dec 2026 13:12:30 GMT"
     },
     {
-     "title": "SnowMan渡辺翔太が骨折 TBS謝罪",
-     "link": "https://news.yahoo.co.jp/pickup/6607095?source=rss",
-     "pubDate": "Mon, 21 Dec 2026 10:55:47 GMT"
+     "title": "ちゃんみなが訴え 夫が娘連れ去り",
+     "link": "https://news.yahoo.co.jp/pickup/6607115?source=rss",
+     "pubDate": "Mon, 21 Dec 2026 13:47:25 GMT"
     }
    ]
   }
