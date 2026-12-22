@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T17:00:28.631Z",
+ "updatedAt": "2026-12-22T21:49:19.298Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
+     "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
+     "pubDate": "Wed, 23 Dec 2026 06:22:09 +0900"
+    },
+    {
+     "title": "平日の通勤コロナ禍前と同水準に「出社回帰が進む」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
+     "pubDate": "Wed, 23 Dec 2026 05:09:39 +0900"
+    },
+    {
      "title": "参院与野党 政治資金パーティー官僚出席自粛で申し合わせ調整",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96015",
      "pubDate": "Wed, 23 Dec 2026 00:43:00 +0900"
     },
     {
-     "title": "岩手で異なる系列の民放2社 初の経営統合へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95960",
-     "pubDate": "Tue, 22 Dec 2026 21:13:00 +0900"
+     "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96025",
+     "pubDate": "Wed, 23 Dec 2026 05:39:07 +0900"
     },
     {
-     "title": "小泉防衛相“無数のアザは格闘イベントによるものと受け止め”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95471",
-     "pubDate": "Tue, 22 Dec 2026 19:25:05 +0900"
+     "title": "「その写真AIが生成？」制作過程など判定するサービス相次ぐ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96013",
+     "pubDate": "Wed, 23 Dec 2026 05:40:22 +0900"
     },
     {
-     "title": "介護報酬改定 来年度から全体で3.71％引き上げへ最終調整",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95984",
-     "pubDate": "Tue, 22 Dec 2026 22:36:00 +0900"
+     "title": "来年度予算案の編成大詰め きょう閣僚折衝2日目",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96040",
+     "pubDate": "Wed, 23 Dec 2026 06:43:16 +0900"
     },
     {
-     "title": "上皇さま 93歳の誕生日",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95973",
-     "pubDate": "Wed, 23 Dec 2026 00:00:24 +0900"
-    },
-    {
-     "title": "宝塚市議 発達特性の子めぐる協議の場で「ポンコツ」と発言か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95920",
-     "pubDate": "Tue, 22 Dec 2026 20:31:00 +0900"
-    },
-    {
-     "title": "ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95983",
-     "pubDate": "Tue, 22 Dec 2026 22:24:02 +0900"
+     "title": "ウクライナ軍司令官「長距離攻撃はロシアに大きな影響」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96029",
+     "pubDate": "Wed, 23 Dec 2026 06:27:53 +0900"
     }
    ]
   },
@@ -50,9 +50,14 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "【動画】Pickup NEWS（12月23日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95835",
+     "pubDate": "Wed, 23 Dec 2026 06:41:06 +0900"
+    },
+    {
      "title": "上皇さま 93歳の誕生日",
      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95973",
-     "pubDate": "Wed, 23 Dec 2026 00:00:24 +0900"
+     "pubDate": "Wed, 23 Dec 2026 00:00:00 +0900"
     },
     {
      "title": "中国籍の男性に差別的なアンケート クリニック側に賠償命令",
@@ -118,11 +123,6 @@
      "title": "年末年始は“システム一時停止も選択肢”IPAが注意呼びかけ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95677",
      "pubDate": "Tue, 22 Dec 2026 19:09:02 +0900"
-    },
-    {
-     "title": "大阪国税局 「スーパー玉出」に追徴課税39億円 会社は争う姿勢",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95717",
-     "pubDate": "Tue, 22 Dec 2026 16:31:00 +0900"
     }
    ]
   },
@@ -214,6 +214,31 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ウクライナ軍司令官「長距離攻撃はロシアに大きな影響」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96029",
+     "pubDate": "Wed, 23 Dec 2026 06:27:53 +0900"
+    },
+    {
+     "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96025",
+     "pubDate": "Wed, 23 Dec 2026 05:39:07 +0900"
+    },
+    {
+     "title": "キューバ沖でアメリカ軍演習 軍事圧力強める動きに緊張高まる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96024",
+     "pubDate": "Wed, 23 Dec 2026 05:06:13 +0900"
+    },
+    {
+     "title": "ＩＣＣ締約国とアメリカの対話グループ 日本の参加決定",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96023",
+     "pubDate": "Wed, 23 Dec 2026 05:03:55 +0900"
+    },
+    {
+     "title": "フーシ派「サウジ側の攻撃で１９人死亡」リヤドへの報復主張",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96018",
+     "pubDate": "Wed, 23 Dec 2026 03:13:18 +0900"
+    },
+    {
      "title": "ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95983",
      "pubDate": "Tue, 22 Dec 2026 22:24:02 +0900"
@@ -262,31 +287,6 @@
      "title": "オープンAI“「BSD予想」を証明” 数学のAI革命進む",
      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95627",
      "pubDate": "Tue, 22 Dec 2026 14:07:00 +0900"
-    },
-    {
-     "title": "北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95586",
-     "pubDate": "Tue, 22 Dec 2026 12:52:00 +0900"
-    },
-    {
-     "title": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
-     "pubDate": "Tue, 22 Dec 2026 17:59:00 +0900"
-    },
-    {
-     "title": "国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95449",
-     "pubDate": "Tue, 22 Dec 2026 09:59:00 +0900"
-    },
-    {
-     "title": "独フォルクスワーゲン労働組合1月にストライキへ 交渉は継続",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95444",
-     "pubDate": "Tue, 22 Dec 2026 07:38:37 +0900"
-    },
-    {
-     "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
-     "pubDate": "Tue, 22 Dec 2026 06:14:00 +0900"
     }
    ]
   },
@@ -301,9 +301,9 @@
      "pubDate": "Tue, 22 Dec 2026 13:57:35 GMT"
     },
     {
-     "title": "生活扶助基準額 11.1%引き上げへ",
-     "link": "https://news.yahoo.co.jp/pickup/6607253?source=rss",
-     "pubDate": "Tue, 22 Dec 2026 14:24:53 GMT"
+     "title": "福岡県議会資料紛失は提出漏れか",
+     "link": "https://news.yahoo.co.jp/pickup/6607257?source=rss",
+     "pubDate": "Tue, 22 Dec 2026 21:20:49 GMT"
     },
     {
      "title": "26日～27日 西日本で警報級大雪か",
@@ -311,29 +311,29 @@
      "pubDate": "Tue, 22 Dec 2026 11:59:46 GMT"
     },
     {
+     "title": "野村不動産が所得隠し 追徴課税",
+     "link": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
+     "pubDate": "Tue, 22 Dec 2026 21:10:41 GMT"
+    },
+    {
+     "title": "S&P エヌビディアを1段階格下げ",
+     "link": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
+     "pubDate": "Tue, 22 Dec 2026 21:30:50 GMT"
+    },
+    {
+     "title": "マラドーナ氏死亡 主治医らに有罪",
+     "link": "https://news.yahoo.co.jp/pickup/6607259?source=rss",
+     "pubDate": "Tue, 22 Dec 2026 21:43:00 GMT"
+    },
+    {
      "title": "市議ポンコツ発言問題 問責案可決",
      "link": "https://news.yahoo.co.jp/pickup/6607247?source=rss",
      "pubDate": "Tue, 22 Dec 2026 13:59:37 GMT"
     },
     {
-     "title": "福岡県議会で資料なくなる 盗難か",
-     "link": "https://news.yahoo.co.jp/pickup/6607250?source=rss",
-     "pubDate": "Tue, 22 Dec 2026 14:24:43 GMT"
-    },
-    {
      "title": "都市部の「出社回帰」進む 調査",
      "link": "https://news.yahoo.co.jp/pickup/6607254?source=rss",
      "pubDate": "Tue, 22 Dec 2026 14:42:16 GMT"
-    },
-    {
-     "title": "スーパームーン 24日に今年最大",
-     "link": "https://news.yahoo.co.jp/pickup/6607243?source=rss",
-     "pubDate": "Tue, 22 Dec 2026 14:10:52 GMT"
-    },
-    {
-     "title": "G織田契約 高卒ドラ1の最高条件",
-     "link": "https://news.yahoo.co.jp/pickup/6607241?source=rss",
-     "pubDate": "Tue, 22 Dec 2026 13:03:08 GMT"
     }
    ]
   }
