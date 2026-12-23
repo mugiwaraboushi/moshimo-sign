@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T01:49:51.677Z",
+ "updatedAt": "2026-12-23T07:57:29.064Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,34 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 5人けがの情報",
+     "title": "衆院定数31削減法案 参院特別委で可決 自民・維新・国民が賛成",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96066",
+     "pubDate": "Wed, 23 Dec 2026 16:06:30 +0900"
+    },
+    {
+     "title": "【ライブ配信中】京成電鉄押上線 普通列車が脱線 5人がけが",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96046",
-     "pubDate": "Wed, 23 Dec 2026 10:39:32 +0900"
+     "pubDate": "Wed, 23 Dec 2026 15:02:48 +0900"
     },
     {
-     "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
-     "pubDate": "Wed, 23 Dec 2026 06:22:00 +0900"
+     "title": "俳優で監督のクリント・イーストウッドさん死去 96歳",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96070",
+     "pubDate": "Wed, 23 Dec 2026 15:58:54 +0900"
     },
     {
-     "title": "スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96050",
-     "pubDate": "Wed, 23 Dec 2026 10:21:00 +0900"
+     "title": "2027年度予算案 過去最大の総額151.7兆円程度の見通し",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
+     "pubDate": "Wed, 23 Dec 2026 16:26:08 +0900"
     },
     {
-     "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96025",
-     "pubDate": "Wed, 23 Dec 2026 05:39:00 +0900"
+     "title": "皇居警備の花形“儀仗”勤務 女性護衛官が初担当 皇居で訓練",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96202",
+     "pubDate": "Wed, 23 Dec 2026 14:16:00 +0900"
     },
     {
-     "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
-     "pubDate": "Wed, 23 Dec 2026 07:01:00 +0900"
+     "title": "介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96213",
+     "pubDate": "Wed, 23 Dec 2026 14:42:00 +0900"
     },
     {
-     "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
-     "pubDate": "Wed, 23 Dec 2026 08:49:00 +0900"
+     "title": "学校医などの公務災害補償改正法 参院文教委で可決",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96180",
+     "pubDate": "Wed, 23 Dec 2026 14:59:01 +0900"
     }
    ]
   },
@@ -45,14 +50,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
-     "title": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 5人けがの情報",
+     "title": "介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96213",
+     "pubDate": "Wed, 23 Dec 2026 14:42:00 +0900"
+    },
+    {
+     "title": "皇居警備の花形“儀仗”勤務 女性護衛官が初担当 皇居で訓練",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96202",
+     "pubDate": "Wed, 23 Dec 2026 14:16:00 +0900"
+    },
+    {
+     "title": "浜岡原発データ不正 規制委追加検査決定 改善確認まで審査せず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96117",
+     "pubDate": "Wed, 23 Dec 2026 11:57:00 +0900"
+    },
+    {
+     "title": "【ライブ配信中】京成電鉄押上線 普通列車が脱線 5人がけが",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96046",
-     "pubDate": "Wed, 23 Dec 2026 10:39:32 +0900"
+     "pubDate": "Wed, 23 Dec 2026 15:02:48 +0900"
     },
     {
      "title": "【動画】Pickup NEWS（12月23日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95835",
-     "pubDate": "Wed, 23 Dec 2026 09:51:33 +0900"
+     "pubDate": "Wed, 23 Dec 2026 13:30:12 +0900"
     },
     {
      "title": "上皇さま 93歳の誕生日",
@@ -103,21 +123,6 @@
      "title": "今月は記録的高温 来月以降も暖冬傾向の見込み 気象庁",
      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95906",
      "pubDate": "Tue, 22 Dec 2026 18:19:34 +0900"
-    },
-    {
-     "title": "衆院選1票の格差 最高裁で合憲維持へ 大法廷に回付せず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95845",
-     "pubDate": "Tue, 22 Dec 2026 17:48:00 +0900"
-    },
-    {
-     "title": "総務省有識者会議“2040年までに地上波TV放送のネット配信を”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95802",
-     "pubDate": "Tue, 22 Dec 2026 17:25:00 +0900"
-    },
-    {
-     "title": "誤報記事を引用したＸの投稿 運営会社に削除命じる判決",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95787",
-     "pubDate": "Tue, 22 Dec 2026 17:24:00 +0900"
     }
    ]
   },
@@ -126,6 +131,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "俳優で監督のクリント・イーストウッドさん死去 96歳",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96070",
+     "pubDate": "Wed, 23 Dec 2026 15:58:54 +0900"
+    },
     {
      "title": "スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96050",
@@ -195,11 +205,6 @@
      "title": "大和証券 オンライン資産運用サービスで情報漏えい",
      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95045",
      "pubDate": "Mon, 21 Dec 2026 14:16:19 +0900"
-    },
-    {
-     "title": "福沢諭吉が家族に宛てた手紙発見 過保護で家風重視の一面も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261220de94730",
-     "pubDate": "Mon, 21 Dec 2026 06:27:00 +0900"
     }
    ]
   },
@@ -208,6 +213,36 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
+    {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月23日の動き）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74084",
+     "pubDate": "Wed, 23 Dec 2026 15:52:55 +0900"
+    },
+    {
+     "title": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95614",
+     "pubDate": "Wed, 23 Dec 2026 15:31:52 +0900"
+    },
+    {
+     "title": "中国核実験に強い懸念 日本政府 水面下でアメリカに伝達",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95600",
+     "pubDate": "Wed, 23 Dec 2026 12:16:20 +0900"
+    },
+    {
+     "title": "北朝鮮 安保3文書「日本は『自衛』超え戦争国家に変身」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96149",
+     "pubDate": "Wed, 23 Dec 2026 12:16:00 +0900"
+    },
+    {
+     "title": "俳優で監督のクリント・イーストウッドさん死去 96歳",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96070",
+     "pubDate": "Wed, 23 Dec 2026 15:58:54 +0900"
+    },
+    {
+     "title": "ミャンマー アウン・サン・スー・チー氏対応に苦慮 日本政府",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95588",
+     "pubDate": "Wed, 23 Dec 2026 10:51:00 +0900"
+    },
     {
      "title": "スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96050",
@@ -224,9 +259,9 @@
      "pubDate": "Wed, 23 Dec 2026 07:47:00 +0900"
     },
     {
-     "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
+     "title": "米大統領 イラン対応「直近の計画ない」 イスラエル首相と会談",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
-     "pubDate": "Wed, 23 Dec 2026 08:49:00 +0900"
+     "pubDate": "Wed, 23 Dec 2026 11:53:00 +0900"
     },
     {
      "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
@@ -252,36 +287,6 @@
      "title": "ICC締約国とアメリカの対話グループ 日本の参加決定",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96023",
      "pubDate": "Wed, 23 Dec 2026 05:03:00 +0900"
-    },
-    {
-     "title": "フーシ派「サウジ側の攻撃で19人死亡」リヤドへの報復主張",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96018",
-     "pubDate": "Wed, 23 Dec 2026 03:13:00 +0900"
-    },
-    {
-     "title": "ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95983",
-     "pubDate": "Tue, 22 Dec 2026 22:24:02 +0900"
-    },
-    {
-     "title": "政府 インフラ輸出戦略を改定“2030年の受注額目標を50兆円に\"",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95756",
-     "pubDate": "Tue, 22 Dec 2026 19:19:00 +0900"
-    },
-    {
-     "title": "クリスマス停戦を前に戦闘激化 ザポリージャで住宅被害拡大",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95914",
-     "pubDate": "Tue, 22 Dec 2026 18:34:00 +0900"
-    },
-    {
-     "title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
-     "pubDate": "Tue, 22 Dec 2026 16:49:00 +0900"
-    },
-    {
-     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月22日の動き）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74083",
-     "pubDate": "Tue, 22 Dec 2026 22:28:59 +0900"
     }
    ]
   },
@@ -291,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "衆院の定数削減法案 熟議に乏しく",
-     "link": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
-     "pubDate": "Tue, 22 Dec 2026 22:59:03 GMT"
+     "title": "定数削減法案 参院特別委で可決",
+     "link": "https://news.yahoo.co.jp/pickup/6607329?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 07:50:51 GMT"
     },
     {
-     "title": "米大統領 イスラエル新首相と会談",
-     "link": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
-     "pubDate": "Tue, 22 Dec 2026 23:53:28 GMT"
+     "title": "OECD加盟国労働生産性 日本31位",
+     "link": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 06:38:23 GMT"
     },
     {
-     "title": "京成押上線で脱線事故 けが人複数",
-     "link": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 01:00:29 GMT"
+     "title": "勤務間インターバル義務化へ 課題",
+     "link": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 06:21:56 GMT"
     },
     {
-     "title": "脱線 90人ほどが線路を徒歩移動",
-     "link": "https://news.yahoo.co.jp/pickup/6607283?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 01:26:44 GMT"
+     "title": "脱線 運転士「スピード上がらず」",
+     "link": "https://news.yahoo.co.jp/pickup/6607327?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 07:26:44 GMT"
     },
     {
-     "title": "720kg鋼板落下 測量中の男性死亡",
-     "link": "https://news.yahoo.co.jp/pickup/6607281?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 01:32:43 GMT"
+     "title": "ランチ代「300円未満が最多」背景",
+     "link": "https://news.yahoo.co.jp/pickup/6607325?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 07:04:35 GMT"
     },
     {
-     "title": "塩野義製薬「定年」実質廃止 なぜ",
-     "link": "https://news.yahoo.co.jp/pickup/6607270?source=rss",
-     "pubDate": "Tue, 22 Dec 2026 23:51:54 GMT"
+     "title": "印 満員電車に客押し込む係採用へ",
+     "link": "https://news.yahoo.co.jp/pickup/6607326?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 07:22:35 GMT"
     },
     {
-     "title": "NBA ラスベガスに新球団を設立へ",
-     "link": "https://news.yahoo.co.jp/pickup/6607280?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 01:14:01 GMT"
+     "title": "ちゃんみな氏の夫側 娘を巡り反論",
+     "link": "https://news.yahoo.co.jp/pickup/6607332?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 07:44:47 GMT"
     },
     {
-     "title": "今年のM-1グランプリ 酷評の背景",
-     "link": "https://news.yahoo.co.jp/pickup/6607271?source=rss",
-     "pubDate": "Tue, 22 Dec 2026 23:41:20 GMT"
+     "title": "≠ME 新体制初ライブ急きょ中止",
+     "link": "https://news.yahoo.co.jp/pickup/6607322?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 07:01:17 GMT"
     }
    ]
   }
