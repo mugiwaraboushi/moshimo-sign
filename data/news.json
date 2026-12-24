@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T00:58:12.720Z",
+ "updatedAt": "2026-12-24T06:58:32.476Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+     "title": "巨人の阿部慎之助前監督が球団に復帰へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96791",
+     "pubDate": "Thu, 24 Dec 2026 13:39:20 +0900"
+    },
+    {
+     "title": "民改 長妻元厚労相らが離党届を提出 立民に復党へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96747",
+     "pubDate": "Thu, 24 Dec 2026 12:40:00 +0900"
+    },
+    {
+     "title": "名古屋 強盗事件の逃走車両を運転か 偽造ナンバー容疑 1人逮捕",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96852",
+     "pubDate": "Thu, 24 Dec 2026 15:42:35 +0900"
+    },
+    {
+     "title": "日産 ホンダから資本提携の打診受ける トヨタも提携打診",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96761",
+     "pubDate": "Thu, 24 Dec 2026 14:09:18 +0900"
+    },
+    {
+     "title": "菅野智之投手が3年ぶりに巨人復帰へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96780",
+     "pubDate": "Thu, 24 Dec 2026 13:14:13 +0900"
+    },
+    {
+     "title": "スペースＸ ウクライナでの衛星ネットサービスの制限 認める",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96849",
+     "pubDate": "Thu, 24 Dec 2026 15:08:39 +0900"
+    },
+    {
+     "title": "京成電鉄脱線事故 脱線車両を切断して運び出す方針 影響続く",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
-     "pubDate": "Thu, 24 Dec 2026 08:59:40 +0900"
-    },
-    {
-     "title": "名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96579",
-     "pubDate": "Thu, 24 Dec 2026 04:45:00 +0900"
-    },
-    {
-     "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
-     "pubDate": "Thu, 24 Dec 2026 04:59:00 +0900"
-    },
-    {
-     "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
-     "pubDate": "Thu, 24 Dec 2026 08:11:00 +0900"
-    },
-    {
-     "title": "国連 暫定事務総長にポラード事務次長 トップに初の女性",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96607",
-     "pubDate": "Thu, 24 Dec 2026 08:53:50 +0900"
-    },
-    {
-     "title": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96477",
-     "pubDate": "Thu, 24 Dec 2026 01:16:54 +0900"
-    },
-    {
-     "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
-     "pubDate": "Thu, 24 Dec 2026 07:55:18 +0900"
+     "pubDate": "Thu, 24 Dec 2026 13:52:06 +0900"
     }
    ]
   },
@@ -50,79 +50,79 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "名古屋 強盗事件の逃走車両を運転か 偽造ナンバー容疑 1人逮捕",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96852",
+     "pubDate": "Thu, 24 Dec 2026 15:42:35 +0900"
+    },
+    {
+     "title": "リチウムイオン電池 年末大掃除での捨て方に注意 NITE",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96831",
+     "pubDate": "Thu, 24 Dec 2026 15:40:39 +0900"
+    },
+    {
+     "title": "岐阜 元御嵩町長 柳川喜郎さん死去 町長襲撃事件で被害",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96824",
+     "pubDate": "Thu, 24 Dec 2026 14:34:00 +0900"
+    },
+    {
+     "title": "日本旅行の子会社 パスポート番号など約2万人情報漏えいか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96746",
+     "pubDate": "Thu, 24 Dec 2026 14:12:41 +0900"
+    },
+    {
+     "title": "大津 路線バスなど4台の事故で5人けが バスはみ出したか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96766",
+     "pubDate": "Thu, 24 Dec 2026 14:00:45 +0900"
+    },
+    {
+     "title": "“校外活動は必ず下見を” 文科省が指針改訂案 事故相次ぎ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96784",
+     "pubDate": "Thu, 24 Dec 2026 13:43:00 +0900"
+    },
+    {
+     "title": "東大名誉教授の前川和彦氏死去 東海村臨界事故で作業員を治療",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96776",
+     "pubDate": "Thu, 24 Dec 2026 13:06:20 +0900"
+    },
+    {
+     "title": "名古屋 1億2000万円強奪 タクシー降りた直後に襲われたか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96725",
+     "pubDate": "Thu, 24 Dec 2026 12:01:00 +0900"
+    },
+    {
+     "title": "中国大使館侵入事件 元自衛官に猶予付き有罪判決",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96686",
+     "pubDate": "Thu, 24 Dec 2026 11:34:00 +0900"
+    },
+    {
+     "title": "運転免許証の不適正流用は33道府県警に拡大 調査結果を公表",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96629",
+     "pubDate": "Thu, 24 Dec 2026 11:56:00 +0900"
+    },
+    {
+     "title": "3年前の本田航空機エンジントラブル 燃料送り込む装置不具合か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96582",
+     "pubDate": "Thu, 24 Dec 2026 10:05:00 +0900"
+    },
+    {
      "title": "【動画】Pickup NEWS（12月24日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96408",
-     "pubDate": "Thu, 24 Dec 2026 09:51:03 +0900"
+     "pubDate": "Thu, 24 Dec 2026 13:47:56 +0900"
     },
     {
      "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
-     "pubDate": "Thu, 24 Dec 2026 05:38:00 +0900"
+     "pubDate": "Thu, 24 Dec 2026 12:17:33 +0900"
     },
     {
-     "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+     "title": "京成電鉄脱線事故 脱線車両を切断して運び出す方針 影響続く",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
-     "pubDate": "Thu, 24 Dec 2026 08:59:40 +0900"
+     "pubDate": "Thu, 24 Dec 2026 13:52:06 +0900"
     },
     {
      "title": "御嶽山噴火「追悼式前夜に宴会」遺族ら気象庁に非難の意見書",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96575",
      "pubDate": "Thu, 24 Dec 2026 05:16:00 +0900"
-    },
-    {
-     "title": "陸自隊員死亡 5人逮捕から1週間 駐屯地での対応も焦点",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96568",
-     "pubDate": "Thu, 24 Dec 2026 04:46:00 +0900"
-    },
-    {
-     "title": "名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96579",
-     "pubDate": "Thu, 24 Dec 2026 04:45:00 +0900"
-    },
-    {
-     "title": "65歳以上の介護保険料 合計所得140万円以上の一部で引き上げへ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96524",
-     "pubDate": "Thu, 24 Dec 2026 01:02:00 +0900"
-    },
-    {
-     "title": "栃木強盗殺人“主導役”警察に電話 音声を公開 800万円懸賞金",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96554",
-     "pubDate": "Thu, 24 Dec 2026 00:50:00 +0900"
-    },
-    {
-     "title": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96529",
-     "pubDate": "Wed, 23 Dec 2026 22:05:57 +0900"
-    },
-    {
-     "title": "ミャンマー拠点詐欺グループの中心メンバーか 日本で拘束",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96508",
-     "pubDate": "Wed, 23 Dec 2026 21:27:26 +0900"
-    },
-    {
-     "title": "遺体なき事件 妻の遺体遺棄した罪で夫起訴 三重 いなべ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96472",
-     "pubDate": "Wed, 23 Dec 2026 20:13:10 +0900"
-    },
-    {
-     "title": "共同通信記者が神戸市職員への暴力行為で懲戒解雇",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96466",
-     "pubDate": "Wed, 23 Dec 2026 19:34:00 +0900"
-    },
-    {
-     "title": "名古屋 路上で約1億2000万円奪われる 22日の事件の関連捜査",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96461",
-     "pubDate": "Wed, 23 Dec 2026 22:16:07 +0900"
-    },
-    {
-     "title": "“委託先に無償で車運ばせた” ディーラー5社に勧告 公取委",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96300",
-     "pubDate": "Wed, 23 Dec 2026 18:40:21 +0900"
-    },
-    {
-     "title": "福岡 駐輪場強盗殺人事件 49歳の容疑者を鑑定留置",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96355",
-     "pubDate": "Wed, 23 Dec 2026 18:05:36 +0900"
     }
    ]
   },
@@ -214,6 +214,21 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ペルーで大規模土砂崩れ 54人死亡 エルニーニョ現象の影響か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96845",
+     "pubDate": "Thu, 24 Dec 2026 15:21:30 +0900"
+    },
+    {
+     "title": "スペースＸ ウクライナでの衛星ネットサービスの制限 認める",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96849",
+     "pubDate": "Thu, 24 Dec 2026 15:08:39 +0900"
+    },
+    {
+     "title": "ホルムズ海峡通過の船 軍事作戦開始前の水準に戻らず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96630",
+     "pubDate": "Thu, 24 Dec 2026 15:01:00 +0900"
+    },
+    {
      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月24日の動き）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261111de74085",
      "pubDate": "Thu, 24 Dec 2026 09:07:48 +0900"
@@ -226,7 +241,7 @@
     {
      "title": "サンタクロースが出発“プレゼントはぐっすり寝ている間に”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96611",
-     "pubDate": "Thu, 24 Dec 2026 08:37:04 +0900"
+     "pubDate": "Thu, 24 Dec 2026 08:37:00 +0900"
     },
     {
      "title": "セルビア 「学生リスト」指名の元中央銀行総裁が首相候補に",
@@ -241,7 +256,7 @@
     {
      "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
-     "pubDate": "Thu, 24 Dec 2026 08:11:00 +0900"
+     "pubDate": "Thu, 24 Dec 2026 15:45:00 +0900"
     },
     {
      "title": "NYダウ平均株価5万ドル台に 中東への懸念後退や米中休戦延長で",
@@ -251,7 +266,7 @@
     {
      "title": "フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96598",
-     "pubDate": "Thu, 24 Dec 2026 06:47:11 +0900"
+     "pubDate": "Thu, 24 Dec 2026 06:47:00 +0900"
     },
     {
      "title": "イラク沖のペルシャ湾でも石油タンカーへの攻撃相次ぐ",
@@ -271,22 +286,7 @@
     {
      "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
-     "pubDate": "Thu, 24 Dec 2026 05:38:00 +0900"
-    },
-    {
-     "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
-     "pubDate": "Thu, 24 Dec 2026 07:55:18 +0900"
-    },
-    {
-     "title": "韓国 最高裁長官弾劾可決に抗議の大規模学生デモ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96519",
-     "pubDate": "Thu, 24 Dec 2026 01:55:26 +0900"
-    },
-    {
-     "title": "ウクライナとロシア 停戦前に攻撃の応酬で死者も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96520",
-     "pubDate": "Wed, 23 Dec 2026 22:56:15 +0900"
+     "pubDate": "Thu, 24 Dec 2026 12:17:33 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "栃木強殺 主導役に懸賞金800万円",
-     "link": "https://news.yahoo.co.jp/pickup/6607392?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 23:12:31 GMT"
+     "title": "築40年超の病院建て替え10%補助へ",
+     "link": "https://news.yahoo.co.jp/pickup/6607429?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 05:45:08 GMT"
     },
     {
-     "title": "露軍への偽装勧誘 タイ人救出要請",
-     "link": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 22:59:49 GMT"
+     "title": "福岡県議ゴルフ代 環境調査費名目",
+     "link": "https://news.yahoo.co.jp/pickup/6607426?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 04:56:33 GMT"
     },
     {
-     "title": "京成事故 3・4両目を切断し撤去へ",
-     "link": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 23:43:34 GMT"
+     "title": "京成押上線 運行再開のめど立たず",
+     "link": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 05:41:44 GMT"
     },
     {
-     "title": "トランプ氏 イーストウッド氏追悼",
-     "link": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
-     "pubDate": "Thu, 24 Dec 2026 00:36:33 GMT"
+     "title": "ふるさと納税返礼品 純金続出の訳",
+     "link": "https://news.yahoo.co.jp/pickup/6607431?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 05:21:55 GMT"
     },
     {
-     "title": "ミヤマクワガタ352日生存 日本新",
-     "link": "https://news.yahoo.co.jp/pickup/6607396?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 23:35:13 GMT"
+     "title": "サンタ追跡作戦 今年は空自不参加",
+     "link": "https://news.yahoo.co.jp/pickup/6607432?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 05:49:35 GMT"
     },
     {
-     "title": "菅野智之が巨人に電撃復帰へ",
-     "link": "https://news.yahoo.co.jp/pickup/6607406?source=rss",
-     "pubDate": "Thu, 24 Dec 2026 00:48:41 GMT"
+     "title": "巨人 阿部前監督の球団復帰を発表",
+     "link": "https://news.yahoo.co.jp/pickup/6607424?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 04:19:59 GMT"
     },
     {
-     "title": "ミセス若井「ハットリくん」主演",
-     "link": "https://news.yahoo.co.jp/pickup/6607400?source=rss",
-     "pubDate": "Thu, 24 Dec 2026 00:04:21 GMT"
+     "title": "菅野智之 巨人に電撃復帰した背景",
+     "link": "https://news.yahoo.co.jp/pickup/6607428?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 05:02:39 GMT"
     },
     {
-     "title": "上地&板尾「相棒」SPゲスト出演",
-     "link": "https://news.yahoo.co.jp/pickup/6607395?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 23:30:08 GMT"
+     "title": "C・イーストウッドさん 死因判明",
+     "link": "https://news.yahoo.co.jp/pickup/6607436?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 06:28:10 GMT"
     }
    ]
   }
