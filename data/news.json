@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:36:19.258Z",
+ "updatedAt": "2026-12-24T20:20:35.611Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,19 +8,14 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97176",
-     "pubDate": "Thu, 24 Dec 2026 20:07:56 +0900"
+     "title": "京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97242",
+     "pubDate": "Fri, 25 Dec 2026 05:06:04 +0900"
     },
     {
-     "title": "京成電鉄 押上線の脱線事故 “25日か26日中の運転再開目指す”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
-     "pubDate": "Thu, 24 Dec 2026 21:07:53 +0900"
-    },
-    {
-     "title": "麻生コンクリート工業 不正生コンはマンションの主要構造にも",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97205",
-     "pubDate": "Thu, 24 Dec 2026 22:41:05 +0900"
+     "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
+     "pubDate": "Fri, 25 Dec 2026 04:58:24 +0900"
     },
     {
      "title": "福岡県海外活動 県職員が委託先JTBに2社分の見積書送付を依頼",
@@ -28,19 +23,24 @@
      "pubDate": "Thu, 24 Dec 2026 22:46:01 +0900"
     },
     {
-     "title": "日本相撲協会 行司を懲戒解雇 土俵祭備品費をギャンブルなどに",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97198",
-     "pubDate": "Thu, 24 Dec 2026 21:52:43 +0900"
+     "title": "陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97176",
+     "pubDate": "Thu, 24 Dec 2026 20:07:56 +0900"
     },
     {
-     "title": "AIが仮想空間で「結婚式」 オープンAIが詳細な報告書公表",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97203",
-     "pubDate": "Thu, 24 Dec 2026 22:33:25 +0900"
+     "title": "海上保安庁 「航海日当」不正受給で船長ら152人を刑事告発",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97221",
+     "pubDate": "Fri, 25 Dec 2026 00:09:47 +0900"
     },
     {
-     "title": "民改 小川代表 “年内に解党手続き入り” 相次ぐ離党意向受け",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97066",
-     "pubDate": "Thu, 24 Dec 2026 18:46:51 +0900"
+     "title": "関文科相めぐり 国会閉会後も与野党から発言相次ぐ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97244",
+     "pubDate": "Fri, 25 Dec 2026 05:10:49 +0900"
+    },
+    {
+     "title": "麻生コンクリート工業“複数従業員が不正行為認識”と回答",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97232",
+     "pubDate": "Fri, 25 Dec 2026 00:20:58 +0900"
     }
    ]
   },
@@ -49,6 +49,31 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97242",
+     "pubDate": "Fri, 25 Dec 2026 05:06:04 +0900"
+    },
+    {
+     "title": "新春「歌会始」入選者 仙台市の中学生ら10人が選ばれる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97235",
+     "pubDate": "Fri, 25 Dec 2026 00:24:00 +0900"
+    },
+    {
+     "title": "麻生コンクリート工業“複数従業員が不正行為認識”と回答",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97232",
+     "pubDate": "Fri, 25 Dec 2026 00:20:58 +0900"
+    },
+    {
+     "title": "海上保安庁 「航海日当」不正受給で船長ら152人を刑事告発",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97221",
+     "pubDate": "Fri, 25 Dec 2026 00:09:47 +0900"
+    },
+    {
+     "title": "電通 過労自殺から11年 母親「問題が風化しているのでは」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97159",
+     "pubDate": "Fri, 25 Dec 2026 00:01:46 +0900"
+    },
     {
      "title": "福岡県海外活動 県職員が委託先JTBに2社分の見積書送付を依頼",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97208",
@@ -72,7 +97,7 @@
     {
      "title": "入管収容中のウィシュマさん死亡 賠償命じられた国が控訴",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97190",
-     "pubDate": "Thu, 24 Dec 2026 22:18:39 +0900"
+     "pubDate": "Thu, 24 Dec 2026 22:18:00 +0900"
     },
     {
      "title": "“無許可で天気予報”気象庁がマイクロソフトとアップルを指導",
@@ -98,31 +123,6 @@
      "title": "陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97176",
      "pubDate": "Thu, 24 Dec 2026 20:07:56 +0900"
-    },
-    {
-     "title": "横浜「開かずの踏切」解消へ 1月から線路地下化のトンネル工事",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97137",
-     "pubDate": "Thu, 24 Dec 2026 19:55:31 +0900"
-    },
-    {
-     "title": "空からサンタ！スキー場の子どもたちにプレゼント 群馬 草津町",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97139",
-     "pubDate": "Thu, 24 Dec 2026 19:33:16 +0900"
-    },
-    {
-     "title": "愛媛県沖の小型機墜落事故 運航の本田航空に臨時監査 国交省",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97122",
-     "pubDate": "Thu, 24 Dec 2026 18:54:31 +0900"
-    },
-    {
-     "title": "高齢者虐待高止まり「介護疲れ」が大きな要因に【詳しく】",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96638",
-     "pubDate": "Thu, 24 Dec 2026 18:49:00 +0900"
-    },
-    {
-     "title": "名古屋 強盗事件 SNSで腕時計買い取り依頼し誘い出したか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97117",
-     "pubDate": "Thu, 24 Dec 2026 19:29:11 +0900"
     }
    ]
   },
@@ -149,7 +149,7 @@
     {
      "title": "NHK「日本賞映像祭」システムに不正アクセス 個人情報漏えい",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97199",
-     "pubDate": "Thu, 24 Dec 2026 21:31:55 +0900"
+     "pubDate": "Thu, 24 Dec 2026 21:31:00 +0900"
     },
     {
      "title": "2026年最も聴かれた楽曲は米津玄師さんの「IRIS OUT」",
@@ -214,6 +214,11 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ネパール土石流 541人の不明者を死亡認定 死者4400人を超える",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97215",
+     "pubDate": "Thu, 24 Dec 2026 23:50:00 +0900"
+    },
+    {
      "title": "パキスタン 住民の葬儀中に爆発 27人死亡 自爆テロか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97211",
      "pubDate": "Thu, 24 Dec 2026 22:57:00 +0900"
@@ -226,7 +231,7 @@
     {
      "title": "入管収容中のウィシュマさん死亡 賠償命じられた国が控訴",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97190",
-     "pubDate": "Thu, 24 Dec 2026 22:18:39 +0900"
+     "pubDate": "Thu, 24 Dec 2026 22:18:00 +0900"
     },
     {
      "title": "中国「判決は過激思想と暴力行為を容認」中国大使館侵入事件",
@@ -274,19 +279,14 @@
      "pubDate": "Thu, 24 Dec 2026 15:01:00 +0900"
     },
     {
-     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月24日の動き）",
+     "title": "【詳細】ロシア ウクライナに軍事侵攻（12月24日の動き）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261111de74085",
-     "pubDate": "Thu, 24 Dec 2026 17:42:19 +0900"
+     "pubDate": "Fri, 25 Dec 2026 00:17:00 +0900"
     },
     {
      "title": "ロシアと北朝鮮の軍事協力の記念碑完成 連携どこまで進むか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96612",
      "pubDate": "Thu, 24 Dec 2026 08:57:08 +0900"
-    },
-    {
-     "title": "サンタクロースが出発“プレゼントはぐっすり寝ている間に”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96611",
-     "pubDate": "Thu, 24 Dec 2026 08:37:00 +0900"
     }
    ]
   },
@@ -301,14 +301,9 @@
      "pubDate": "Thu, 24 Dec 2026 14:19:49 GMT"
     },
     {
-     "title": "京成押上線 25日か26日再開目指す",
-     "link": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
-     "pubDate": "Thu, 24 Dec 2026 12:04:51 GMT"
-    },
-    {
-     "title": "簗前農相の陣営スタッフを捜査へ",
-     "link": "https://news.yahoo.co.jp/pickup/6607481?source=rss",
-     "pubDate": "Thu, 24 Dec 2026 12:41:19 GMT"
+     "title": "民主改革の会解党へ 離党者相次ぎ",
+     "link": "https://news.yahoo.co.jp/pickup/6607490?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 14:37:22 GMT"
     },
     {
      "title": "高校で車横転し生徒死亡 刑事告訴",
@@ -316,14 +311,19 @@
      "pubDate": "Thu, 24 Dec 2026 12:42:36 GMT"
     },
     {
-     "title": "GMO 停止のFX関連サービス終了",
-     "link": "https://news.yahoo.co.jp/pickup/6607477?source=rss",
-     "pubDate": "Thu, 24 Dec 2026 12:02:37 GMT"
+     "title": "「Qilin」ハッカー逮捕の舞台裏",
+     "link": "https://news.yahoo.co.jp/pickup/6607485?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 14:04:03 GMT"
     },
     {
-     "title": "もやもや病 解明の手がかり発見",
-     "link": "https://news.yahoo.co.jp/pickup/6607479?source=rss",
-     "pubDate": "Thu, 24 Dec 2026 12:21:55 GMT"
+     "title": "トナカイかと 聖夜にシカが店侵入",
+     "link": "https://news.yahoo.co.jp/pickup/6607491?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 14:43:28 GMT"
+    },
+    {
+     "title": "陸上 丸山優真と高橋渚が結婚発表",
+     "link": "https://news.yahoo.co.jp/pickup/6607484?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 14:36:44 GMT"
     },
     {
      "title": "SASUKEで前人未到3度目完全制覇",
