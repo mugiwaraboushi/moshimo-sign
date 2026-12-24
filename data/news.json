@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:47:51.417Z",
+ "updatedAt": "2026-12-24T00:58:12.720Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -10,7 +10,7 @@
     {
      "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
-     "pubDate": "Thu, 24 Dec 2026 05:17:47 +0900"
+     "pubDate": "Thu, 24 Dec 2026 08:59:40 +0900"
     },
     {
      "title": "名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査",
@@ -18,29 +18,29 @@
      "pubDate": "Thu, 24 Dec 2026 04:45:00 +0900"
     },
     {
+     "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
+     "pubDate": "Thu, 24 Dec 2026 04:59:00 +0900"
+    },
+    {
+     "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
+     "pubDate": "Thu, 24 Dec 2026 08:11:00 +0900"
+    },
+    {
+     "title": "国連 暫定事務総長にポラード事務次長 トップに初の女性",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96607",
+     "pubDate": "Thu, 24 Dec 2026 08:53:50 +0900"
+    },
+    {
      "title": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96477",
      "pubDate": "Thu, 24 Dec 2026 01:16:54 +0900"
     },
     {
-     "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
-     "pubDate": "Thu, 24 Dec 2026 05:38:45 +0900"
-    },
-    {
-     "title": "陸自隊員死亡 5人逮捕から1週間 駐屯地での対応も焦点",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96568",
-     "pubDate": "Thu, 24 Dec 2026 04:46:30 +0900"
-    },
-    {
-     "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
-     "pubDate": "Thu, 24 Dec 2026 04:59:18 +0900"
-    },
-    {
-     "title": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
-     "pubDate": "Thu, 24 Dec 2026 05:00:38 +0900"
+     "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
+     "pubDate": "Thu, 24 Dec 2026 07:55:18 +0900"
     }
    ]
   },
@@ -50,24 +50,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "【動画】Pickup NEWS（12月24日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96408",
+     "pubDate": "Thu, 24 Dec 2026 09:51:03 +0900"
+    },
+    {
      "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
-     "pubDate": "Thu, 24 Dec 2026 05:38:45 +0900"
+     "pubDate": "Thu, 24 Dec 2026 05:38:00 +0900"
     },
     {
      "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
-     "pubDate": "Thu, 24 Dec 2026 05:17:47 +0900"
+     "pubDate": "Thu, 24 Dec 2026 08:59:40 +0900"
     },
     {
-     "title": "御嶽山噴火追悼式前夜に気象庁長官ら宴会 遺族ら非難の意見書",
+     "title": "御嶽山噴火「追悼式前夜に宴会」遺族ら気象庁に非難の意見書",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96575",
-     "pubDate": "Thu, 24 Dec 2026 05:16:19 +0900"
+     "pubDate": "Thu, 24 Dec 2026 05:16:00 +0900"
     },
     {
      "title": "陸自隊員死亡 5人逮捕から1週間 駐屯地での対応も焦点",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96568",
-     "pubDate": "Thu, 24 Dec 2026 04:46:30 +0900"
+     "pubDate": "Thu, 24 Dec 2026 04:46:00 +0900"
     },
     {
      "title": "名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査",
@@ -77,7 +82,7 @@
     {
      "title": "65歳以上の介護保険料 合計所得140万円以上の一部で引き上げへ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96524",
-     "pubDate": "Thu, 24 Dec 2026 01:02:46 +0900"
+     "pubDate": "Thu, 24 Dec 2026 01:02:00 +0900"
     },
     {
      "title": "栃木強盗殺人“主導役”警察に電話 音声を公開 800万円懸賞金",
@@ -118,11 +123,6 @@
      "title": "福岡 駐輪場強盗殺人事件 49歳の容疑者を鑑定留置",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96355",
      "pubDate": "Wed, 23 Dec 2026 18:05:36 +0900"
-    },
-    {
-     "title": "岩手県の系列異なる民放2社 来年4月の経営統合を発表",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96383",
-     "pubDate": "Wed, 23 Dec 2026 18:14:00 +0900"
     }
    ]
   },
@@ -214,14 +214,69 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
-     "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
-     "pubDate": "Thu, 24 Dec 2026 05:38:45 +0900"
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月24日の動き）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74085",
+     "pubDate": "Thu, 24 Dec 2026 09:07:48 +0900"
     },
     {
-     "title": "ロシアとウクライナ「クリスマス停戦」まもなく 合意順守焦点",
+     "title": "ロシアと北朝鮮の軍事協力の記念碑完成 連携どこまで進むか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96612",
+     "pubDate": "Thu, 24 Dec 2026 08:57:08 +0900"
+    },
+    {
+     "title": "サンタクロースが出発“プレゼントはぐっすり寝ている間に”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96611",
+     "pubDate": "Thu, 24 Dec 2026 08:37:04 +0900"
+    },
+    {
+     "title": "セルビア 「学生リスト」指名の元中央銀行総裁が首相候補に",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96608",
+     "pubDate": "Thu, 24 Dec 2026 08:20:08 +0900"
+    },
+    {
+     "title": "国連 暫定事務総長にポラード事務次長 トップに初の女性",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96607",
+     "pubDate": "Thu, 24 Dec 2026 08:53:50 +0900"
+    },
+    {
+     "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
+     "pubDate": "Thu, 24 Dec 2026 08:11:00 +0900"
+    },
+    {
+     "title": "NYダウ平均株価5万ドル台に 中東への懸念後退や米中休戦延長で",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96601",
+     "pubDate": "Thu, 24 Dec 2026 07:01:16 +0900"
+    },
+    {
+     "title": "フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96598",
+     "pubDate": "Thu, 24 Dec 2026 06:47:11 +0900"
+    },
+    {
+     "title": "イラク沖のペルシャ湾でも石油タンカーへの攻撃相次ぐ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96596",
+     "pubDate": "Thu, 24 Dec 2026 06:46:14 +0900"
+    },
+    {
+     "title": "パキスタンがアフガニスタン空爆 過激派対策めぐり対立深まる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96583",
+     "pubDate": "Thu, 24 Dec 2026 05:58:02 +0900"
+    },
+    {
+     "title": "タイ人をロシア軍のよう兵として戦闘強制か 訴え相次ぐ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96578",
+     "pubDate": "Thu, 24 Dec 2026 05:56:46 +0900"
+    },
+    {
+     "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
+     "pubDate": "Thu, 24 Dec 2026 05:38:00 +0900"
+    },
+    {
+     "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
-     "pubDate": "Thu, 24 Dec 2026 04:33:29 +0900"
+     "pubDate": "Thu, 24 Dec 2026 07:55:18 +0900"
     },
     {
      "title": "韓国 最高裁長官弾劾可決に抗議の大規模学生デモ",
@@ -232,61 +287,6 @@
      "title": "ウクライナとロシア 停戦前に攻撃の応酬で死者も",
      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96520",
      "pubDate": "Wed, 23 Dec 2026 22:56:15 +0900"
-    },
-    {
-     "title": "米大統領 キューバへの軍事行動 \"差し迫っていない\" 報道",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96517",
-     "pubDate": "Wed, 23 Dec 2026 22:52:01 +0900"
-    },
-    {
-     "title": "駐留経費日本側負担 5年1兆6000億円台で最終調整 日米両政府",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96526",
-     "pubDate": "Wed, 23 Dec 2026 22:22:41 +0900"
-    },
-    {
-     "title": "ミャンマー拠点詐欺グループの中心メンバーか 日本で拘束",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96508",
-     "pubDate": "Wed, 23 Dec 2026 21:27:26 +0900"
-    },
-    {
-     "title": "台湾 「鉄道」のある風景との別れ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261126de81829",
-     "pubDate": "Wed, 23 Dec 2026 19:17:58 +0900"
-    },
-    {
-     "title": "中国 ガリウムの無許可輸出で日系2社に罰金125億円",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96409",
-     "pubDate": "Wed, 23 Dec 2026 18:29:11 +0900"
-    },
-    {
-     "title": "韓国政府 行政機関の地方移転で「中央銀行の移転」も発表",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96299",
-     "pubDate": "Wed, 23 Dec 2026 17:39:00 +0900"
-    },
-    {
-     "title": "【詳細】ロシア ウクライナに軍事侵攻（12月23日の動き）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74084",
-     "pubDate": "Wed, 23 Dec 2026 23:48:20 +0900"
-    },
-    {
-     "title": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95614",
-     "pubDate": "Wed, 23 Dec 2026 15:31:52 +0900"
-    },
-    {
-     "title": "中国核実験に強い懸念 日本政府 水面下でアメリカに伝達",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95600",
-     "pubDate": "Wed, 23 Dec 2026 12:16:00 +0900"
-    },
-    {
-     "title": "北朝鮮 安保3文書「日本は『自衛』超え戦争国家に変身」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96149",
-     "pubDate": "Wed, 23 Dec 2026 12:16:00 +0900"
-    },
-    {
-     "title": "俳優で監督のクリント・イーストウッドさん死去 96歳",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261223de96070",
-     "pubDate": "Wed, 23 Dec 2026 21:54:24 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "臨時国会 政府提出法案が全て成立",
-     "link": "https://news.yahoo.co.jp/pickup/6607378?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 14:12:55 GMT"
+     "title": "栃木強殺 主導役に懸賞金800万円",
+     "link": "https://news.yahoo.co.jp/pickup/6607392?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 23:12:31 GMT"
     },
     {
-     "title": "京成事故 脱線はトンネルで発生か",
-     "link": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 14:36:57 GMT"
+     "title": "露軍への偽装勧誘 タイ人救出要請",
+     "link": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 22:59:49 GMT"
     },
     {
-     "title": "「訓練」目撃隊員 いじめと思った",
-     "link": "https://news.yahoo.co.jp/pickup/6607381?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 14:50:53 GMT"
+     "title": "京成事故 3・4両目を切断し撤去へ",
+     "link": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 23:43:34 GMT"
     },
     {
-     "title": "ジープ約2万台リコール 発火恐れ",
-     "link": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 08:22:52 GMT"
+     "title": "トランプ氏 イーストウッド氏追悼",
+     "link": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 00:36:33 GMT"
     },
     {
-     "title": "福島廃炉 カギはAIロボットの開発",
-     "link": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 13:09:21 GMT"
+     "title": "ミヤマクワガタ352日生存 日本新",
+     "link": "https://news.yahoo.co.jp/pickup/6607396?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 23:35:13 GMT"
     },
     {
-     "title": "Apple天気予報は無許可か 気象庁",
-     "link": "https://news.yahoo.co.jp/pickup/6607379?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 14:17:38 GMT"
+     "title": "菅野智之が巨人に電撃復帰へ",
+     "link": "https://news.yahoo.co.jp/pickup/6607406?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 00:48:41 GMT"
     },
     {
-     "title": "KFC 最大1745万人分の情報流出か",
-     "link": "https://news.yahoo.co.jp/pickup/6607376?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 14:00:13 GMT"
+     "title": "ミセス若井「ハットリくん」主演",
+     "link": "https://news.yahoo.co.jp/pickup/6607400?source=rss",
+     "pubDate": "Thu, 24 Dec 2026 00:04:21 GMT"
     },
     {
-     "title": "フィギュア・ザギトワが競技引退",
-     "link": "https://news.yahoo.co.jp/pickup/6607373?source=rss",
-     "pubDate": "Wed, 23 Dec 2026 13:15:34 GMT"
+     "title": "上地&板尾「相棒」SPゲスト出演",
+     "link": "https://news.yahoo.co.jp/pickup/6607395?source=rss",
+     "pubDate": "Wed, 23 Dec 2026 23:30:08 GMT"
     }
    ]
   }
