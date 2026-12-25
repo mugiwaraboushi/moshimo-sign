@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T14:21:51.883Z",
+ "updatedAt": "2026-12-25T19:57:36.655Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -7,11 +7,6 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
-    {
-     "title": "後発地震注意情報呼びかけ終了 日頃からの備えは継続を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97897",
-     "pubDate": "Fri, 25 Dec 2026 22:38:15 +0900"
-    },
     {
      "title": "【大雪のおそれ】北～西日本の日本海側中心 すでに交通影響も",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97329",
@@ -23,9 +18,14 @@
      "pubDate": "Fri, 25 Dec 2026 21:11:09 +0900"
     },
     {
+     "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+     "pubDate": "Sat, 26 Dec 2026 01:10:03 +0900"
+    },
+    {
      "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
-     "pubDate": "Fri, 25 Dec 2026 20:18:26 +0900"
+     "pubDate": "Fri, 25 Dec 2026 20:18:00 +0900"
     },
     {
      "title": "陸自隊員死亡事件 「私的訓練」後に貸し会議室を予約か",
@@ -33,14 +33,14 @@
      "pubDate": "Fri, 25 Dec 2026 19:03:26 +0900"
     },
     {
-     "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-     "pubDate": "Fri, 25 Dec 2026 19:10:32 +0900"
+     "title": "小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97397",
+     "pubDate": "Fri, 25 Dec 2026 22:54:02 +0900"
     },
     {
-     "title": "同一人物名義の運転免許証など提示 関連を捜査 名古屋",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97889",
-     "pubDate": "Fri, 25 Dec 2026 23:08:36 +0900"
+     "title": "中道改革連合 来年の政党交付金受け取らず 党は解散へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97913",
+     "pubDate": "Sat, 26 Dec 2026 00:58:30 +0900"
     }
    ]
   },
@@ -49,6 +49,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97895",
+     "pubDate": "Fri, 25 Dec 2026 23:25:29 +0900"
+    },
     {
      "title": "同一人物名義の運転免許証など提示 関連を捜査 名古屋",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97889",
@@ -118,11 +123,6 @@
      "title": "「ヤマトリノ」被告 コカイン使用の罪 初公判で「深く反省」",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97813",
      "pubDate": "Fri, 25 Dec 2026 19:16:34 +0900"
-    },
-    {
-     "title": "住友生命 不正アクセスで会員のポイントが不正交換 約9000人分",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97816",
-     "pubDate": "Fri, 25 Dec 2026 19:13:00 +0900"
     }
    ]
   },
@@ -214,6 +214,26 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "キーウでクリスマスのパレード「平穏な時間を最大限楽しむ」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97937",
+     "pubDate": "Sat, 26 Dec 2026 02:15:25 +0900"
+    },
+    {
+     "title": "ローマ教皇 ウクライナ民間人の犠牲増加など懸念 平和実現訴え",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97932",
+     "pubDate": "Sat, 26 Dec 2026 02:07:59 +0900"
+    },
+    {
+     "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+     "pubDate": "Sat, 26 Dec 2026 01:10:03 +0900"
+    },
+    {
+     "title": "茂木外相 韓国外相と電話会談“首脳会談で具体的成果を”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97916",
+     "pubDate": "Sat, 26 Dec 2026 00:57:07 +0900"
+    },
+    {
      "title": "外国人が日本語など学ぶプログラム創設へ有識者会議が報告書",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97576",
      "pubDate": "Fri, 25 Dec 2026 19:55:10 +0900"
@@ -267,26 +287,6 @@
      "title": "アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97284",
      "pubDate": "Fri, 25 Dec 2026 09:07:00 +0900"
-    },
-    {
-     "title": "オランダの裁判所 メタに「スマートグラス」販売禁止の判断",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97270",
-     "pubDate": "Fri, 25 Dec 2026 07:20:24 +0900"
-    },
-    {
-     "title": "「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97250",
-     "pubDate": "Fri, 25 Dec 2026 06:08:00 +0900"
-    },
-    {
-     "title": "ネパール土石流 541人の不明者を死亡認定 死者4400人を超える",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97215",
-     "pubDate": "Thu, 24 Dec 2026 23:50:00 +0900"
-    },
-    {
-     "title": "パキスタン 住民の葬儀中に爆発 27人死亡 自爆テロか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97211",
-     "pubDate": "Thu, 24 Dec 2026 22:57:00 +0900"
     }
    ]
   },
@@ -299,6 +299,11 @@
      "title": "後発地震注意情報 呼びかけ終了",
      "link": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
      "pubDate": "Fri, 25 Dec 2026 13:40:19 GMT"
+    },
+    {
+     "title": "26～27日 日本海側で警報級大雪か",
+     "link": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
+     "pubDate": "Fri, 25 Dec 2026 14:31:02 GMT"
     },
     {
      "title": "Xマス停戦 露とウ互いに違反主張",
@@ -321,19 +326,14 @@
      "pubDate": "Fri, 25 Dec 2026 12:14:50 GMT"
     },
     {
-     "title": "花園 シード校のV確率は100%?",
-     "link": "https://news.yahoo.co.jp/pickup/6607588?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 13:19:27 GMT"
+     "title": "永山絢斗 兄瑛太の代役で俳優復帰",
+     "link": "https://news.yahoo.co.jp/pickup/6607621?source=rss",
+     "pubDate": "Fri, 25 Dec 2026 14:52:18 GMT"
     },
     {
      "title": "タモリ後任は草薙和輝アナ Mステ",
      "link": "https://news.yahoo.co.jp/pickup/6607618?source=rss",
      "pubDate": "Fri, 25 Dec 2026 14:05:47 GMT"
-    },
-    {
-     "title": "永山瑛太が舞台降板 代役に弟絢斗",
-     "link": "https://news.yahoo.co.jp/pickup/6607611?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 12:44:46 GMT"
     }
    ]
   }
