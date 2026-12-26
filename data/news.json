@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:40:33.401Z",
+ "updatedAt": "2026-12-26T16:41:35.419Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "日本海側で大雪27日にかけ積雪さらに増えるか 交通影響警戒",
+     "title": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
-     "pubDate": "Sat, 26 Dec 2026 19:09:00 +0900"
+     "pubDate": "Sun, 27 Dec 2026 00:26:43 +0900"
     },
     {
-     "title": "新潟 湯沢町 側溝で男児見つかり重体 雪遊びで不明の園児か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
-     "pubDate": "Sat, 26 Dec 2026 19:21:00 +0900"
-    },
-    {
-     "title": "【雪 交通影響】空の便117便欠航 圏央道一部通行止め",
+     "title": "【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98176",
-     "pubDate": "Sat, 26 Dec 2026 17:22:00 +0900"
+     "pubDate": "Sat, 26 Dec 2026 23:22:00 +0900"
     },
     {
-     "title": "脱線事故の京成電鉄押上線 3日ぶり 全線運転再開",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98011",
-     "pubDate": "Sat, 26 Dec 2026 15:29:00 +0900"
+     "title": "新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
+     "pubDate": "Sat, 26 Dec 2026 21:06:00 +0900"
     },
     {
-     "title": "帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97894",
-     "pubDate": "Sat, 26 Dec 2026 16:37:00 +0900"
+     "title": "大雪 専門家「厚さ数センチの圧雪路面でスタックのおそれ」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
+     "pubDate": "Sat, 26 Dec 2026 23:48:29 +0900"
     },
     {
-     "title": "能登半島地震 被災した介護施設の死亡率 地震直後2倍に",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
-     "pubDate": "Sat, 26 Dec 2026 18:10:41 +0900"
+     "title": "【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98285",
+     "pubDate": "Sat, 26 Dec 2026 22:40:47 +0900"
     },
     {
-     "title": "シベリア抑留最後の引き揚げから70年 体験者や遺族がイベント",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98196",
-     "pubDate": "Sat, 26 Dec 2026 17:58:00 +0900"
+     "title": "フィギュア全日本選手権 中井亜美が初優勝 女子シングル",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98272",
+     "pubDate": "Sat, 26 Dec 2026 22:04:00 +0900"
+    },
+    {
+     "title": "レスリング全日本選手権 清岡もえが女子53キロ級で3連覇",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98281",
+     "pubDate": "Sat, 26 Dec 2026 23:40:01 +0900"
     }
    ]
   },
@@ -50,14 +50,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
-     "title": "新潟 湯沢町 側溝で男児見つかり重体 雪遊びで不明の園児か",
+     "title": "大雪 専門家「厚さ数センチの圧雪路面でスタックのおそれ」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
+     "pubDate": "Sat, 26 Dec 2026 23:48:29 +0900"
+    },
+    {
+     "title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98310",
+     "pubDate": "Sat, 26 Dec 2026 23:59:16 +0900"
+    },
+    {
+     "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
+     "pubDate": "Sat, 26 Dec 2026 20:41:45 +0900"
+    },
+    {
+     "title": "新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
-     "pubDate": "Sat, 26 Dec 2026 19:21:00 +0900"
+     "pubDate": "Sat, 26 Dec 2026 21:06:00 +0900"
     },
     {
      "title": "能登半島地震 被災した介護施設の死亡率 地震直後2倍に",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
-     "pubDate": "Sat, 26 Dec 2026 18:10:41 +0900"
+     "pubDate": "Sat, 26 Dec 2026 18:10:00 +0900"
     },
     {
      "title": "シベリア抑留最後の引き揚げから70年 体験者や遺族がイベント",
@@ -92,7 +107,7 @@
     {
      "title": "【動画】Pickup NEWS（12月26日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97603",
-     "pubDate": "Sat, 26 Dec 2026 13:45:56 +0900"
+     "pubDate": "Sat, 26 Dec 2026 20:52:11 +0900"
     },
     {
      "title": "帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク",
@@ -108,21 +123,6 @@
      "title": "港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97895",
      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0900"
-    },
-    {
-     "title": "同一人物名義の運転免許証など提示 関連を捜査 名古屋",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97889",
-     "pubDate": "Fri, 25 Dec 2026 23:08:36 +0900"
-    },
-    {
-     "title": "兵庫 姫路 学生向け就活イベントでサクラ 委託先が手配か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97886",
-     "pubDate": "Fri, 25 Dec 2026 23:06:26 +0900"
-    },
-    {
-     "title": "百条委員会 原口議員 金銭授受否定も“記憶にない”繰り返す",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97893",
-     "pubDate": "Fri, 25 Dec 2026 22:52:47 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "日本海側中心に大雪 交通情報など",
-     "link": "https://news.yahoo.co.jp/pickup/6607694?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 09:05:34 GMT"
+     "title": "日本海側中心に大雪 情報まとめ",
+     "link": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 13:57:46 GMT"
     },
     {
-     "title": "滞留対策 新千歳で到着便一部制限",
-     "link": "https://news.yahoo.co.jp/pickup/6607700?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 09:59:56 GMT"
+     "title": "自民道県連 パーティー開催大幅増",
+     "link": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 14:22:23 GMT"
     },
     {
-     "title": "イラン国会議長 中国との結束強調",
-     "link": "https://news.yahoo.co.jp/pickup/6607687?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 08:32:07 GMT"
+     "title": "雪遊び中に不明の3歳 死亡確認",
+     "link": "https://news.yahoo.co.jp/pickup/6607720?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 12:32:29 GMT"
     },
     {
-     "title": "男児が側溝で見つかる 意識不明",
-     "link": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 09:11:54 GMT"
+     "title": "観光公害で苦情 市が駐車場閉鎖",
+     "link": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 14:07:40 GMT"
     },
     {
-     "title": "校長らが4600万円穴埋め 疑問の声",
-     "link": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 07:28:46 GMT"
+     "title": "中古家電 外国人バイヤーが熱視線",
+     "link": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 14:38:49 GMT"
     },
     {
-     "title": "冬休み「ドパガキ」化に注意",
-     "link": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 06:15:45 GMT"
+     "title": "スクイーズ人気 なぜ大人も夢中",
+     "link": "https://news.yahoo.co.jp/pickup/6607698?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 09:38:41 GMT"
     },
     {
-     "title": "12/31夜 ドラえもんSPなぜ消えた",
-     "link": "https://news.yahoo.co.jp/pickup/6607703?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 10:26:16 GMT"
+     "title": "上福ゆき プロレス引退試合で搬送",
+     "link": "https://news.yahoo.co.jp/pickup/6607725?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 13:20:13 GMT"
     },
     {
-     "title": "KIRINJI なぜ韓国の若者らが支持",
-     "link": "https://news.yahoo.co.jp/pickup/6607699?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 09:44:45 GMT"
+     "title": "武豊 レースで声上げ注意を促す",
+     "link": "https://news.yahoo.co.jp/pickup/6607723?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 13:12:39 GMT"
     }
    ]
   }
