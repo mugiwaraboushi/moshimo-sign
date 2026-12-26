@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T23:39:00.641Z",
+ "updatedAt": "2026-12-26T03:31:09.391Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "あすにかけて日本海側中心に大雪のおそれ 交通への影響警戒を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
-     "pubDate": "Sat, 26 Dec 2026 06:31:01 +0900"
+     "title": "京成電鉄押上線 一部区間で運転再開 脱線場所の復旧続く",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98011",
+     "pubDate": "Sat, 26 Dec 2026 11:50:47 +0900"
     },
     {
-     "title": "きょうから年末年始の帰省ラッシュ 混雑の見通しは",
+     "title": "帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97894",
-     "pubDate": "Sat, 26 Dec 2026 05:08:00 +0900"
+     "pubDate": "Sat, 26 Dec 2026 11:36:25 +0900"
     },
     {
-     "title": "【動画】この週末の天気は 気象予報士が解説",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97940",
-     "pubDate": "Sat, 26 Dec 2026 07:24:47 +0900"
+     "title": "北海道～中国地方 日本海側で雪強まる 立往生など交通影響警戒",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
+     "pubDate": "Sat, 26 Dec 2026 12:05:00 +0900"
+    },
+    {
+     "title": "名古屋 同じ依頼人翌日にも取り引き指定３日連続で強盗計画か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98042",
+     "pubDate": "Sat, 26 Dec 2026 12:10:00 +0900"
+    },
+    {
+     "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
+     "pubDate": "Sat, 26 Dec 2026 11:47:00 +0900"
+    },
+    {
+     "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
+     "pubDate": "Sat, 26 Dec 2026 06:36:15 +0900"
     },
     {
      "title": "防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97912",
-     "pubDate": "Sat, 26 Dec 2026 05:02:56 +0900"
-    },
-    {
-     "title": "小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97397",
-     "pubDate": "Fri, 25 Dec 2026 22:54:02 +0900"
-    },
-    {
-     "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
-     "pubDate": "Sat, 26 Dec 2026 05:07:18 +0900"
-    },
-    {
-     "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
-     "pubDate": "Fri, 25 Dec 2026 20:18:00 +0900"
+     "pubDate": "Sat, 26 Dec 2026 05:02:00 +0900"
     }
    ]
   },
@@ -50,19 +50,34 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "名古屋 同じ依頼人翌日にも取り引き指定３日連続で強盗計画か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98042",
+     "pubDate": "Sat, 26 Dec 2026 12:10:00 +0900"
+    },
+    {
+     "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
+     "pubDate": "Sat, 26 Dec 2026 11:47:00 +0900"
+    },
+    {
+     "title": "京成電鉄押上線 一部区間で運転再開 脱線場所の復旧続く",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98011",
+     "pubDate": "Sat, 26 Dec 2026 11:50:47 +0900"
+    },
+    {
      "title": "【動画】Pickup NEWS（12月26日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97603",
      "pubDate": "Sat, 26 Dec 2026 06:46:10 +0900"
     },
     {
-     "title": "きょうから年末年始の帰省ラッシュ 混雑の見通しは",
+     "title": "帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97894",
-     "pubDate": "Sat, 26 Dec 2026 05:08:00 +0900"
+     "pubDate": "Sat, 26 Dec 2026 11:36:25 +0900"
     },
     {
      "title": "防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97912",
-     "pubDate": "Sat, 26 Dec 2026 05:02:56 +0900"
+     "pubDate": "Sat, 26 Dec 2026 05:02:00 +0900"
     },
     {
      "title": "港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず",
@@ -108,21 +123,6 @@
      "title": "訓練で部下の頭蹴りけがさせた消防士長を懲戒免職 東京消防庁",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97840",
      "pubDate": "Fri, 25 Dec 2026 20:31:36 +0900"
-    },
-    {
-     "title": "東京ガスグループ会社 約65万件の個人情報漏えいの可能性",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97845",
-     "pubDate": "Fri, 25 Dec 2026 20:02:00 +0900"
-    },
-    {
-     "title": "全国の財務局利用ネットワークに不正アクセス 被害なし 財務省",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97827",
-     "pubDate": "Fri, 25 Dec 2026 19:38:29 +0900"
-    },
-    {
-     "title": "忘年会参加意向 20代が最多 “コロナ禍の学生生活など影響か”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97721",
-     "pubDate": "Fri, 25 Dec 2026 19:36:23 +0900"
     }
    ]
   },
@@ -214,6 +214,16 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
+     "pubDate": "Sat, 26 Dec 2026 11:47:00 +0900"
+    },
+    {
+     "title": "クリスマスの一時停戦終了 キーウに再び弾道ミサイル攻撃",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
+     "pubDate": "Sat, 26 Dec 2026 11:10:19 +0900"
+    },
+    {
      "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
      "pubDate": "Sat, 26 Dec 2026 06:36:15 +0900"
@@ -277,16 +287,6 @@
      "title": "“キリスト生誕地”でクリスマスのミサ ガザ地区の平和願う",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97313",
      "pubDate": "Fri, 25 Dec 2026 11:28:44 +0900"
-    },
-    {
-     "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
-     "pubDate": "Fri, 25 Dec 2026 23:17:24 +0900"
-    },
-    {
-     "title": "米国防総省が新サイバー戦略 対中抑止や民間企業活用を重視",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97266",
-     "pubDate": "Fri, 25 Dec 2026 10:42:31 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "日本海側は広く雪 交通障害に警戒",
-     "link": "https://news.yahoo.co.jp/pickup/6607628?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 22:43:24 GMT"
+     "title": "日本海側中心に平地でも大雪 警戒",
+     "link": "https://news.yahoo.co.jp/pickup/6607655?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 02:59:13 GMT"
     },
     {
-     "title": "通常国会 1月21日召集で調整",
-     "link": "https://news.yahoo.co.jp/pickup/6607626?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 22:44:02 GMT"
+     "title": "一時停戦終了直後に爆発音 キーウ",
+     "link": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 01:55:44 GMT"
     },
     {
-     "title": "収賄罪 福島医大元教授を在宅起訴",
-     "link": "https://news.yahoo.co.jp/pickup/6607625?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 23:05:30 GMT"
+     "title": "マイナ漏えいか 利用者「怖い」",
+     "link": "https://news.yahoo.co.jp/pickup/6607641?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 00:39:43 GMT"
     },
     {
-     "title": "クマが「群れ」で出没か 山口",
-     "link": "https://news.yahoo.co.jp/pickup/6607630?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 23:06:00 GMT"
+     "title": "鬼滅コラボ 丸亀従業員が不正行為",
+     "link": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 03:01:01 GMT"
     },
     {
-     "title": "「ムシャクシャして」寄付 動機は",
-     "link": "https://news.yahoo.co.jp/pickup/6607609?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 12:14:50 GMT"
+     "title": "餅が喉に詰まったら やるべきこと",
+     "link": "https://news.yahoo.co.jp/pickup/6607654?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 02:46:39 GMT"
     },
     {
-     "title": "中井亜美SP首位 練習不調も一変",
-     "link": "https://news.yahoo.co.jp/pickup/6607629?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 22:48:05 GMT"
+     "title": "フリーメイソンが情報公開? 実態",
+     "link": "https://news.yahoo.co.jp/pickup/6607650?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 02:08:17 GMT"
     },
     {
-     "title": "タモリ Mステ出演者囲まれ大団円",
-     "link": "https://news.yahoo.co.jp/pickup/6607627?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 22:44:00 GMT"
+     "title": "Mステ電撃卒業 いいともとリンク",
+     "link": "https://news.yahoo.co.jp/pickup/6607653?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 02:40:50 GMT"
     },
     {
-     "title": "タモリ卒業 B'z松本テーマ曲演奏",
-     "link": "https://news.yahoo.co.jp/pickup/6607632?source=rss",
-     "pubDate": "Fri, 25 Dec 2026 23:16:28 GMT"
+     "title": "顔にピアス20個 スタイル貫くワケ",
+     "link": "https://news.yahoo.co.jp/pickup/6607651?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 02:27:05 GMT"
     }
    ]
   }
