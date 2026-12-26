@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:41:35.419Z",
+ "updatedAt": "2026-12-26T20:31:51.585Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,9 +8,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
-     "pubDate": "Sun, 27 Dec 2026 00:26:43 +0900"
+     "title": "【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98358",
+     "pubDate": "Sun, 27 Dec 2026 05:29:52 +0900"
+    },
+    {
+     "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
+     "pubDate": "Sun, 27 Dec 2026 05:00:26 +0900"
+    },
+    {
+     "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
+     "pubDate": "Sun, 27 Dec 2026 05:22:20 +0900"
+    },
+    {
+     "title": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
+     "pubDate": "Sun, 27 Dec 2026 04:26:36 +0900"
+    },
+    {
+     "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+     "pubDate": "Sun, 27 Dec 2026 05:14:25 +0900"
     },
     {
      "title": "【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ",
@@ -18,29 +38,9 @@
      "pubDate": "Sat, 26 Dec 2026 23:22:00 +0900"
     },
     {
-     "title": "新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
-     "pubDate": "Sat, 26 Dec 2026 21:06:00 +0900"
-    },
-    {
-     "title": "大雪 専門家「厚さ数センチの圧雪路面でスタックのおそれ」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
-     "pubDate": "Sat, 26 Dec 2026 23:48:29 +0900"
-    },
-    {
-     "title": "【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98285",
-     "pubDate": "Sat, 26 Dec 2026 22:40:47 +0900"
-    },
-    {
-     "title": "フィギュア全日本選手権 中井亜美が初優勝 女子シングル",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98272",
-     "pubDate": "Sat, 26 Dec 2026 22:04:00 +0900"
-    },
-    {
-     "title": "レスリング全日本選手権 清岡もえが女子53キロ級で3連覇",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98281",
-     "pubDate": "Sat, 26 Dec 2026 23:40:01 +0900"
+     "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
+     "pubDate": "Sun, 27 Dec 2026 05:09:38 +0900"
     }
    ]
   },
@@ -50,9 +50,24 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
-     "title": "大雪 専門家「厚さ数センチの圧雪路面でスタックのおそれ」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
-     "pubDate": "Sat, 26 Dec 2026 23:48:29 +0900"
+     "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
+     "pubDate": "Sun, 27 Dec 2026 05:22:20 +0900"
+    },
+    {
+     "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
+     "pubDate": "Sun, 27 Dec 2026 05:00:26 +0900"
+    },
+    {
+     "title": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
+     "pubDate": "Sun, 27 Dec 2026 04:26:36 +0900"
+    },
+    {
+     "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+     "pubDate": "Sun, 27 Dec 2026 05:14:25 +0900"
     },
     {
      "title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
@@ -108,21 +123,6 @@
      "title": "【動画】Pickup NEWS（12月26日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97603",
      "pubDate": "Sat, 26 Dec 2026 20:52:11 +0900"
-    },
-    {
-     "title": "帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97894",
-     "pubDate": "Sat, 26 Dec 2026 16:37:00 +0900"
-    },
-    {
-     "title": "防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97912",
-     "pubDate": "Sat, 26 Dec 2026 05:02:00 +0900"
-    },
-    {
-     "title": "港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97895",
-     "pubDate": "Fri, 25 Dec 2026 23:25:29 +0900"
     }
    ]
   },
@@ -214,6 +214,11 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
+     "pubDate": "Sun, 27 Dec 2026 05:09:38 +0900"
+    },
+    {
      "title": "インド洋大津波22年 最大の被災地で祈り",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98140",
      "pubDate": "Sat, 26 Dec 2026 16:29:31 +0900"
@@ -282,11 +287,6 @@
      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月25日の動き）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261111de74086",
      "pubDate": "Fri, 25 Dec 2026 14:26:00 +0900"
-    },
-    {
-     "title": "イラク首相が来月訪日 9年ぶりの首脳会談へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97438",
-     "pubDate": "Fri, 25 Dec 2026 12:45:47 +0900"
     }
    ]
   },
