@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T06:07:46.274Z",
+ "updatedAt": "2026-12-27T13:43:22.491Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "【大雪情報】東～西日本の日本海側 交通影響に引き続き警戒を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98358",
-     "pubDate": "Sun, 27 Dec 2026 14:32:50 +0900"
+     "title": "【地震速報】熊本県で震度3 津波の心配なし",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98675",
+     "pubDate": "Sun, 27 Dec 2026 22:28:31 +0900"
     },
     {
-     "title": "【大雪】交通影響 北海道や関西の鉄道 運休や遅れ続く",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98377",
-     "pubDate": "Sun, 27 Dec 2026 11:42:51 +0900"
+     "title": "宮崎県知事選 東国原英夫氏が当選確実 16年ぶり復帰へ【速報】",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
+     "pubDate": "Sun, 27 Dec 2026 21:33:01 +0900"
     },
     {
-     "title": "路線バスがマンションに突っ込む 15人けが 全員意識あり 神戸",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98440",
-     "pubDate": "Sun, 27 Dec 2026 12:32:00 +0900"
+     "title": "【速報】宮崎県知事選挙 出口調査の結果は",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
+     "pubDate": "Sun, 27 Dec 2026 20:46:45 +0900"
     },
     {
-     "title": "北海道で火事 5人と連絡取れず 現場で2人遺体見つかる 岩内町",
+     "title": "フィギュア全日本 ペア 長岡柚奈・森口澄士組が優勝",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98575",
+     "pubDate": "Sun, 27 Dec 2026 19:40:55 +0900"
+    },
+    {
+     "title": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98616",
+     "pubDate": "Sun, 27 Dec 2026 18:43:00 +0900"
+    },
+    {
+     "title": "北海道で火事 家族5人と連絡取れず 焼け跡から4人遺体 岩内町",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
-     "pubDate": "Sun, 27 Dec 2026 12:08:58 +0900"
+     "pubDate": "Sun, 27 Dec 2026 21:00:26 +0900"
     },
     {
-     "title": "福島 いわき 住宅で火事 2人死亡 居住の70代兄弟と連絡取れず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
-     "pubDate": "Sun, 27 Dec 2026 12:40:18 +0900"
-    },
-    {
-     "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
-     "pubDate": "Sun, 27 Dec 2026 08:13:00 +0900"
-    },
-    {
-     "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
-     "pubDate": "Sun, 27 Dec 2026 05:22:00 +0900"
+     "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
+     "pubDate": "Sun, 27 Dec 2026 20:59:57 +0900"
     }
    ]
   },
@@ -50,14 +50,49 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
-     "title": "路線バスがマンションに突っ込む 15人けが 全員意識あり 神戸",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98440",
-     "pubDate": "Sun, 27 Dec 2026 12:32:00 +0900"
+     "title": "私がオーバードーズする理由【20歳】ミサキさんの場合",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98000",
+     "pubDate": "Sun, 27 Dec 2026 21:10:03 +0900"
     },
     {
-     "title": "北海道で火事 5人と連絡取れず 現場で2人遺体見つかる 岩内町",
+     "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
+     "pubDate": "Sun, 27 Dec 2026 20:59:57 +0900"
+    },
+    {
+     "title": "文化財280件救出も返却は18件 保管が課題 能登半島地震3年",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98483",
+     "pubDate": "Sun, 27 Dec 2026 19:58:21 +0900"
+    },
+    {
+     "title": "シカが橋の柵に挟まりレスキュー隊が救助 けが人なし 静岡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98588",
+     "pubDate": "Sun, 27 Dec 2026 17:46:00 +0900"
+    },
+    {
+     "title": "能登半島地震3年 深刻な介護の人手不足 石川 奥能登地域",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98478",
+     "pubDate": "Sun, 27 Dec 2026 16:59:36 +0900"
+    },
+    {
+     "title": "【各地の表情】2026年も残りわずか 新年の準備 年末恒例の催し",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98537",
+     "pubDate": "Sun, 27 Dec 2026 18:26:31 +0900"
+    },
+    {
+     "title": "大雨と地震で2年続けて被災 復興願い餅つき大会 熊本 八代",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98542",
+     "pubDate": "Sun, 27 Dec 2026 15:15:00 +0900"
+    },
+    {
+     "title": "路線バスがマンションに突っ込む 15人けが 全員意識あり 神戸",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98440",
+     "pubDate": "Sun, 27 Dec 2026 18:39:01 +0900"
+    },
+    {
+     "title": "北海道で火事 家族5人と連絡取れず 焼け跡から4人遺体 岩内町",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
-     "pubDate": "Sun, 27 Dec 2026 12:08:58 +0900"
+     "pubDate": "Sun, 27 Dec 2026 21:00:26 +0900"
     },
     {
      "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
@@ -72,7 +107,7 @@
     {
      "title": "【動画】Pickup NEWS（12月27日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98270",
-     "pubDate": "Sun, 27 Dec 2026 13:52:41 +0900"
+     "pubDate": "Sun, 27 Dec 2026 19:39:46 +0900"
     },
     {
      "title": "JR横須賀線 運転再開 大船～逗子",
@@ -87,42 +122,7 @@
     {
      "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
-     "pubDate": "Sun, 27 Dec 2026 05:00:00 +0900"
-    },
-    {
-     "title": "福島 いわき 住宅で火事 2人死亡 居住の70代兄弟と連絡取れず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
-     "pubDate": "Sun, 27 Dec 2026 12:40:18 +0900"
-    },
-    {
-     "title": "【大雪影響】欠航が相次いだ新千歳空港 一夜明けても混雑続く",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
-     "pubDate": "Sun, 27 Dec 2026 11:59:43 +0900"
-    },
-    {
-     "title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98310",
-     "pubDate": "Sat, 26 Dec 2026 23:59:16 +0900"
-    },
-    {
-     "title": "旅行会社に予約システム提供の会社 個人情報約235万件漏えいか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
-     "pubDate": "Sat, 26 Dec 2026 20:41:45 +0900"
-    },
-    {
-     "title": "新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
-     "pubDate": "Sat, 26 Dec 2026 21:06:00 +0900"
-    },
-    {
-     "title": "能登半島地震 被災した介護施設の死亡率 地震直後2倍に",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
-     "pubDate": "Sat, 26 Dec 2026 18:10:00 +0900"
-    },
-    {
-     "title": "シベリア抑留最後の引き揚げから70年 体験者や遺族がイベント",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98196",
-     "pubDate": "Sat, 26 Dec 2026 17:58:00 +0900"
+     "pubDate": "Sun, 27 Dec 2026 18:01:17 +0900"
     }
    ]
   },
@@ -131,6 +131,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
+     "pubDate": "Sun, 27 Dec 2026 20:59:57 +0900"
+    },
     {
      "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
@@ -200,11 +205,6 @@
      "title": "NHK「日本賞映像祭」システムに不正アクセス 個人情報漏えい",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97199",
      "pubDate": "Thu, 24 Dec 2026 21:31:00 +0900"
-    },
-    {
-     "title": "2026年最も聴かれた楽曲は米津玄師さんの「IRIS OUT」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de96581",
-     "pubDate": "Thu, 24 Dec 2026 05:27:28 +0900"
     }
    ]
   },
@@ -213,6 +213,26 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
+    {
+     "title": "フーシ派がサウジアラビア首都を攻撃 迎撃で外国籍女性2人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98665",
+     "pubDate": "Sun, 27 Dec 2026 22:09:35 +0900"
+    },
+    {
+     "title": "イスラエル軍 ヒズボラの軍事部門トップを殺害と発表",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98617",
+     "pubDate": "Sun, 27 Dec 2026 19:13:00 +0900"
+    },
+    {
+     "title": "ナイジェリア クリスマス食料配布に殺到し20人死亡 貧困深刻化",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98618",
+     "pubDate": "Sun, 27 Dec 2026 19:00:59 +0900"
+    },
+    {
+     "title": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98616",
+     "pubDate": "Sun, 27 Dec 2026 18:43:00 +0900"
+    },
     {
      "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
@@ -267,26 +287,6 @@
      "title": "外国人が日本語など学ぶプログラム創設へ有識者会議が報告書",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97576",
      "pubDate": "Fri, 25 Dec 2026 19:55:10 +0900"
-    },
-    {
-     "title": "北京 冬でも楽しみたい 中国伝統の「夏の音」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261218de93957",
-     "pubDate": "Fri, 25 Dec 2026 19:43:20 +0900"
-    },
-    {
-     "title": "【動画】トルコの郷土料理「ベイラン」 冬に大人気 その味は？",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261214de91184",
-     "pubDate": "Fri, 25 Dec 2026 18:13:54 +0900"
-    },
-    {
-     "title": "茂木外相 1月初旬に東南アジア3か国訪問を発表",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97573",
-     "pubDate": "Fri, 25 Dec 2026 16:28:00 +0900"
-    },
-    {
-     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月25日の動き）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74086",
-     "pubDate": "Fri, 25 Dec 2026 14:26:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "先進医薬品の国内開発製造 支援へ",
-     "link": "https://news.yahoo.co.jp/pickup/6607783?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 05:06:58 GMT"
+     "title": "北海道6棟火災 住民「ショック」",
+     "link": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 11:55:43 GMT"
     },
     {
-     "title": "特別防衛監察 協力ためらう自衛官",
-     "link": "https://news.yahoo.co.jp/pickup/6607754?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 00:20:24 GMT"
+     "title": "イスラエルでデモ 暴徒100人逮捕",
+     "link": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 11:37:32 GMT"
     },
     {
-     "title": "16歳で首損傷 後遺症続く41歳の今",
-     "link": "https://news.yahoo.co.jp/pickup/6607782?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 05:10:35 GMT"
+     "title": "ブドウ食べ尽くされ シカ被害深刻",
+     "link": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 12:59:51 GMT"
     },
     {
-     "title": "自ら舌を切る方法が拡散 リスクも",
-     "link": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 03:50:09 GMT"
+     "title": "東国原氏「感無量」知事返り咲き",
+     "link": "https://news.yahoo.co.jp/pickup/6607836?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 12:39:30 GMT"
     },
     {
-     "title": "ベランダない家 理由は「動線」",
-     "link": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 05:52:44 GMT"
+     "title": "銭湯の鏡に「彼女募集」広告話題",
+     "link": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:23:01 GMT"
     },
     {
-     "title": "「あけおめ退職」の連鎖 どう防ぐ",
-     "link": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 05:38:12 GMT"
+     "title": "浅田真央氏ら指導 タラソワ氏死去",
+     "link": "https://news.yahoo.co.jp/pickup/6607842?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:20:31 GMT"
     },
     {
-     "title": "舞台リアルワールド 全公演中止",
-     "link": "https://news.yahoo.co.jp/pickup/6607778?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 04:09:30 GMT"
+     "title": "M-1王者に花束を投げて渡す 物議",
+     "link": "https://news.yahoo.co.jp/pickup/6607826?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 11:16:14 GMT"
     },
     {
-     "title": "サンシャイン池崎結婚 芸人ら祝福",
-     "link": "https://news.yahoo.co.jp/pickup/6607780?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 04:31:09 GMT"
+     "title": "峯岸みなみ 第2子妊娠を発表",
+     "link": "https://news.yahoo.co.jp/pickup/6607830?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 11:39:34 GMT"
     }
    ]
   }
