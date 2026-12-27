@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:31:51.585Z",
+ "updatedAt": "2026-12-27T00:11:40.166Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -10,37 +10,37 @@
     {
      "title": "【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98358",
-     "pubDate": "Sun, 27 Dec 2026 05:29:52 +0900"
+     "pubDate": "Sun, 27 Dec 2026 06:03:00 +0900"
+    },
+    {
+     "title": "【交通影響】北海道や関西の鉄道 運休や遅れ続く",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98377",
+     "pubDate": "Sun, 27 Dec 2026 07:37:29 +0900"
     },
     {
      "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
-     "pubDate": "Sun, 27 Dec 2026 05:00:26 +0900"
+     "pubDate": "Sun, 27 Dec 2026 05:00:00 +0900"
+    },
+    {
+     "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
+     "pubDate": "Sun, 27 Dec 2026 08:37:00 +0900"
     },
     {
      "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
-     "pubDate": "Sun, 27 Dec 2026 05:22:20 +0900"
+     "pubDate": "Sun, 27 Dec 2026 05:22:00 +0900"
     },
     {
-     "title": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
-     "pubDate": "Sun, 27 Dec 2026 04:26:36 +0900"
+     "title": "福岡県議会 原口議員と松本議員への辞職勧告決議案提出へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98336",
+     "pubDate": "Sun, 27 Dec 2026 06:06:00 +0900"
     },
     {
-     "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
-     "pubDate": "Sun, 27 Dec 2026 05:14:25 +0900"
-    },
-    {
-     "title": "【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98176",
-     "pubDate": "Sat, 26 Dec 2026 23:22:00 +0900"
-    },
-    {
-     "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
-     "pubDate": "Sun, 27 Dec 2026 05:09:38 +0900"
+     "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
+     "pubDate": "Sun, 27 Dec 2026 08:13:00 +0900"
     }
    ]
   },
@@ -50,24 +50,44 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
+     "pubDate": "Sun, 27 Dec 2026 08:37:00 +0900"
+    },
+    {
+     "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
+     "pubDate": "Sun, 27 Dec 2026 08:13:00 +0900"
+    },
+    {
+     "title": "【動画】Pickup NEWS（12月27日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98270",
+     "pubDate": "Sun, 27 Dec 2026 07:13:20 +0900"
+    },
+    {
+     "title": "JR横須賀線 運転再開 大船～逗子",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98389",
+     "pubDate": "Sun, 27 Dec 2026 08:17:42 +0900"
+    },
+    {
      "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
-     "pubDate": "Sun, 27 Dec 2026 05:22:20 +0900"
+     "pubDate": "Sun, 27 Dec 2026 05:22:00 +0900"
     },
     {
      "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
-     "pubDate": "Sun, 27 Dec 2026 05:00:26 +0900"
+     "pubDate": "Sun, 27 Dec 2026 05:00:00 +0900"
     },
     {
      "title": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
-     "pubDate": "Sun, 27 Dec 2026 04:26:36 +0900"
+     "pubDate": "Sun, 27 Dec 2026 04:26:00 +0900"
     },
     {
      "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
-     "pubDate": "Sun, 27 Dec 2026 05:14:25 +0900"
+     "pubDate": "Sun, 27 Dec 2026 05:14:00 +0900"
     },
     {
      "title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
@@ -103,26 +123,6 @@
      "title": "幕別町で除雪車にはねられ83歳女性死亡 雪かき中か",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98062",
      "pubDate": "Sat, 26 Dec 2026 16:17:05 +0900"
-    },
-    {
-     "title": "名古屋 同じ依頼人翌日にも取り引き指定３日連続で強盗計画か",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98042",
-     "pubDate": "Sat, 26 Dec 2026 12:10:00 +0900"
-    },
-    {
-     "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
-     "pubDate": "Sat, 26 Dec 2026 16:20:00 +0900"
-    },
-    {
-     "title": "脱線事故の京成電鉄押上線 3日ぶり 全線運転再開",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98011",
-     "pubDate": "Sat, 26 Dec 2026 15:29:00 +0900"
-    },
-    {
-     "title": "【動画】Pickup NEWS（12月26日）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97603",
-     "pubDate": "Sat, 26 Dec 2026 20:52:11 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "日本海側中心に大雪 情報まとめ",
-     "link": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 13:57:46 GMT"
+     "title": "日本海側中心に雪 車立ち往生警戒",
+     "link": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 23:00:02 GMT"
     },
     {
-     "title": "自民道県連 パーティー開催大幅増",
-     "link": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 14:22:23 GMT"
+     "title": "出生率の目標値 13県が取り下げ",
+     "link": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 22:37:19 GMT"
     },
     {
-     "title": "雪遊び中に不明の3歳 死亡確認",
-     "link": "https://news.yahoo.co.jp/pickup/6607720?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 12:32:29 GMT"
+     "title": "新聞店で火事 逃げ遅れ6人と通報",
+     "link": "https://news.yahoo.co.jp/pickup/6607750?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 23:36:41 GMT"
     },
     {
-     "title": "観光公害で苦情 市が駐車場閉鎖",
-     "link": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 14:07:40 GMT"
+     "title": "視察の宿泊先など 蔵内氏が選定か",
+     "link": "https://news.yahoo.co.jp/pickup/6607749?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 23:28:09 GMT"
     },
     {
-     "title": "中古家電 外国人バイヤーが熱視線",
-     "link": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 14:38:49 GMT"
+     "title": "3歳死亡 幼稚園の活動で雪遊び",
+     "link": "https://news.yahoo.co.jp/pickup/6607743?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 22:46:48 GMT"
     },
     {
-     "title": "スクイーズ人気 なぜ大人も夢中",
-     "link": "https://news.yahoo.co.jp/pickup/6607698?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 09:38:41 GMT"
+     "title": "元オリ阿部翔太が台湾球団へ 妻涙",
+     "link": "https://news.yahoo.co.jp/pickup/6607751?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 23:46:21 GMT"
     },
     {
-     "title": "上福ゆき プロレス引退試合で搬送",
-     "link": "https://news.yahoo.co.jp/pickup/6607725?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 13:20:13 GMT"
+     "title": "住吉りをん 氷上に銀メダル落ちる",
+     "link": "https://news.yahoo.co.jp/pickup/6607744?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 22:51:25 GMT"
     },
     {
-     "title": "武豊 レースで声上げ注意を促す",
-     "link": "https://news.yahoo.co.jp/pickup/6607723?source=rss",
-     "pubDate": "Sat, 26 Dec 2026 13:12:39 GMT"
+     "title": "紅白 なぜ新曲より過去曲を重視",
+     "link": "https://news.yahoo.co.jp/pickup/6607752?source=rss",
+     "pubDate": "Sat, 26 Dec 2026 23:56:51 GMT"
     }
    ]
   }
