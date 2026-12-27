@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:43:22.491Z",
+ "updatedAt": "2026-12-27T18:37:30.917Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,24 +8,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "【地震速報】熊本県で震度3 津波の心配なし",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98675",
-     "pubDate": "Sun, 27 Dec 2026 22:28:31 +0900"
-    },
-    {
-     "title": "宮崎県知事選 東国原英夫氏が当選確実 16年ぶり復帰へ【速報】",
+     "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
-     "pubDate": "Sun, 27 Dec 2026 21:33:01 +0900"
+     "pubDate": "Mon, 28 Dec 2026 01:01:45 +0900"
     },
     {
-     "title": "【速報】宮崎県知事選挙 出口調査の結果は",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
-     "pubDate": "Sun, 27 Dec 2026 20:46:45 +0900"
+     "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
+     "pubDate": "Mon, 28 Dec 2026 01:35:56 +0900"
     },
     {
-     "title": "フィギュア全日本 ペア 長岡柚奈・森口澄士組が優勝",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98575",
-     "pubDate": "Sun, 27 Dec 2026 19:40:55 +0900"
+     "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
+     "pubDate": "Mon, 28 Dec 2026 02:11:09 +0900"
+    },
+    {
+     "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+     "pubDate": "Mon, 28 Dec 2026 01:15:23 +0900"
+    },
+    {
+     "title": "フィギュア 世界選手権代表に中井亜美 島田麻央 住吉りをん",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98701",
+     "pubDate": "Mon, 28 Dec 2026 00:16:00 +0900"
     },
     {
      "title": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
@@ -36,11 +41,6 @@
      "title": "北海道で火事 家族5人と連絡取れず 焼け跡から4人遺体 岩内町",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
      "pubDate": "Sun, 27 Dec 2026 21:00:26 +0900"
-    },
-    {
-     "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
-     "pubDate": "Sun, 27 Dec 2026 20:59:57 +0900"
     }
    ]
   },
@@ -49,6 +49,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
+     "pubDate": "Mon, 28 Dec 2026 01:35:56 +0900"
+    },
     {
      "title": "私がオーバードーズする理由【20歳】ミサキさんの場合",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98000",
@@ -118,11 +123,6 @@
      "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
      "pubDate": "Sun, 27 Dec 2026 05:22:00 +0900"
-    },
-    {
-     "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
-     "pubDate": "Sun, 27 Dec 2026 18:01:17 +0900"
     }
    ]
   },
@@ -214,6 +214,16 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
+     "pubDate": "Mon, 28 Dec 2026 02:11:09 +0900"
+    },
+    {
+     "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+     "pubDate": "Mon, 28 Dec 2026 01:15:23 +0900"
+    },
+    {
      "title": "フーシ派がサウジアラビア首都を攻撃 迎撃で外国籍女性2人死亡",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98665",
      "pubDate": "Sun, 27 Dec 2026 22:09:35 +0900"
@@ -277,16 +287,6 @@
      "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
      "pubDate": "Sat, 26 Dec 2026 01:10:03 +0900"
-    },
-    {
-     "title": "茂木外相 韓国外相と電話会談“首脳会談で具体的成果を”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97916",
-     "pubDate": "Sat, 26 Dec 2026 00:57:07 +0900"
-    },
-    {
-     "title": "外国人が日本語など学ぶプログラム創設へ有識者会議が報告書",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97576",
-     "pubDate": "Fri, 25 Dec 2026 19:55:10 +0900"
     }
    ]
   },
@@ -301,24 +301,29 @@
      "pubDate": "Sun, 27 Dec 2026 11:55:43 GMT"
     },
     {
-     "title": "イスラエルでデモ 暴徒100人逮捕",
-     "link": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 11:37:32 GMT"
+     "title": "三井住友FG 印大手銀の買収検討",
+     "link": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:41:55 GMT"
     },
     {
-     "title": "ブドウ食べ尽くされ シカ被害深刻",
-     "link": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 12:59:51 GMT"
+     "title": "東国原氏勝利「どげんかせんと」",
+     "link": "https://news.yahoo.co.jp/pickup/6607846?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:43:11 GMT"
     },
     {
-     "title": "東国原氏「感無量」知事返り咲き",
-     "link": "https://news.yahoo.co.jp/pickup/6607836?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 12:39:30 GMT"
+     "title": "大法院長弾劾で中高生らデモ 韓国",
+     "link": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 12:49:19 GMT"
     },
     {
-     "title": "銭湯の鏡に「彼女募集」広告話題",
-     "link": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 13:23:01 GMT"
+     "title": "新潟で3歳死亡 緊急で保護者会",
+     "link": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 14:24:32 GMT"
+    },
+    {
+     "title": "スクイーズなど 今年の流行その後",
+     "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 13:55:08 GMT"
     },
     {
      "title": "浅田真央氏ら指導 タラソワ氏死去",
@@ -326,14 +331,9 @@
      "pubDate": "Sun, 27 Dec 2026 13:20:31 GMT"
     },
     {
-     "title": "M-1王者に花束を投げて渡す 物議",
-     "link": "https://news.yahoo.co.jp/pickup/6607826?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 11:16:14 GMT"
-    },
-    {
-     "title": "峯岸みなみ 第2子妊娠を発表",
-     "link": "https://news.yahoo.co.jp/pickup/6607830?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 11:39:34 GMT"
+     "title": "てつや 妻・峯岸みなみの妊娠報告",
+     "link": "https://news.yahoo.co.jp/pickup/6607852?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 14:33:52 GMT"
     }
    ]
   }
