@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:37:30.917Z",
+ "updatedAt": "2026-12-27T22:41:28.534Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,9 +8,19 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
+     "title": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98681",
+     "pubDate": "Mon, 28 Dec 2026 05:02:00 +0900"
+    },
+    {
+     "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
+     "pubDate": "Mon, 28 Dec 2026 05:05:00 +0900"
+    },
+    {
      "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
-     "pubDate": "Mon, 28 Dec 2026 01:01:45 +0900"
+     "pubDate": "Mon, 28 Dec 2026 01:01:00 +0900"
     },
     {
      "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
@@ -18,29 +28,19 @@
      "pubDate": "Mon, 28 Dec 2026 01:35:56 +0900"
     },
     {
-     "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
-     "pubDate": "Mon, 28 Dec 2026 02:11:09 +0900"
-    },
-    {
      "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
      "pubDate": "Mon, 28 Dec 2026 01:15:23 +0900"
     },
     {
-     "title": "フィギュア 世界選手権代表に中井亜美 島田麻央 住吉りをん",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98701",
-     "pubDate": "Mon, 28 Dec 2026 00:16:00 +0900"
+     "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+     "pubDate": "Mon, 28 Dec 2026 06:53:35 +0900"
     },
     {
-     "title": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98616",
-     "pubDate": "Sun, 27 Dec 2026 18:43:00 +0900"
-    },
-    {
-     "title": "北海道で火事 家族5人と連絡取れず 焼け跡から4人遺体 岩内町",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
-     "pubDate": "Sun, 27 Dec 2026 21:00:26 +0900"
+     "title": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98682",
+     "pubDate": "Mon, 28 Dec 2026 06:27:00 +0900"
     }
    ]
   },
@@ -49,6 +49,36 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+     "pubDate": "Mon, 28 Dec 2026 06:53:35 +0900"
+    },
+    {
+     "title": "【動画】Pickup NEWS（12月28日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98594",
+     "pubDate": "Mon, 28 Dec 2026 06:41:24 +0900"
+    },
+    {
+     "title": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98682",
+     "pubDate": "Mon, 28 Dec 2026 06:27:00 +0900"
+    },
+    {
+     "title": "家族5人不明の火事 4人が遺体で発見 捜索再開へ 北海道 岩内町",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98690",
+     "pubDate": "Mon, 28 Dec 2026 05:49:00 +0900"
+    },
+    {
+     "title": "再生プラスチック製造拠点の事業者に5年で1000億円支援 環境省",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98660",
+     "pubDate": "Mon, 28 Dec 2026 05:16:00 +0900"
+    },
+    {
+     "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
+     "pubDate": "Mon, 28 Dec 2026 05:05:00 +0900"
+    },
     {
      "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
@@ -93,36 +123,6 @@
      "title": "路線バスがマンションに突っ込む 15人けが 全員意識あり 神戸",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98440",
      "pubDate": "Sun, 27 Dec 2026 18:39:01 +0900"
-    },
-    {
-     "title": "北海道で火事 家族5人と連絡取れず 焼け跡から4人遺体 岩内町",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
-     "pubDate": "Sun, 27 Dec 2026 21:00:26 +0900"
-    },
-    {
-     "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
-     "pubDate": "Sun, 27 Dec 2026 08:37:00 +0900"
-    },
-    {
-     "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
-     "pubDate": "Sun, 27 Dec 2026 08:13:00 +0900"
-    },
-    {
-     "title": "【動画】Pickup NEWS（12月27日）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98270",
-     "pubDate": "Sun, 27 Dec 2026 19:39:46 +0900"
-    },
-    {
-     "title": "JR横須賀線 運転再開 大船～逗子",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98389",
-     "pubDate": "Sun, 27 Dec 2026 08:17:42 +0900"
-    },
-    {
-     "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
-     "pubDate": "Sun, 27 Dec 2026 05:22:00 +0900"
     }
    ]
   },
@@ -214,6 +214,11 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
+     "pubDate": "Mon, 28 Dec 2026 05:47:06 +0900"
+    },
+    {
      "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
      "pubDate": "Mon, 28 Dec 2026 02:11:09 +0900"
@@ -282,11 +287,6 @@
      "title": "ローマ教皇 ウクライナ民間人の犠牲増加など懸念 平和実現訴え",
      "link": "https://news.web.nhk/newsweb/na/nd-20261226de97932",
      "pubDate": "Sat, 26 Dec 2026 02:07:59 +0900"
-    },
-    {
-     "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
-     "pubDate": "Sat, 26 Dec 2026 01:10:03 +0900"
     }
    ]
   },
@@ -296,9 +296,9 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "北海道6棟火災 住民「ショック」",
-     "link": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 11:55:43 GMT"
+     "title": "積雪や凍結 30日にかけ道路影響大",
+     "link": "https://news.yahoo.co.jp/pickup/6607858?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 22:07:30 GMT"
     },
     {
      "title": "三井住友FG 印大手銀の買収検討",
@@ -311,24 +311,24 @@
      "pubDate": "Sun, 27 Dec 2026 13:43:11 GMT"
     },
     {
-     "title": "大法院長弾劾で中高生らデモ 韓国",
-     "link": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 12:49:19 GMT"
+     "title": "新潟で3歳死亡 説明会は紛糾5時間",
+     "link": "https://news.yahoo.co.jp/pickup/6607855?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 21:18:31 GMT"
     },
     {
-     "title": "新潟で3歳死亡 緊急で保護者会",
-     "link": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 14:24:32 GMT"
+     "title": "ため池で小1男子死亡 溺れたか",
+     "link": "https://news.yahoo.co.jp/pickup/6607857?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 21:42:13 GMT"
     },
     {
-     "title": "スクイーズなど 今年の流行その後",
-     "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 13:55:08 GMT"
+     "title": "中大左腕・伊藤匠海 僧侶の道へ",
+     "link": "https://news.yahoo.co.jp/pickup/6607856?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 21:32:09 GMT"
     },
     {
-     "title": "浅田真央氏ら指導 タラソワ氏死去",
-     "link": "https://news.yahoo.co.jp/pickup/6607842?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 13:20:31 GMT"
+     "title": "村上宗隆の弟慶太 社会人チームへ",
+     "link": "https://news.yahoo.co.jp/pickup/6607854?source=rss",
+     "pubDate": "Sun, 27 Dec 2026 21:08:35 GMT"
     },
     {
      "title": "てつや 妻・峯岸みなみの妊娠報告",
