@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:28:09.796Z",
+ "updatedAt": "2026-12-28T10:05:25.299Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行【山下法相会見】",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98730",
-     "pubDate": "Mon, 28 Dec 2026 10:59:38 +0900"
+     "title": "【速報中】アメリカ キューバ軍事施設など攻撃 情勢一気に緊迫",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
+     "pubDate": "Mon, 28 Dec 2026 19:00:48 +0900"
     },
     {
-     "title": "【速報中】関文科相が辞表提出“通常国会への影響考え”",
+     "title": "“キューバに約50人の日本人 被害報告なし”外務省",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98992",
+     "pubDate": "Mon, 28 Dec 2026 18:25:40 +0900"
+    },
+    {
+     "title": "キューバ攻撃 トランプ政権の狙いや今後の焦点【解説】",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98995",
+     "pubDate": "Mon, 28 Dec 2026 18:06:29 +0900"
+    },
+    {
+     "title": "アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
+     "pubDate": "Mon, 28 Dec 2026 18:10:44 +0900"
+    },
+    {
+     "title": "【随時更新】関文科相が辞表提出 後任に高階恵美子氏が就任",
      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
-     "pubDate": "Mon, 28 Dec 2026 11:24:00 +0900"
+     "pubDate": "Mon, 28 Dec 2026 18:38:58 +0900"
     },
     {
-     "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98767",
-     "pubDate": "Mon, 28 Dec 2026 11:10:41 +0900"
+     "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行 【詳しく】",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98730",
+     "pubDate": "Mon, 28 Dec 2026 18:26:30 +0900"
     },
     {
-     "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
-     "pubDate": "Mon, 28 Dec 2026 05:05:00 +0900"
-    },
-    {
-     "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
-     "pubDate": "Mon, 28 Dec 2026 01:01:00 +0900"
-    },
-    {
-     "title": "米半導体輸出規制強化法案 トランプ大統領の署名なしで成立へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98735",
-     "pubDate": "Mon, 28 Dec 2026 10:36:50 +0900"
-    },
-    {
-     "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
-     "pubDate": "Mon, 28 Dec 2026 01:15:23 +0900"
+     "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98879",
+     "pubDate": "Mon, 28 Dec 2026 17:28:19 +0900"
     }
    ]
   },
@@ -50,9 +50,49 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
-     "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行【山下法相会見】",
+     "title": "宮城山中女性2人遺体 会社員を高校生の遺体遺棄などの罪で起訴",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98999",
+     "pubDate": "Mon, 28 Dec 2026 17:56:00 +0900"
+    },
+    {
+     "title": "麻生コンクリート工業を「排除措置」福岡市 不正生コン問題で",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98967",
+     "pubDate": "Mon, 28 Dec 2026 17:40:00 +0900"
+    },
+    {
+     "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98879",
+     "pubDate": "Mon, 28 Dec 2026 17:28:19 +0900"
+    },
+    {
+     "title": "常陸宮さまが退院",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98912",
+     "pubDate": "Mon, 28 Dec 2026 15:42:00 +0900"
+    },
+    {
+     "title": "新潟 湯沢町 3歳男児死亡 宿舎に戻る200メートルの間に転落か",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98907",
+     "pubDate": "Mon, 28 Dec 2026 18:32:34 +0900"
+    },
+    {
+     "title": "熊本地震5か月 八代市の災害廃棄物受け入れ最終日 車が列",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98884",
+     "pubDate": "Mon, 28 Dec 2026 14:17:00 +0900"
+    },
+    {
+     "title": "“数千年～数万年の地形変化が短期間で発生” 能登半島地震3年",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98438",
+     "pubDate": "Mon, 28 Dec 2026 12:56:35 +0900"
+    },
+    {
+     "title": "イオンネットスーパー 不正アクセスで利用一時停止",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98850",
+     "pubDate": "Mon, 28 Dec 2026 14:55:04 +0900"
+    },
+    {
+     "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行 【詳しく】",
      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98730",
-     "pubDate": "Mon, 28 Dec 2026 10:59:38 +0900"
+     "pubDate": "Mon, 28 Dec 2026 18:26:30 +0900"
     },
     {
      "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
@@ -62,7 +102,7 @@
     {
      "title": "【動画】Pickup NEWS（12月28日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98594",
-     "pubDate": "Mon, 28 Dec 2026 09:56:46 +0900"
+     "pubDate": "Mon, 28 Dec 2026 13:41:15 +0900"
     },
     {
      "title": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
@@ -83,46 +123,6 @@
      "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
      "pubDate": "Mon, 28 Dec 2026 05:05:00 +0900"
-    },
-    {
-     "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
-     "pubDate": "Mon, 28 Dec 2026 01:35:56 +0900"
-    },
-    {
-     "title": "私がオーバードーズする理由【20歳】ミサキさんの場合",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98000",
-     "pubDate": "Sun, 27 Dec 2026 21:10:03 +0900"
-    },
-    {
-     "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
-     "pubDate": "Sun, 27 Dec 2026 20:59:57 +0900"
-    },
-    {
-     "title": "文化財280件救出も返却は18件 保管が課題 能登半島地震3年",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98483",
-     "pubDate": "Sun, 27 Dec 2026 19:58:21 +0900"
-    },
-    {
-     "title": "シカが橋の柵に挟まりレスキュー隊が救助 けが人なし 静岡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98588",
-     "pubDate": "Sun, 27 Dec 2026 17:46:00 +0900"
-    },
-    {
-     "title": "能登半島地震3年 深刻な介護の人手不足 石川 奥能登地域",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98478",
-     "pubDate": "Sun, 27 Dec 2026 16:59:36 +0900"
-    },
-    {
-     "title": "【各地の表情】2026年も残りわずか 新年の準備 年末恒例の催し",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98537",
-     "pubDate": "Sun, 27 Dec 2026 18:26:31 +0900"
-    },
-    {
-     "title": "大雨と地震で2年続けて被災 復興願い餅つき大会 熊本 八代",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98542",
-     "pubDate": "Sun, 27 Dec 2026 15:15:00 +0900"
     }
    ]
   },
@@ -132,6 +132,16 @@
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
     {
+     "title": "ミンカブに不正アクセス 法人向けサービスで個人情報が漏えい",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98990",
+     "pubDate": "Mon, 28 Dec 2026 17:39:43 +0900"
+    },
+    {
+     "title": "イオンネットスーパー 不正アクセスで利用一時停止",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98850",
+     "pubDate": "Mon, 28 Dec 2026 14:55:04 +0900"
+    },
+    {
      "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
      "pubDate": "Sun, 27 Dec 2026 20:59:57 +0900"
@@ -139,7 +149,7 @@
     {
      "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
-     "pubDate": "Fri, 25 Dec 2026 22:55:47 +0900"
+     "pubDate": "Fri, 25 Dec 2026 22:55:00 +0900"
     },
     {
      "title": "全国の財務局利用ネットワークに不正アクセス 被害なし 財務省",
@@ -195,16 +205,6 @@
      "title": "大丸松坂屋百貨店に不正アクセス 会員のメアドなど漏えいか",
      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97201",
      "pubDate": "Thu, 24 Dec 2026 22:03:49 +0900"
-    },
-    {
-     "title": "GMO 不正アクセス受けたサービス終了 利用者データ返却できず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97202",
-     "pubDate": "Thu, 24 Dec 2026 21:56:23 +0900"
-    },
-    {
-     "title": "NHK「日本賞映像祭」システムに不正アクセス 個人情報漏えい",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261224de97199",
-     "pubDate": "Thu, 24 Dec 2026 21:31:00 +0900"
     }
    ]
   },
@@ -214,6 +214,46 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月27日の動き）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74088",
+     "pubDate": "Sun, 27 Dec 2026 14:27:00 +0900"
+    },
+    {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月26日の動き）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74087",
+     "pubDate": "Sat, 26 Dec 2026 18:24:00 +0900"
+    },
+    {
+     "title": "キューバ攻撃 トランプ政権の狙いや今後の焦点【解説】",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98995",
+     "pubDate": "Mon, 28 Dec 2026 18:06:29 +0900"
+    },
+    {
+     "title": "“キューバに約50人の日本人 被害報告なし”外務省",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98992",
+     "pubDate": "Mon, 28 Dec 2026 18:25:40 +0900"
+    },
+    {
+     "title": "アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
+     "pubDate": "Mon, 28 Dec 2026 18:10:44 +0900"
+    },
+    {
+     "title": "【速報中】アメリカ キューバ軍事施設など攻撃 情勢一気に緊迫",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
+     "pubDate": "Mon, 28 Dec 2026 19:00:48 +0900"
+    },
+    {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月28日の動き）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74089",
+     "pubDate": "Mon, 28 Dec 2026 14:02:00 +0900"
+    },
+    {
+     "title": "北朝鮮 最高人民会議前にキム総書記の動静を連日報道",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261228de98860",
+     "pubDate": "Mon, 28 Dec 2026 13:36:00 +0900"
+    },
+    {
      "title": "セルビア大統領選 「学生リスト」支持の大学教授が勝利宣言",
      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98746",
      "pubDate": "Mon, 28 Dec 2026 10:41:00 +0900"
@@ -221,17 +261,17 @@
     {
      "title": "米半導体輸出規制強化法案 トランプ大統領の署名なしで成立へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98735",
-     "pubDate": "Mon, 28 Dec 2026 10:36:50 +0900"
+     "pubDate": "Mon, 28 Dec 2026 15:50:23 +0900"
     },
     {
      "title": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
-     "pubDate": "Mon, 28 Dec 2026 08:03:04 +0900"
+     "pubDate": "Mon, 28 Dec 2026 15:33:17 +0900"
     },
     {
      "title": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
-     "pubDate": "Mon, 28 Dec 2026 05:47:06 +0900"
+     "pubDate": "Mon, 28 Dec 2026 05:47:00 +0900"
     },
     {
      "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
@@ -247,46 +287,6 @@
      "title": "フーシ派がサウジアラビア首都を攻撃 迎撃で外国籍女性2人死亡",
      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98665",
      "pubDate": "Sun, 27 Dec 2026 22:09:35 +0900"
-    },
-    {
-     "title": "イスラエル軍 ヒズボラの軍事部門トップを殺害と発表",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98617",
-     "pubDate": "Sun, 27 Dec 2026 19:13:00 +0900"
-    },
-    {
-     "title": "ナイジェリア クリスマス食料配布に殺到し20人死亡 貧困深刻化",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98618",
-     "pubDate": "Sun, 27 Dec 2026 19:00:59 +0900"
-    },
-    {
-     "title": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98616",
-     "pubDate": "Sun, 27 Dec 2026 18:43:00 +0900"
-    },
-    {
-     "title": "ゼレンスキー大統領 “ロシアが大規模攻撃を準備”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
-     "pubDate": "Sun, 27 Dec 2026 05:09:00 +0900"
-    },
-    {
-     "title": "インド洋大津波22年 最大の被災地で祈り",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98140",
-     "pubDate": "Sat, 26 Dec 2026 16:29:31 +0900"
-    },
-    {
-     "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
-     "pubDate": "Sat, 26 Dec 2026 16:20:00 +0900"
-    },
-    {
-     "title": "クリスマス停戦終了 キーウに再び弾道ミサイル攻撃 1人死亡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de98037",
-     "pubDate": "Sat, 26 Dec 2026 18:19:00 +0900"
-    },
-    {
-     "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
-     "pubDate": "Sat, 26 Dec 2026 06:36:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "関文科相が辞任 事実上の更迭",
-     "link": "https://news.yahoo.co.jp/pickup/6607889?source=rss",
-     "pubDate": "Mon, 28 Dec 2026 01:55:18 GMT"
+     "title": "反撃ならキューバに更なる攻撃 米",
+     "link": "https://news.yahoo.co.jp/pickup/6607942?source=rss",
+     "pubDate": "Mon, 28 Dec 2026 08:34:57 GMT"
     },
     {
-     "title": "文科相の後任 高階恵美子氏で調整",
-     "link": "https://news.yahoo.co.jp/pickup/6607886?source=rss",
-     "pubDate": "Mon, 28 Dec 2026 01:24:51 GMT"
+     "title": "キューバ指導者に亡命圧力 米報道",
+     "link": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
+     "pubDate": "Mon, 28 Dec 2026 09:31:41 GMT"
     },
     {
-     "title": "植松死刑囚 11月に3度目再審請求",
-     "link": "https://news.yahoo.co.jp/pickup/6607888?source=rss",
-     "pubDate": "Mon, 28 Dec 2026 01:58:50 GMT"
+     "title": "熊本地震「母子避難所」が支えに",
+     "link": "https://news.yahoo.co.jp/pickup/6607952?source=rss",
+     "pubDate": "Mon, 28 Dec 2026 09:45:33 GMT"
     },
     {
-     "title": "河野氏評価の半数 東国原氏に投票",
-     "link": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
-     "pubDate": "Mon, 28 Dec 2026 00:20:54 GMT"
+     "title": "植松死刑囚執行巡り 代理人が批判",
+     "link": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
+     "pubDate": "Mon, 28 Dec 2026 06:19:29 GMT"
     },
     {
-     "title": "漏えい 問われるデータ「持ち方」",
-     "link": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
-     "pubDate": "Mon, 28 Dec 2026 00:28:36 GMT"
+     "title": "ハワイで住民流出 住宅価格が高騰",
+     "link": "https://news.yahoo.co.jp/pickup/6607935?source=rss",
+     "pubDate": "Mon, 28 Dec 2026 08:18:43 GMT"
     },
     {
-     "title": "子10人産んだ40歳母の暮らしぶり",
-     "link": "https://news.yahoo.co.jp/pickup/6607881?source=rss",
-     "pubDate": "Mon, 28 Dec 2026 01:23:11 GMT"
+     "title": "ハウステンボス 2年ぶり値上げへ",
+     "link": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
+     "pubDate": "Mon, 28 Dec 2026 08:03:01 GMT"
     },
     {
-     "title": "日ハム 臨時コーチにM-1王者検討",
-     "link": "https://news.yahoo.co.jp/pickup/6607871?source=rss",
-     "pubDate": "Sun, 27 Dec 2026 23:29:48 GMT"
+     "title": "信長巡る伝説の巨石 40m下に転落",
+     "link": "https://news.yahoo.co.jp/pickup/6607949?source=rss",
+     "pubDate": "Mon, 28 Dec 2026 09:25:00 GMT"
     },
     {
-     "title": "剛力 ドラマで油1本かけられる",
-     "link": "https://news.yahoo.co.jp/pickup/6607878?source=rss",
-     "pubDate": "Mon, 28 Dec 2026 00:17:42 GMT"
+     "title": "辺見えみり 1歳年上の男性と結婚",
+     "link": "https://news.yahoo.co.jp/pickup/6607945?source=rss",
+     "pubDate": "Mon, 28 Dec 2026 09:06:28 GMT"
     }
    ]
   }
