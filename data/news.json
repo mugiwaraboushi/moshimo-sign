@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:57:35.743Z",
+ "updatedAt": "2026-12-30T00:01:34.417Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "アメリカとキューバ 今後の対話は不透明な情勢に",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99268",
-     "pubDate": "Tue, 29 Dec 2026 19:30:06 +0900"
+     "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+     "pubDate": "Wed, 30 Dec 2026 05:33:45 +0900"
     },
     {
-     "title": "イトーヨーカ堂 中国事業の経営権手放し日本に集中へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99313",
-     "pubDate": "Tue, 29 Dec 2026 21:10:39 +0900"
+     "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
+     "pubDate": "Wed, 30 Dec 2026 05:21:17 +0900"
     },
     {
-     "title": "JR予讃線 特急列車とトラックが衝突 帰省ラッシュに影響",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99179",
-     "pubDate": "Tue, 29 Dec 2026 18:25:12 +0900"
+     "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99352",
+     "pubDate": "Wed, 30 Dec 2026 07:11:00 +0900"
     },
     {
-     "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
-     "pubDate": "Tue, 29 Dec 2026 19:37:00 +0900"
+     "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
+     "pubDate": "Wed, 30 Dec 2026 05:36:00 +0900"
     },
     {
-     "title": "小学館 不正アクセスで約228万人分の個人情報漏えいか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
-     "pubDate": "Tue, 29 Dec 2026 21:15:30 +0900"
+     "title": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99337",
+     "pubDate": "Wed, 30 Dec 2026 05:31:24 +0900"
     },
     {
-     "title": "トレジャー・ファクトリー 不正アクセスで情報漏えいか",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99311",
-     "pubDate": "Tue, 29 Dec 2026 20:47:57 +0900"
+     "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+     "pubDate": "Wed, 30 Dec 2026 05:53:38 +0900"
     },
     {
-     "title": "バスケットボール全国高校選手権 男子は開志国際が4年ぶり優勝",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99288",
-     "pubDate": "Tue, 29 Dec 2026 18:50:00 +0900"
+     "title": "東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99351",
+     "pubDate": "Wed, 30 Dec 2026 05:49:36 +0900"
     }
    ]
   },
@@ -49,6 +49,41 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "【動画】Pickup NEWS（12月30日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99298",
+     "pubDate": "Wed, 30 Dec 2026 06:48:51 +0900"
+    },
+    {
+     "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99352",
+     "pubDate": "Wed, 30 Dec 2026 07:11:00 +0900"
+    },
+    {
+     "title": "東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99351",
+     "pubDate": "Wed, 30 Dec 2026 05:49:36 +0900"
+    },
+    {
+     "title": "東京都内の救急出動件数 過去最多を更新",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99349",
+     "pubDate": "Wed, 30 Dec 2026 05:38:37 +0900"
+    },
+    {
+     "title": "ストーカーの再犯防止プログラム義務化で予算計上 警察庁",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99344",
+     "pubDate": "Wed, 30 Dec 2026 05:28:28 +0900"
+    },
+    {
+     "title": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99337",
+     "pubDate": "Wed, 30 Dec 2026 05:31:24 +0900"
+    },
+    {
+     "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
+     "pubDate": "Wed, 30 Dec 2026 05:21:17 +0900"
+    },
     {
      "title": "年末年始 孤独や不安抱える人などの無料電話相談 内閣府が実施",
      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99277",
@@ -88,41 +123,6 @@
      "title": "仙台臨海鉄道 貨物専用路線で列車脱線 運輸安全委が調査へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99228",
      "pubDate": "Tue, 29 Dec 2026 19:18:09 +0900"
-    },
-    {
-     "title": "愛知の山中に女性の遺体 交際相手が遺棄か 逮捕へ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99212",
-     "pubDate": "Tue, 29 Dec 2026 13:28:14 +0900"
-    },
-    {
-     "title": "新幹線下りが混雑のピーク 東京駅では家族連れなどが列作る",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99202",
-     "pubDate": "Tue, 29 Dec 2026 17:14:15 +0900"
-    },
-    {
-     "title": "JR予讃線 特急列車とトラックが衝突 帰省ラッシュに影響",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99179",
-     "pubDate": "Tue, 29 Dec 2026 18:25:12 +0900"
-    },
-    {
-     "title": "【動画】Pickup NEWS（12月29日）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261228de99111",
-     "pubDate": "Tue, 29 Dec 2026 19:56:19 +0900"
-    },
-    {
-     "title": "三重 熊野 住宅全焼で2人死亡 住人の90代姉妹と連絡取れず",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99145",
-     "pubDate": "Tue, 29 Dec 2026 05:41:00 +0900"
-    },
-    {
-     "title": "ニセ警察詐欺 被害が高額化 実在警察官かたる手口も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99133",
-     "pubDate": "Tue, 29 Dec 2026 05:35:33 +0900"
-    },
-    {
-     "title": "航空機内持ち込みのモバイルバッテリー １月から容量引き下げ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99134",
-     "pubDate": "Tue, 29 Dec 2026 05:33:00 +0900"
     }
    ]
   },
@@ -214,6 +214,21 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+     "pubDate": "Wed, 30 Dec 2026 05:53:38 +0900"
+    },
+    {
+     "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
+     "pubDate": "Wed, 30 Dec 2026 05:36:00 +0900"
+    },
+    {
+     "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+     "pubDate": "Wed, 30 Dec 2026 05:33:45 +0900"
+    },
+    {
      "title": "韓国 最高裁判所長官の弾劾裁判手続きが始まる",
      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99304",
      "pubDate": "Tue, 29 Dec 2026 20:40:09 +0900"
@@ -272,21 +287,6 @@
      "title": "米専門家「キューバ攻撃はトランプ氏が次の功績狙った行動」",
      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99114",
      "pubDate": "Mon, 28 Dec 2026 23:07:34 +0900"
-    },
-    {
-     "title": "高市首相 イスラエル首相と電話会談“早期沈静化へ議論を”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261228de99118",
-     "pubDate": "Mon, 28 Dec 2026 22:22:47 +0900"
-    },
-    {
-     "title": "アメリカ“軍事施設など攻撃” キューバ“攻撃正当化できず”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261228de99108",
-     "pubDate": "Mon, 28 Dec 2026 22:12:00 +0900"
-    },
-    {
-     "title": "キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261228de99066",
-     "pubDate": "Mon, 28 Dec 2026 20:32:01 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "維新与党入り1年「次の一手」語る",
-     "link": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
-     "pubDate": "Tue, 29 Dec 2026 11:45:21 GMT"
+     "title": "能登地震でビル倒壊 望む原因究明",
+     "link": "https://news.yahoo.co.jp/pickup/6608124?source=rss",
+     "pubDate": "Tue, 29 Dec 2026 23:39:30 GMT"
     },
     {
-     "title": "外務省 キューバ危険情報引き上げ",
-     "link": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
-     "pubDate": "Tue, 29 Dec 2026 13:31:15 GMT"
+     "title": "路面凍結 帰省ラッシュに影響大",
+     "link": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
+     "pubDate": "Tue, 29 Dec 2026 22:46:00 GMT"
     },
     {
-     "title": "元日は冬の嵐 道路への影響に注意",
-     "link": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
-     "pubDate": "Tue, 29 Dec 2026 13:55:16 GMT"
+     "title": "逮捕の陸自OB「手加減していた」",
+     "link": "https://news.yahoo.co.jp/pickup/6608114?source=rss",
+     "pubDate": "Tue, 29 Dec 2026 22:33:30 GMT"
     },
     {
-     "title": "ワタミへのTOBが成立 上場廃止へ",
-     "link": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
-     "pubDate": "Tue, 29 Dec 2026 13:00:10 GMT"
+     "title": "刃物持った男を警官制圧 男は死亡",
+     "link": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
+     "pubDate": "Tue, 29 Dec 2026 23:40:52 GMT"
     },
     {
-     "title": "ロシア クマによる死者前年比6倍",
-     "link": "https://news.yahoo.co.jp/pickup/6608103?source=rss",
-     "pubDate": "Tue, 29 Dec 2026 14:01:44 GMT"
+     "title": "米当局 ドア巡りテスラ車調査拡大",
+     "link": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
+     "pubDate": "Tue, 29 Dec 2026 23:07:56 GMT"
     },
     {
-     "title": "フワちゃん再デビュー1周年で敗戦",
-     "link": "https://news.yahoo.co.jp/pickup/6608106?source=rss",
-     "pubDate": "Tue, 29 Dec 2026 15:01:10 GMT"
+     "title": "慶大のアナリスト 楽天に入団へ",
+     "link": "https://news.yahoo.co.jp/pickup/6608109?source=rss",
+     "pubDate": "Tue, 29 Dec 2026 22:22:50 GMT"
     },
     {
-     "title": "みな実が出産「少しずつ母親に」",
-     "link": "https://news.yahoo.co.jp/pickup/6608083?source=rss",
-     "pubDate": "Tue, 29 Dec 2026 11:14:33 GMT"
+     "title": "レコ大生放送 ハロプロ2名が欠席",
+     "link": "https://news.yahoo.co.jp/pickup/6608118?source=rss",
+     "pubDate": "Tue, 29 Dec 2026 23:02:05 GMT"
     },
     {
-     "title": "小松菜奈が第2子出産 日々に感謝",
-     "link": "https://news.yahoo.co.jp/pickup/6608101?source=rss",
-     "pubDate": "Tue, 29 Dec 2026 13:44:49 GMT"
+     "title": "モナキ仕掛け人 純烈・酒井の戦略",
+     "link": "https://news.yahoo.co.jp/pickup/6608119?source=rss",
+     "pubDate": "Tue, 29 Dec 2026 23:12:22 GMT"
     }
    ]
   }
