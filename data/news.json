@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:45:46.975Z",
+ "updatedAt": "2026-12-30T20:56:48.870Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
+     "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+     "pubDate": "Thu, 31 Dec 2026 04:49:33 +0900"
+    },
+    {
+     "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
+     "pubDate": "Thu, 31 Dec 2026 04:35:00 +0900"
+    },
+    {
+     "title": "ロシア ウクライナ 年末年始停戦合意まもなく発効も予断許さず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+     "pubDate": "Thu, 31 Dec 2026 04:02:00 +0900"
+    },
+    {
+     "title": "ロシア フィギュアスケート指導者タラソワさんのお別れ会",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99564",
+     "pubDate": "Thu, 31 Dec 2026 05:41:58 +0900"
+    },
+    {
      "title": "31日は西・東日本で雨 山沿いで雪 元日以降は大雪 猛吹雪も",
      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99514",
      "pubDate": "Wed, 30 Dec 2026 21:07:00 +0900"
     },
     {
-     "title": "【気象予報士解説】年越しは荒天 しだいに強い寒気南下",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99449",
-     "pubDate": "Wed, 30 Dec 2026 20:08:59 +0900"
-    },
-    {
-     "title": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99423",
-     "pubDate": "Wed, 30 Dec 2026 21:02:00 +0900"
+     "title": "【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99552",
+     "pubDate": "Thu, 31 Dec 2026 00:01:00 +0900"
     },
     {
      "title": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99401",
      "pubDate": "Wed, 30 Dec 2026 18:00:00 +0900"
-    },
-    {
-     "title": "「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99543",
-     "pubDate": "Wed, 30 Dec 2026 20:07:18 +0900"
-    },
-    {
-     "title": "男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99538",
-     "pubDate": "Wed, 30 Dec 2026 20:52:12 +0900"
-    },
-    {
-     "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
-     "pubDate": "Wed, 30 Dec 2026 20:24:00 +0900"
     }
    ]
   },
@@ -49,6 +49,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
+     "pubDate": "Thu, 31 Dec 2026 04:35:00 +0900"
+    },
     {
      "title": "男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道",
      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99538",
@@ -118,11 +123,6 @@
      "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
      "pubDate": "Wed, 30 Dec 2026 05:21:00 +0900"
-    },
-    {
-     "title": "年末年始 孤独や不安抱える人などの無料電話相談 内閣府が実施",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99277",
-     "pubDate": "Tue, 29 Dec 2026 18:00:00 +0900"
     }
    ]
   },
@@ -214,14 +214,29 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ロシア フィギュアスケート指導者タラソワさんのお別れ会",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99564",
+     "pubDate": "Thu, 31 Dec 2026 05:41:58 +0900"
+    },
+    {
+     "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+     "pubDate": "Thu, 31 Dec 2026 04:49:33 +0900"
+    },
+    {
+     "title": "ロシア ウクライナ 年末年始停戦合意まもなく発効も予断許さず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+     "pubDate": "Thu, 31 Dec 2026 04:02:00 +0900"
+    },
+    {
      "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99549",
      "pubDate": "Wed, 30 Dec 2026 20:24:00 +0900"
     },
     {
-     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月30日の動き）",
+     "title": "【詳細】ロシア ウクライナに軍事侵攻（12月30日の動き）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261111de74091",
-     "pubDate": "Wed, 30 Dec 2026 20:19:56 +0900"
+     "pubDate": "Wed, 30 Dec 2026 20:19:00 +0900"
     },
     {
      "title": "【詳細】ロシア ウクライナに軍事侵攻（12月29日の動き）",
@@ -272,21 +287,6 @@
      "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
      "pubDate": "Wed, 30 Dec 2026 05:53:00 +0900"
-    },
-    {
-     "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
-     "pubDate": "Wed, 30 Dec 2026 05:36:00 +0900"
-    },
-    {
-     "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
-     "pubDate": "Wed, 30 Dec 2026 09:24:00 +0900"
-    },
-    {
-     "title": "韓国 最高裁判所長官の弾劾裁判手続きが始まる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99304",
-     "pubDate": "Tue, 29 Dec 2026 20:40:09 +0900"
     }
    ]
   },
@@ -301,9 +301,9 @@
      "pubDate": "Wed, 30 Dec 2026 11:46:57 GMT"
     },
     {
-     "title": "世田谷殺害26年 墓前で解決願う",
-     "link": "https://news.yahoo.co.jp/pickup/6608212?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 10:22:55 GMT"
+     "title": "同性婚訴訟原告ら8年にわたる思い",
+     "link": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
+     "pubDate": "Wed, 30 Dec 2026 13:59:20 GMT"
     },
     {
      "title": "22日に就任の町長が死去 神奈川県",
@@ -316,14 +316,14 @@
      "pubDate": "Wed, 30 Dec 2026 12:12:59 GMT"
     },
     {
-     "title": "「逆輸入車」が過去最多 品質向上",
-     "link": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 13:33:11 GMT"
-    },
-    {
      "title": "緑地に無断でドッグラン整備 苦情",
      "link": "https://news.yahoo.co.jp/pickup/6608242?source=rss",
      "pubDate": "Wed, 30 Dec 2026 14:10:48 GMT"
+    },
+    {
+     "title": "RIZIN 公開計量で大幅超過相次ぐ",
+     "link": "https://news.yahoo.co.jp/pickup/6608246?source=rss",
+     "pubDate": "Wed, 30 Dec 2026 14:54:22 GMT"
     },
     {
      "title": "芦田愛菜「マルモリ」リハでミス",
