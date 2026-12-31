@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T20:56:48.870Z",
+ "updatedAt": "2026-12-31T01:26:25.741Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
-     "pubDate": "Thu, 31 Dec 2026 04:49:33 +0900"
+     "title": "【気象予報士解説】元日以降 日本海側を中心に大雪 週間予報も",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99596",
+     "pubDate": "Thu, 31 Dec 2026 07:40:00 +0900"
+    },
+    {
+     "title": "元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
+     "pubDate": "Thu, 31 Dec 2026 06:08:00 +0900"
+    },
+    {
+     "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+     "pubDate": "Thu, 31 Dec 2026 08:51:00 +0900"
     },
     {
      "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
-     "pubDate": "Thu, 31 Dec 2026 04:35:00 +0900"
+     "pubDate": "Thu, 31 Dec 2026 06:27:00 +0900"
     },
     {
-     "title": "ロシア ウクライナ 年末年始停戦合意まもなく発効も予断許さず",
+     "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+     "pubDate": "Thu, 31 Dec 2026 06:53:47 +0900"
+    },
+    {
+     "title": "群馬 草津白根山の本白根山 噴火警戒レベル2に 噴石に警戒",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99576",
+     "pubDate": "Thu, 31 Dec 2026 07:17:00 +0900"
+    },
+    {
+     "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
-     "pubDate": "Thu, 31 Dec 2026 04:02:00 +0900"
-    },
-    {
-     "title": "ロシア フィギュアスケート指導者タラソワさんのお別れ会",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99564",
-     "pubDate": "Thu, 31 Dec 2026 05:41:58 +0900"
-    },
-    {
-     "title": "31日は西・東日本で雨 山沿いで雪 元日以降は大雪 猛吹雪も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99514",
-     "pubDate": "Wed, 30 Dec 2026 21:07:00 +0900"
-    },
-    {
-     "title": "【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99552",
-     "pubDate": "Thu, 31 Dec 2026 00:01:00 +0900"
-    },
-    {
-     "title": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99401",
-     "pubDate": "Wed, 30 Dec 2026 18:00:00 +0900"
+     "pubDate": "Thu, 31 Dec 2026 06:59:00 +0900"
     }
    ]
   },
@@ -50,9 +50,24 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "障害者への虐待 昨年度4088件 統計開始以降最多 厚労省",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99548",
+     "pubDate": "Thu, 31 Dec 2026 08:07:29 +0900"
+    },
+    {
+     "title": "【動画】Pickup NEWS（12月31日）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99547",
+     "pubDate": "Thu, 31 Dec 2026 06:45:26 +0900"
+    },
+    {
+     "title": "東北・上越新幹線など 元日～2日 強風で遅れや運休の可能性",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99578",
+     "pubDate": "Thu, 31 Dec 2026 06:24:00 +0900"
+    },
+    {
      "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
-     "pubDate": "Thu, 31 Dec 2026 04:35:00 +0900"
+     "pubDate": "Thu, 31 Dec 2026 06:27:00 +0900"
     },
     {
      "title": "男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道",
@@ -108,21 +123,6 @@
      "title": "東京都内の救急出動件数 過去最多を更新",
      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99349",
      "pubDate": "Wed, 30 Dec 2026 05:38:37 +0900"
-    },
-    {
-     "title": "ストーカーの再犯防止プログラム義務化で予算計上 警察庁",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99344",
-     "pubDate": "Wed, 30 Dec 2026 05:28:28 +0900"
-    },
-    {
-     "title": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99337",
-     "pubDate": "Wed, 30 Dec 2026 05:31:24 +0900"
-    },
-    {
-     "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
-     "pubDate": "Wed, 30 Dec 2026 05:21:00 +0900"
     }
    ]
   },
@@ -131,6 +131,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
+    {
+     "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+     "pubDate": "Thu, 31 Dec 2026 08:51:00 +0900"
+    },
     {
      "title": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99401",
@@ -200,11 +205,6 @@
      "title": "オランダの裁判所 メタに「スマートグラス」販売禁止の判断",
      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97270",
      "pubDate": "Fri, 25 Dec 2026 07:20:24 +0900"
-    },
-    {
-     "title": "脱線事故で収益目的のアプリ誘導投稿が 陸自事件でも 注意を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97260",
-     "pubDate": "Fri, 25 Dec 2026 06:41:00 +0900"
     }
    ]
   },
@@ -214,6 +214,21 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月31日の動き）",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74171",
+     "pubDate": "Thu, 31 Dec 2026 08:53:04 +0900"
+    },
+    {
+     "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+     "pubDate": "Thu, 31 Dec 2026 08:51:00 +0900"
+    },
+    {
+     "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+     "pubDate": "Thu, 31 Dec 2026 08:06:28 +0900"
+    },
+    {
      "title": "ロシア フィギュアスケート指導者タラソワさんのお別れ会",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99564",
      "pubDate": "Thu, 31 Dec 2026 05:41:58 +0900"
@@ -221,12 +236,12 @@
     {
      "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
-     "pubDate": "Thu, 31 Dec 2026 04:49:33 +0900"
+     "pubDate": "Thu, 31 Dec 2026 06:53:47 +0900"
     },
     {
-     "title": "ロシア ウクライナ 年末年始停戦合意まもなく発効も予断許さず",
+     "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
-     "pubDate": "Thu, 31 Dec 2026 04:02:00 +0900"
+     "pubDate": "Thu, 31 Dec 2026 06:59:00 +0900"
     },
     {
      "title": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
@@ -272,21 +287,6 @@
      "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
      "pubDate": "Wed, 30 Dec 2026 10:13:00 +0900"
-    },
-    {
-     "title": "ガザ地区の死者 7万5000人超 冬の雨期で人道状況が悪化",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99381",
-     "pubDate": "Wed, 30 Dec 2026 09:51:00 +0900"
-    },
-    {
-     "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
-     "pubDate": "Wed, 30 Dec 2026 09:42:00 +0900"
-    },
-    {
-     "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
-     "pubDate": "Wed, 30 Dec 2026 05:53:00 +0900"
     }
    ]
   },
@@ -296,44 +296,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "米キューバ系住民 期待と不安の声",
-     "link": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 11:46:57 GMT"
+     "title": "浸水想定区域図に誤り 読売調査",
+     "link": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
+     "pubDate": "Thu, 31 Dec 2026 00:41:04 GMT"
     },
     {
-     "title": "同性婚訴訟原告ら8年にわたる思い",
-     "link": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 13:59:20 GMT"
+     "title": "キューバ攻撃 バンス副大統領沈黙",
+     "link": "https://news.yahoo.co.jp/pickup/6608270?source=rss",
+     "pubDate": "Thu, 31 Dec 2026 01:12:10 GMT"
     },
     {
-     "title": "22日に就任の町長が死去 神奈川県",
-     "link": "https://news.yahoo.co.jp/pickup/6608233?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 13:06:42 GMT"
+     "title": "香港の駅構内に不審物 邦人を逮捕",
+     "link": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
+     "pubDate": "Wed, 30 Dec 2026 23:57:47 GMT"
     },
     {
-     "title": "メタAI責任者が謝罪 侮蔑的な言葉",
-     "link": "https://news.yahoo.co.jp/pickup/6608226?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 12:12:59 GMT"
+     "title": "町長が急逝 冬に増える大動脈解離",
+     "link": "https://news.yahoo.co.jp/pickup/6608268?source=rss",
+     "pubDate": "Thu, 31 Dec 2026 00:55:49 GMT"
     },
     {
-     "title": "緑地に無断でドッグラン整備 苦情",
-     "link": "https://news.yahoo.co.jp/pickup/6608242?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 14:10:48 GMT"
+     "title": "細断した文書をAIが復元 対策は",
+     "link": "https://news.yahoo.co.jp/pickup/6608272?source=rss",
+     "pubDate": "Thu, 31 Dec 2026 01:21:22 GMT"
     },
     {
-     "title": "RIZIN 公開計量で大幅超過相次ぐ",
-     "link": "https://news.yahoo.co.jp/pickup/6608246?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 14:54:22 GMT"
+     "title": "鈴木彩艶 リバプールに5失点",
+     "link": "https://news.yahoo.co.jp/pickup/6608267?source=rss",
+     "pubDate": "Thu, 31 Dec 2026 00:30:42 GMT"
     },
     {
-     "title": "芦田愛菜「マルモリ」リハでミス",
-     "link": "https://news.yahoo.co.jp/pickup/6608237?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 13:32:59 GMT"
+     "title": "箱根中継 社内の猛反対覆した執念",
+     "link": "https://news.yahoo.co.jp/pickup/6608271?source=rss",
+     "pubDate": "Thu, 31 Dec 2026 01:20:47 GMT"
     },
     {
-     "title": "ミセス 史上初の「レコ大」4連覇",
-     "link": "https://news.yahoo.co.jp/pickup/6608234?source=rss",
-     "pubDate": "Wed, 30 Dec 2026 12:59:43 GMT"
+     "title": "大みそか特番 民放各局の戦略に差",
+     "link": "https://news.yahoo.co.jp/pickup/6608262?source=rss",
+     "pubDate": "Thu, 31 Dec 2026 00:10:26 GMT"
     }
    ]
   }
