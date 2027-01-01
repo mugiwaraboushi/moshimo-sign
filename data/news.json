@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T22:21:23.360Z",
+ "updatedAt": "2027-01-01T02:56:25.837Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,9 +8,19 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
+     "title": "神社で倒木 子ども含む3人がけが 病院に搬送 広島 福山",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99945",
+     "pubDate": "Fri, 01 Jan 2027 11:31:00 +0900"
+    },
+    {
      "title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 交通影響は",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
      "pubDate": "Fri, 01 Jan 2027 06:15:00 +0900"
+    },
+    {
+     "title": "2027年元日 新年を迎えた各地の動き",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99920",
+     "pubDate": "Fri, 01 Jan 2027 11:07:32 +0900"
     },
     {
      "title": "能登半島地震3年 死者770人に 人口減少で生活再建課題",
@@ -18,29 +28,19 @@
      "pubDate": "Fri, 01 Jan 2027 05:25:00 +0900"
     },
     {
+     "title": "【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
+     "pubDate": "Fri, 01 Jan 2027 07:52:06 +0900"
+    },
+    {
+     "title": "各地で住宅火災相次ぐ 横浜では3人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99911",
+     "pubDate": "Fri, 01 Jan 2027 10:11:00 +0900"
+    },
+    {
      "title": "天皇皇后両陛下 ことしも被災地を訪問へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
-     "pubDate": "Fri, 01 Jan 2027 00:02:06 +0900"
-    },
-    {
-     "title": "高市首相 年頭所感“責任ある積極財政元年”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
-     "pubDate": "Fri, 01 Jan 2027 00:03:06 +0900"
-    },
-    {
-     "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99756",
-     "pubDate": "Thu, 31 Dec 2026 19:01:54 +0900"
-    },
-    {
-     "title": "長野市 3人が暮らす住宅で火災 2人が遺体で見つかる",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99825",
-     "pubDate": "Fri, 01 Jan 2027 05:57:20 +0900"
-    },
-    {
-     "title": "カシミール地方のインド直轄地で雪崩 28人死亡60人不明",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99786",
-     "pubDate": "Thu, 31 Dec 2026 22:54:00 +0900"
+     "pubDate": "Fri, 01 Jan 2027 00:02:00 +0900"
     }
    ]
   },
@@ -49,6 +49,31 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "神社で倒木 子ども含む3人がけが 病院に搬送 広島 福山",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99945",
+     "pubDate": "Fri, 01 Jan 2027 11:31:00 +0900"
+    },
+    {
+     "title": "2027年元日 新年を迎えた各地の動き",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99920",
+     "pubDate": "Fri, 01 Jan 2027 11:07:32 +0900"
+    },
+    {
+     "title": "各地で住宅火災相次ぐ 横浜では3人死亡",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99911",
+     "pubDate": "Fri, 01 Jan 2027 10:11:00 +0900"
+    },
+    {
+     "title": "福島 泉崎村の住宅で火災 2人の遺体が見つかる",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99884",
+     "pubDate": "Fri, 01 Jan 2027 09:15:00 +0900"
+    },
+    {
+     "title": "【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
+     "pubDate": "Fri, 01 Jan 2027 07:52:06 +0900"
+    },
     {
      "title": "【動画】Pickup NEWS（1月1日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99778",
@@ -67,7 +92,7 @@
     {
      "title": "天皇皇后両陛下 ことしも被災地を訪問へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
-     "pubDate": "Fri, 01 Jan 2027 00:02:06 +0900"
+     "pubDate": "Fri, 01 Jan 2027 00:02:00 +0900"
     },
     {
      "title": "秋田 大みそかに無病息災願う「男鹿のナマハゲ」",
@@ -98,31 +123,6 @@
      "title": "尖閣諸島周辺の接続水域 中国海警局の年間航行日数が過去最多",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99646",
      "pubDate": "Thu, 31 Dec 2026 12:05:00 +0900"
-    },
-    {
-     "title": "年越しそば 多くの人でにぎわう 物価高で値上げも",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99634",
-     "pubDate": "Thu, 31 Dec 2026 11:59:00 +0900"
-    },
-    {
-     "title": "障害者への虐待 昨年度4088件 統計開始以降最多 厚労省",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99548",
-     "pubDate": "Thu, 31 Dec 2026 08:07:29 +0900"
-    },
-    {
-     "title": "【動画】Pickup NEWS（12月31日）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261230de99547",
-     "pubDate": "Thu, 31 Dec 2026 19:50:49 +0900"
-    },
-    {
-     "title": "東北・上越新幹線など 元日～2日 強風で遅れや運休の可能性",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99578",
-     "pubDate": "Thu, 31 Dec 2026 06:24:00 +0900"
-    },
-    {
-     "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
-     "pubDate": "Thu, 31 Dec 2026 06:27:00 +0900"
     }
    ]
   },
@@ -134,7 +134,7 @@
     {
      "title": "藤井六冠 2027年の抱負「難しさ 奥深さ引き出せる将棋目指す」",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99739",
-     "pubDate": "Fri, 01 Jan 2027 05:07:38 +0900"
+     "pubDate": "Fri, 01 Jan 2027 05:07:00 +0900"
     },
     {
      "title": "NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る",
@@ -179,9 +179,24 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
-     "title": "プーチン大統領 新年演説で侵攻継続の姿勢 一時停戦言及せず",
+     "title": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99853",
+     "pubDate": "Fri, 01 Jan 2027 09:10:16 +0900"
+    },
+    {
+     "title": "仏マクロン大統領「ウクライナ支援の継続を」後任選挙控え",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99872",
+     "pubDate": "Fri, 01 Jan 2027 08:59:49 +0900"
+    },
+    {
+     "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
+     "pubDate": "Fri, 01 Jan 2027 07:24:14 +0900"
+    },
+    {
+     "title": "プーチン大統領 ゼレンスキー大統領 軍事侵攻めぐり新年演説",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99823",
-     "pubDate": "Fri, 01 Jan 2027 06:57:13 +0900"
+     "pubDate": "Fri, 01 Jan 2027 11:26:59 +0900"
     },
     {
      "title": "ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張",
@@ -237,21 +252,6 @@
      "title": "グテーレス事務総長が国連をあとに 正式な後任決まらぬまま",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99638",
      "pubDate": "Thu, 31 Dec 2026 11:22:18 +0900"
-    },
-    {
-     "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月31日の動き）",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261111de74171",
-     "pubDate": "Thu, 31 Dec 2026 13:05:13 +0900"
-    },
-    {
-     "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
-     "pubDate": "Thu, 31 Dec 2026 08:51:00 +0900"
-    },
-    {
-     "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
-     "pubDate": "Thu, 31 Dec 2026 08:06:28 +0900"
     }
    ]
   },
@@ -261,44 +261,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "首相が年頭所感 不安を希望に変え",
-     "link": "https://news.yahoo.co.jp/pickup/6608389?source=rss",
-     "pubDate": "Thu, 31 Dec 2026 15:27:35 GMT"
+     "title": "福岡県の議会会計 県がチェックへ",
+     "link": "https://news.yahoo.co.jp/pickup/6608425?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 02:31:38 GMT"
     },
     {
-     "title": "総裁選 対立候補現れるかが焦点",
-     "link": "https://news.yahoo.co.jp/pickup/6608382?source=rss",
-     "pubDate": "Thu, 31 Dec 2026 14:54:54 GMT"
+     "title": "習氏 新年演説で台湾側に呼びかけ",
+     "link": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 01:31:16 GMT"
     },
     {
-     "title": "元日大雪予報 鉄道フライト情報",
-     "link": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
-     "pubDate": "Thu, 31 Dec 2026 14:16:45 GMT"
+     "title": "元日に妻子4人失った44歳 歌う今",
+     "link": "https://news.yahoo.co.jp/pickup/6608424?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 02:13:11 GMT"
     },
     {
-     "title": "GS待ち車列に車が追突 2人死傷",
-     "link": "https://news.yahoo.co.jp/pickup/6608394?source=rss",
-     "pubDate": "Thu, 31 Dec 2026 21:30:16 GMT"
+     "title": "こどもNISAスタート 年間60万円",
+     "link": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 00:46:09 GMT"
     },
     {
-     "title": "病院内ユニクロ 想定外のニーズも",
-     "link": "https://news.yahoo.co.jp/pickup/6608372?source=rss",
-     "pubDate": "Thu, 31 Dec 2026 13:30:56 GMT"
+     "title": "年越し富士山登山 遭難男性を救助",
+     "link": "https://news.yahoo.co.jp/pickup/6608428?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 02:51:48 GMT"
     },
     {
-     "title": "森保氏 シントトロイデン監督内定",
-     "link": "https://news.yahoo.co.jp/pickup/6608392?source=rss",
-     "pubDate": "Thu, 31 Dec 2026 21:07:08 GMT"
+     "title": "ボウリング場 喉痛み訴え12人搬送",
+     "link": "https://news.yahoo.co.jp/pickup/6608417?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 01:05:38 GMT"
     },
     {
-     "title": "瀬戸朝香 芸能事務所設立し社長に",
-     "link": "https://news.yahoo.co.jp/pickup/6608396?source=rss",
-     "pubDate": "Thu, 31 Dec 2026 21:56:56 GMT"
+     "title": "175R・SHOGO 住宅会社の社長に",
+     "link": "https://news.yahoo.co.jp/pickup/6608419?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 01:29:07 GMT"
     },
     {
-     "title": "俳優・齋藤飛鳥が結婚発表",
-     "link": "https://news.yahoo.co.jp/pickup/6608393?source=rss",
-     "pubDate": "Thu, 31 Dec 2026 21:20:24 GMT"
+     "title": "声優・榎木淳弥&竹﨑由佳アナ結婚",
+     "link": "https://news.yahoo.co.jp/pickup/6608422?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 01:47:03 GMT"
     }
    ]
   }
