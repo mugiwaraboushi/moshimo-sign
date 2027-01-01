@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T10:28:35.898Z",
+ "updatedAt": "2027-01-01T18:23:19.933Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -10,37 +10,37 @@
     {
      "title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 立往生など警戒",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
-     "pubDate": "Fri, 01 Jan 2027 19:12:00 +0900"
+     "pubDate": "Fri, 01 Jan 2027 23:37:00 +0900"
     },
     {
-     "title": "首都圏の鉄道 強風の影響で運転見合わせ相次ぐ",
+     "title": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
+     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99714",
+     "pubDate": "Fri, 01 Jan 2027 19:14:00 +0900"
+    },
+    {
+     "title": "東北 上越など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00041",
-     "pubDate": "Fri, 01 Jan 2027 18:15:43 +0900"
+     "pubDate": "Fri, 01 Jan 2027 23:40:00 +0900"
+    },
+    {
+     "title": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組が逃走",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00150",
+     "pubDate": "Sat, 02 Jan 2027 01:51:40 +0900"
+    },
+    {
+     "title": "能登半島地震3年 家族を亡くした遺族ら 各地で花を手向ける",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99947",
+     "pubDate": "Fri, 01 Jan 2027 19:44:50 +0900"
+    },
+    {
+     "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+     "pubDate": "Fri, 01 Jan 2027 20:17:38 +0900"
     },
     {
      "title": "明治神宮で倒木 複数人けが 強風の影響か 前橋では飛来物も",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00045",
      "pubDate": "Fri, 01 Jan 2027 18:45:00 +0900"
-    },
-    {
-     "title": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99714",
-     "pubDate": "Fri, 01 Jan 2027 19:14:39 +0900"
-    },
-    {
-     "title": "自由 小沢幹事長宅で新年会“参院中心に存在感高める”",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00078",
-     "pubDate": "Fri, 01 Jan 2027 17:39:08 +0900"
-    },
-    {
-     "title": "【ことしの政局】高市首相 総裁選で再選焦点 野党は連携が課題",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00048",
-     "pubDate": "Fri, 01 Jan 2027 15:56:31 +0900"
-    },
-    {
-     "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
-     "pubDate": "Fri, 01 Jan 2027 13:10:16 +0900"
     }
    ]
   },
@@ -49,6 +49,11 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
+    {
+     "title": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組が逃走",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00150",
+     "pubDate": "Sat, 02 Jan 2027 01:51:40 +0900"
+    },
     {
      "title": "東北新幹線 運転再開",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00095",
@@ -60,9 +65,9 @@
      "pubDate": "Fri, 01 Jan 2027 18:45:00 +0900"
     },
     {
-     "title": "首都圏の鉄道 強風の影響で運転見合わせ相次ぐ",
+     "title": "東北 上越など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00041",
-     "pubDate": "Fri, 01 Jan 2027 18:15:43 +0900"
+     "pubDate": "Fri, 01 Jan 2027 23:40:00 +0900"
     },
     {
      "title": "皇居で「新年祝賀の儀」 天皇陛下が新年のあいさつ",
@@ -102,7 +107,7 @@
     {
      "title": "【動画】Pickup NEWS（1月1日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99778",
-     "pubDate": "Fri, 01 Jan 2027 14:14:08 +0900"
+     "pubDate": "Fri, 01 Jan 2027 19:47:05 +0900"
     },
     {
      "title": "能登半島地震から3年 地震活動は低下も引き続き注意を",
@@ -118,11 +123,6 @@
      "title": "天皇皇后両陛下 ことしも被災地を訪問へ",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
      "pubDate": "Fri, 01 Jan 2027 00:02:00 +0900"
-    },
-    {
-     "title": "秋田 大みそかに無病息災願う「男鹿のナマハゲ」",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99781",
-     "pubDate": "Thu, 31 Dec 2026 19:55:32 +0900"
     }
    ]
   },
@@ -183,6 +183,16 @@
    "src": "NHK",
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
+    {
+     "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+     "pubDate": "Fri, 01 Jan 2027 20:17:38 +0900"
+    },
+    {
+     "title": "北朝鮮 キム総書記 対空ミサイルの生産工場を視察",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00139",
+     "pubDate": "Fri, 01 Jan 2027 20:05:12 +0900"
+    },
     {
      "title": "台湾総統「台湾は台湾 中国は中国 混同してはならない」と強調",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00055",
@@ -247,16 +257,6 @@
      "title": "中国 「反スパイ法」新たな実施条例 AIやドローン利用が対象に",
      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99683",
      "pubDate": "Thu, 31 Dec 2026 13:45:31 +0900"
-    },
-    {
-     "title": "尖閣諸島周辺の接続水域 中国海警局の年間航行日数が過去最多",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99646",
-     "pubDate": "Thu, 31 Dec 2026 12:05:00 +0900"
-    },
-    {
-     "title": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
-     "pubDate": "Thu, 31 Dec 2026 16:28:00 +0900"
     }
    ]
   },
@@ -266,44 +266,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "日本海側 3日にかけ積雪急増恐れ",
-     "link": "https://news.yahoo.co.jp/pickup/6608476?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 10:18:05 GMT"
+     "title": "地震で店燃え「どん底」再起誓う",
+     "link": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 14:22:58 GMT"
     },
     {
-     "title": "米 カナダ車関税35%に引き上げへ",
-     "link": "https://news.yahoo.co.jp/pickup/6608463?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 08:27:38 GMT"
+     "title": "日本海側で雪続く 交通の乱れ警戒",
+     "link": "https://news.yahoo.co.jp/pickup/6608498?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 13:58:42 GMT"
     },
     {
-     "title": "中国恒大の中核子会社が破産 報道",
-     "link": "https://news.yahoo.co.jp/pickup/6608472?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 09:37:34 GMT"
+     "title": "雪予報 全国の鉄道やフライト情報",
+     "link": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 14:31:10 GMT"
     },
     {
-     "title": "三が日は体験期間「171」への電話",
-     "link": "https://news.yahoo.co.jp/pickup/6608470?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 09:39:18 GMT"
+     "title": "福岡県議会 海外視察4件報告漏れ",
+     "link": "https://news.yahoo.co.jp/pickup/6608494?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 13:34:45 GMT"
     },
     {
-     "title": "TDL 新アトラクションの仕掛けは",
-     "link": "https://news.yahoo.co.jp/pickup/6608461?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 08:02:05 GMT"
+     "title": "韓国26年輸出額 初の日本超えか",
+     "link": "https://news.yahoo.co.jp/pickup/6608496?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 13:44:30 GMT"
     },
     {
-     "title": "元代表鈴木隆行氏 関東1部で監督",
-     "link": "https://news.yahoo.co.jp/pickup/6608466?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 08:40:37 GMT"
+     "title": "黒田朝日 強風で「夢消え去った」",
+     "link": "https://news.yahoo.co.jp/pickup/6608497?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 13:47:11 GMT"
     },
     {
-     "title": "ノンスタイル井上裕介 離婚を報告",
-     "link": "https://news.yahoo.co.jp/pickup/6608469?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 09:23:17 GMT"
+     "title": "元日スクープ減 背景に「値崩れ」",
+     "link": "https://news.yahoo.co.jp/pickup/6608502?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 14:50:26 GMT"
     },
     {
-     "title": "紅白の動画再生数 なぜILLIT1位",
-     "link": "https://news.yahoo.co.jp/pickup/6608462?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 08:09:33 GMT"
+     "title": "紅白 原曲歌手「外す」構図目立つ",
+     "link": "https://news.yahoo.co.jp/pickup/6608492?source=rss",
+     "pubDate": "Fri, 01 Jan 2027 13:05:55 GMT"
     }
    ]
   }
