@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:48:55.405Z",
+ "updatedAt": "2027-01-02T10:56:00.125Z",
  "note": "公開RSSの見出し。scripts/fetch-news.mjs が自動生成（手で編集しない）",
  "feeds": {
   "nhk0": {
@@ -8,39 +8,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
    "items": [
     {
-     "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+     "title": "【速報中】米・イスラエル イラン攻撃再開 最高指導者の安否は",
      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
-     "pubDate": "Sat, 02 Jan 2027 12:19:00 +0900"
+     "pubDate": "Sat, 02 Jan 2027 19:07:00 +0900"
     },
     {
-     "title": "日本海側中心に積雪急増 福島県に「短時間大雪」交通影響警戒",
+     "title": "ペルシャ湾など周辺でのタンカー接岸禁止へ イラン革命防衛隊",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00430",
+     "pubDate": "Sat, 02 Jan 2027 19:02:06 +0900"
+    },
+    {
+     "title": "【イラン情勢】日本経済への影響は？円安加速でさらに物価高も",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00478",
+     "pubDate": "Sat, 02 Jan 2027 18:05:05 +0900"
+    },
+    {
+     "title": "【大雪情報】北海道～北陸で積雪急増 交通機関に影響も",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00177",
-     "pubDate": "Sat, 02 Jan 2027 12:31:00 +0900"
+     "pubDate": "Sat, 02 Jan 2027 19:01:00 +0900"
+    },
+    {
+     "title": "【気象予報士解説】3日にかけ さらに積雪増える",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00262",
+     "pubDate": "Sat, 02 Jan 2027 19:30:57 +0900"
+    },
+    {
+     "title": "【交通影響】空の便で欠航相次ぐ 東北新幹線で一部遅れ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
+     "pubDate": "Sat, 02 Jan 2027 19:41:08 +0900"
     },
     {
      "title": "皇居で新年一般参賀",
      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00359",
-     "pubDate": "Sat, 02 Jan 2027 11:58:00 +0900"
-    },
-    {
-     "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
-     "pubDate": "Sat, 02 Jan 2027 10:35:29 +0900"
-    },
-    {
-     "title": "【交通影響】空の便で欠航相次ぐ 新幹線おおむね平常通り運転",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
-     "pubDate": "Sat, 02 Jan 2027 11:48:34 +0900"
-    },
-    {
-     "title": "餅をのどに詰まらせ7人搬送 東京都内 詰まらせた場合の対応は",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00258",
-     "pubDate": "Sat, 02 Jan 2027 10:50:23 +0900"
-    },
-    {
-     "title": "【速報中】箱根駅伝 往路 中央が首位で5区へ 青山学院2位浮上",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00225",
-     "pubDate": "Sat, 02 Jan 2027 12:33:00 +0900"
+     "pubDate": "Sat, 02 Jan 2027 16:08:00 +0900"
     }
    ]
   },
@@ -50,9 +50,39 @@
    "url": "https://www.nhk.or.jp/rss/news/cat1.xml",
    "items": [
     {
+     "title": "羽田空港 航空機衝突事故3年 乗客の4割近く当初脱出指示届かず",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00458",
+     "pubDate": "Sat, 02 Jan 2027 17:17:00 +0900"
+    },
+    {
+     "title": "千枚田の道の駅で “初売り” 観光客などでにぎわう 石川 輪島",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00421",
+     "pubDate": "Sat, 02 Jan 2027 16:15:58 +0900"
+    },
+    {
+     "title": "2027年 原発めぐる動き 島根原発3号機の審査は 泊原発再稼働は",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00442",
+     "pubDate": "Sat, 02 Jan 2027 16:02:14 +0900"
+    },
+    {
+     "title": "子どもとの触れ合い「不適切行為」か 判断迷う保育所職員が7割",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00440",
+     "pubDate": "Sat, 02 Jan 2027 15:54:26 +0900"
+    },
+    {
+     "title": "同性婚訴訟 最高裁大法廷が初めての憲法判断へ",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00439",
+     "pubDate": "Sat, 02 Jan 2027 15:51:22 +0900"
+    },
+    {
+     "title": "羽田空港 日本航空の手荷物システムで不具合 欠航12便 遅れも",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00436",
+     "pubDate": "Sat, 02 Jan 2027 16:56:58 +0900"
+    },
+    {
      "title": "皇居で新年一般参賀",
      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00359",
-     "pubDate": "Sat, 02 Jan 2027 11:58:00 +0900"
+     "pubDate": "Sat, 02 Jan 2027 16:08:00 +0900"
     },
     {
      "title": "餅をのどに詰まらせ7人搬送 東京都内 詰まらせた場合の対応は",
@@ -70,19 +100,19 @@
      "pubDate": "Sat, 02 Jan 2027 10:38:52 +0900"
     },
     {
-     "title": "【気象予報士解説】日本海側で大雪 北日本は猛吹雪に警戒を",
+     "title": "【気象予報士解説】3日にかけ さらに積雪増える",
      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00262",
-     "pubDate": "Sat, 02 Jan 2027 12:06:12 +0900"
+     "pubDate": "Sat, 02 Jan 2027 19:30:57 +0900"
     },
     {
      "title": "【動画】Pickup NEWS（1月2日）",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00147",
-     "pubDate": "Sat, 02 Jan 2027 06:56:06 +0900"
+     "pubDate": "Sat, 02 Jan 2027 19:52:43 +0900"
     },
     {
-     "title": "【交通影響】空の便で欠航相次ぐ 新幹線おおむね平常通り運転",
+     "title": "【交通影響】空の便で欠航相次ぐ 東北新幹線で一部遅れ",
      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
-     "pubDate": "Sat, 02 Jan 2027 11:48:34 +0900"
+     "pubDate": "Sat, 02 Jan 2027 19:41:08 +0900"
     },
     {
      "title": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組が逃走",
@@ -93,36 +123,6 @@
      "title": "東北新幹線 運転再開",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00095",
      "pubDate": "Fri, 01 Jan 2027 18:06:45 +0900"
-    },
-    {
-     "title": "明治神宮で倒木 複数人けが 強風の影響か 前橋では飛来物も",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00045",
-     "pubDate": "Fri, 01 Jan 2027 18:45:00 +0900"
-    },
-    {
-     "title": "東北 山形など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de00041",
-     "pubDate": "Sat, 02 Jan 2027 05:57:00 +0900"
-    },
-    {
-     "title": "皇居で「新年祝賀の儀」 天皇陛下が新年のあいさつ",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99969",
-     "pubDate": "Fri, 01 Jan 2027 15:13:22 +0900"
-    },
-    {
-     "title": "徳島 複合レジャー施設で異臭騒ぎ のどの痛みなど訴え12人搬送",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99863",
-     "pubDate": "Fri, 01 Jan 2027 12:14:14 +0900"
-    },
-    {
-     "title": "神社で倒木 子ども含む参拝客3人がけが 病院に搬送 広島 福山",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99945",
-     "pubDate": "Fri, 01 Jan 2027 13:22:15 +0900"
-    },
-    {
-     "title": "2027年元日 新年を迎えた各地の動き",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99920",
-     "pubDate": "Fri, 01 Jan 2027 18:10:00 +0900"
     }
    ]
   },
@@ -132,9 +132,14 @@
    "url": "https://www.nhk.or.jp/rss/news/cat3.xml",
    "items": [
     {
-     "title": "“海底に20ｍ段差”能登半島地震や過去地震の活断層か 富山大",
+     "title": "綾瀬はるかさんとジェシーさんが結婚発表",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00408",
+     "pubDate": "Sat, 02 Jan 2027 15:06:00 +0900"
+    },
+    {
+     "title": "“海底に20ｍ段差” 能登半島地震や過去地震の活断層か 富山大",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00180",
-     "pubDate": "Sat, 02 Jan 2027 05:53:00 +0900"
+     "pubDate": "Sat, 02 Jan 2027 15:16:53 +0900"
     },
     {
      "title": "「夫婦善哉」の織田作之助 記者時代に書いた記事発見",
@@ -189,6 +194,21 @@
    "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
    "items": [
     {
+     "title": "ペルシャ湾など周辺でのタンカー接岸禁止へ イラン革命防衛隊",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00430",
+     "pubDate": "Sat, 02 Jan 2027 19:02:06 +0900"
+    },
+    {
+     "title": "米中央軍 イラン攻撃で“すべての爆弾の母”使用と発表",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00394",
+     "pubDate": "Sat, 02 Jan 2027 13:44:00 +0900"
+    },
+    {
+     "title": "トランプ大統領 モジタバ師の殺害は「五分五分 あるいは7対3」",
+     "link": "https://news.web.nhk/newsweb/na/nd-20270102de00392",
+     "pubDate": "Sat, 02 Jan 2027 13:27:40 +0900"
+    },
+    {
      "title": "【エネルギー価格に影響は】アメリカとイスラエルがイラン攻撃",
      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00368",
      "pubDate": "Sat, 02 Jan 2027 12:35:39 +0900"
@@ -201,12 +221,12 @@
     {
      "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
-     "pubDate": "Sat, 02 Jan 2027 10:35:29 +0900"
+     "pubDate": "Sat, 02 Jan 2027 14:08:26 +0900"
     },
     {
-     "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+     "title": "【速報中】米・イスラエル イラン攻撃再開 最高指導者の安否は",
      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
-     "pubDate": "Sat, 02 Jan 2027 12:19:00 +0900"
+     "pubDate": "Sat, 02 Jan 2027 19:07:00 +0900"
     },
     {
      "title": "【詳細】ロシア ウクライナに軍事侵攻（1月1日の動き）",
@@ -247,21 +267,6 @@
      "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
      "pubDate": "Fri, 01 Jan 2027 07:24:14 +0900"
-    },
-    {
-     "title": "プーチン大統領 ゼレンスキー大統領 軍事侵攻めぐり新年演説",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99823",
-     "pubDate": "Fri, 01 Jan 2027 11:26:00 +0900"
-    },
-    {
-     "title": "ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99829",
-     "pubDate": "Fri, 01 Jan 2027 05:34:00 +0900"
-    },
-    {
-     "title": "韓国ソウルで年越しイベント 寒波で冷え込むも大勢が新年祝う",
-     "link": "https://news.web.nhk/newsweb/na/nd-20270101de99828",
-     "pubDate": "Fri, 01 Jan 2027 05:17:00 +0900"
     }
    ]
   },
@@ -271,44 +276,44 @@
    "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
    "items": [
     {
-     "title": "速報箱根 中大が首位で最終5区に",
-     "link": "https://news.yahoo.co.jp/pickup/6608539?source=rss",
-     "pubDate": "Sat, 02 Jan 2027 03:18:37 GMT"
+     "title": "大雪予報 全国の鉄道フライト情報",
+     "link": "https://news.yahoo.co.jp/pickup/6608599?source=rss",
+     "pubDate": "Sat, 02 Jan 2027 09:58:52 GMT"
     },
     {
-     "title": "大雪 会津北部中部で交通障害恐れ",
-     "link": "https://news.yahoo.co.jp/pickup/6608527?source=rss",
-     "pubDate": "Sat, 02 Jan 2027 01:49:48 GMT"
+     "title": "イランへの攻撃 モジタバ師標的か",
+     "link": "https://news.yahoo.co.jp/pickup/6608602?source=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:17:24 GMT"
     },
     {
-     "title": "イラン攻撃 数日継続する見通し",
-     "link": "https://news.yahoo.co.jp/pickup/6608531?source=rss",
-     "pubDate": "Sat, 02 Jan 2027 02:19:22 GMT"
+     "title": "県警本部長 3尉死亡解明していく",
+     "link": "https://news.yahoo.co.jp/pickup/6608592?source=rss",
+     "pubDate": "Sat, 02 Jan 2027 09:03:10 GMT"
     },
     {
-     "title": "イラン 米イスラエルに報復を表明",
-     "link": "https://news.yahoo.co.jp/pickup/6608522?source=rss",
-     "pubDate": "Sat, 02 Jan 2027 00:53:33 GMT"
+     "title": "雪スタック車両けん引時事故 死亡",
+     "link": "https://news.yahoo.co.jp/pickup/6608589?source=rss",
+     "pubDate": "Sat, 02 Jan 2027 09:31:44 GMT"
     },
     {
-     "title": "露とウ 年末年始の一時停戦が終了",
-     "link": "https://news.yahoo.co.jp/pickup/6608508?source=rss",
-     "pubDate": "Fri, 01 Jan 2027 22:50:05 GMT"
+     "title": "漏えい8億件超 個人ができること",
+     "link": "https://news.yahoo.co.jp/pickup/6608603?source=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:37:41 GMT"
     },
     {
-     "title": "中大・本間颯 初の3連続3区区間賞",
-     "link": "https://news.yahoo.co.jp/pickup/6608535?source=rss",
-     "pubDate": "Sat, 02 Jan 2027 02:54:37 GMT"
+     "title": "バドミントン・奈良岡功大が結婚",
+     "link": "https://news.yahoo.co.jp/pickup/6608594?source=rss",
+     "pubDate": "Sat, 02 Jan 2027 09:23:15 GMT"
     },
     {
-     "title": "失速の日大キップケメイ 救急搬送",
-     "link": "https://news.yahoo.co.jp/pickup/6608530?source=rss",
-     "pubDate": "Sat, 02 Jan 2027 02:09:30 GMT"
+     "title": "原晋監督 山上りでの失速を悔やむ",
+     "link": "https://news.yahoo.co.jp/pickup/6608600?source=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:08:46 GMT"
     },
     {
-     "title": "俳優・徳永えり 第2子出産を報告",
-     "link": "https://news.yahoo.co.jp/pickup/6608532?source=rss",
-     "pubDate": "Sat, 02 Jan 2027 02:32:05 GMT"
+     "title": "綾瀬が結婚 昨年の長澤との共通点",
+     "link": "https://news.yahoo.co.jp/pickup/6608601?source=rss",
+     "pubDate": "Sat, 02 Jan 2027 10:16:34 GMT"
     }
    ]
   }
